@@ -942,6 +942,8 @@ resources:
 - builds/test-echo-b9349556d1a0.yaml
 - builds/voles-agent-bridge-ee-b3ff1d02afa5.yaml
 - builds/voles-ee-2cc52531b565.yaml
+- operations-sync-ee.yaml
+- builds/operations-sync-ee-804ae7c66c89.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -1000,3 +1002,4 @@ patches:
 - path: openproject-ce.bundle.yaml
 - path: synapse-ce.bundle.yaml
 - path: nextcloud-base-ce.bundle.yaml
+- path: operations-sync-ee.bundle.yaml
