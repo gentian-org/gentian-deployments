@@ -947,6 +947,7 @@ resources:
 - builds/chaperone-ee-7dd528d78d99.yaml
 - builds/mcp-gateway-ee-a9c5c3e4709a.yaml
 - builds/notary-ee-82294a282753.yaml
+- builds/notify-me-e5a29cefd02c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
