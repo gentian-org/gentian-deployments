@@ -945,6 +945,7 @@ resources:
 - operations-sync-ee.yaml
 - builds/operations-sync-ee-804ae7c66c89.yaml
 - builds/chaperone-ee-7dd528d78d99.yaml
+- builds/mcp-gateway-ee-a9c5c3e4709a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
