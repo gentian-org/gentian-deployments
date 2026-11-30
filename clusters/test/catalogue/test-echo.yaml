@@ -23,7 +23,7 @@ spec:
     # of the image built with this commit.
     images:
       - repository: registry.aluvian.io/aluvian-hq/test-echo
-        digest: sha256:595b6ce7c43f6d7a1e3d42265d75ca84b95e3f49da799da29bb24c6ab31d9fba
+        digest: sha256:b156fd98e1070a27c36ae63f3b13db1d42fbd2031f2c6f20f8b5e0f9d32a5942
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output.
