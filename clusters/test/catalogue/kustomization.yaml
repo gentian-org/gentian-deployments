@@ -969,6 +969,7 @@ resources:
 - builds/voles-ee-50ad402f635e.yaml
 - builds/nextcloud-base-ce-2d0b7c25b26f.yaml
 - builds/odoo-base-ce-f7afe7ecab4f.yaml
+- builds/openproject-ce-7c8f5cec567b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
