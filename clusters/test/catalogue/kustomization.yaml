@@ -967,6 +967,7 @@ resources:
 - builds/operations-sync-ee-aad00ea99439.yaml
 - builds/nextcloud-base-ce-2690be89c6c4.yaml
 - builds/voles-ee-50ad402f635e.yaml
+- builds/nextcloud-base-ce-2d0b7c25b26f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
