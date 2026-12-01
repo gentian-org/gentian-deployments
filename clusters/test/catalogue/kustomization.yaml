@@ -965,6 +965,7 @@ resources:
 - builds/openproject-ce-d7b5de599c97.yaml
 - builds/voles-ee-bfeb9221df4b.yaml
 - builds/operations-sync-ee-aad00ea99439.yaml
+- builds/nextcloud-base-ce-2690be89c6c4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
