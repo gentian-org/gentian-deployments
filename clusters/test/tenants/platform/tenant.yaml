@@ -34,8 +34,6 @@ spec:
   apps:
   - profile: operations-sync-ee
     placed: true
-  - profile: porter
-    placed: true
   - profile: homesync
     placed: true
   - profile: backup-scheduler-ee
