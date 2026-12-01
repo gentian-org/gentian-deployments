@@ -963,6 +963,7 @@ resources:
 - builds/nextcloud-base-ce-fa64a141e257.yaml
 - builds/odoo-base-ce-5987ae8e4630.yaml
 - builds/openproject-ce-d7b5de599c97.yaml
+- builds/voles-ee-bfeb9221df4b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
