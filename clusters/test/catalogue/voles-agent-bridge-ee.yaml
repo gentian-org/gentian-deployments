@@ -32,7 +32,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.ec1c1f3"
+  version: "0.1.1-main.2b0c33b"
   requires:
     platform: ">=0.5"
   bridge:
@@ -54,11 +54,39 @@ spec:
           service: voles-agent-bridge
           port: 8765
           path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible.
+        tools:
+          - {name: list-graphs, version: 1, class: read}
+          - {name: get-graph, version: 1, class: read}
+          - {name: list-versions, version: 1, class: read}
+          - {name: get-version, version: 1, class: read}
+          - {name: get-document, version: 1, class: read}
+          - {name: check-graph, version: 1, class: read}
+          - {name: list-dialects, version: 1, class: read}
+          - {name: get-dialect, version: 1, class: read}
+          - {name: list-templates, version: 1, class: read}
+          - {name: get-run, version: 1, class: read}
+          - {name: start-run, version: 1, class: change}
+          - {name: create-graph, version: 1, class: change}
+          - {name: import-graph, version: 1, class: change}
+          - {name: add-version, version: 1, class: change}
+          - {name: edit-graph, version: 1, class: change}
+          - {name: list-trash, version: 1, class: read}
+          - {name: delete-graph, version: 1, class: change}
+          - {name: restore-graph, version: 1, class: change}
+          - {name: convert-graph, version: 1, class: change}
+          - {name: list-runsets, version: 1, class: read}
+          - {name: get-runset, version: 1, class: read}
+          - {name: create-runset, version: 1, class: change}
+          - {name: update-runset, version: 1, class: change}
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: voles-agent-bridge
-      version: "0.1.0-main.ec1c1f3"
+      version: "0.1.1-main.2b0c33b"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: voles-agent-bridge
