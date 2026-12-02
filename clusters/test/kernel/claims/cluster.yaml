@@ -147,6 +147,9 @@ spec:
   # This is not a licence: whether an app arrives is decided by whether
   # the tenant holds a credential for the repository it is pulled from.
   catalogue:
+    # The store's extra services from its catalogue: the Operations Console
+    # and what comes with it, the App Store app, the Aluvian Center.
+    extraServices: true
     # The base address of the App Store API: where the App Store app on
     # this cluster reads what is on offer and what a tenant has acquired.
     storeUrl: https://store-service.aluvian.io
@@ -211,3 +214,12 @@ spec:
   # branch the cluster follows build by build (a development cluster).
   release:
     track: develop
+
+  # The monitoring stack, with the store's extra services: Prometheus,
+  # Alertmanager and Grafana with the alert rules, from the store's chart.
+  monitoring:
+    enabled: true
+    chart:
+      repository: ghcr.io/aluvian-hq/charts
+      name: monitoring
+      version: "0.1.0-main"
