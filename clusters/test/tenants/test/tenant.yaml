@@ -136,9 +136,9 @@ spec:
     defaultGrant: true
   - profile: notary-ee
     cameWith: voles-ee
-    digest: sha256:5f22582b38dca9f0d94bd71d29bedf7ec60e84a3c17cd46db5898e3e30c348b3
+    digest: sha256:05ea1d7ecadf90823a0ad6aace176e740f34de991234918d3915c580d7ed4fb1
     catalogue: aluvian
-    movedAt: 2026-12-02T19:29:18Z
+    movedAt: 2026-12-02T21:31:19Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: chaperone-ee
