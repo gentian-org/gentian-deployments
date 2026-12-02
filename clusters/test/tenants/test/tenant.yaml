@@ -122,9 +122,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: test-echo
-    digest: sha256:fa4b49b1eb58e9746aead6caf59ed4d70d1df03830c64dbebd43665e7d397124
+    digest: sha256:9412c9e8d361c0fc360daf975d67b040cd47a639f6dfe6eb8acb5798162c1ab4
     catalogue: aluvian
-    movedAt: 2026-12-02T13:50:00Z
+    movedAt: 2026-12-02T19:29:49Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: mcp-gateway-ee
