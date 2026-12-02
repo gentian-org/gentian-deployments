@@ -975,6 +975,7 @@ resources:
 - builds/openproject-ce-fd57336f98cc.yaml
 - builds/mcp-gateway-ee-9f9d3e140831.yaml
 - builds/notary-ee-1af38e4752aa.yaml
+- builds/notify-me-0e21ea1c769e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
