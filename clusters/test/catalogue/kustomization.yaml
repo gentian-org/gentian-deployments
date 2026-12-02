@@ -971,6 +971,7 @@ resources:
 - builds/odoo-base-ce-f7afe7ecab4f.yaml
 - builds/openproject-ce-7c8f5cec567b.yaml
 - builds/voles-ee-ecbbc35f3730.yaml
+- builds/open-webui-ce-4fe29238eecb.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
