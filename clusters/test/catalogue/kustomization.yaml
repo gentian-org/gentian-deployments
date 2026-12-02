@@ -981,6 +981,7 @@ resources:
 - builds/operations-sync-ee-c37b18c68224.yaml
 - builds/mcp-gateway-ee-b51e200c37d3.yaml
 - builds/notary-ee-2eef12a86650.yaml
+- builds/notify-me-dbf2bd7a5580.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
