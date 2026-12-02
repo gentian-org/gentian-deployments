@@ -994,6 +994,7 @@ resources:
 - builds/test-echo-9412c9e8d361.yaml
 - builds/voles-agent-bridge-ee-e7abdc3e1d2d.yaml
 - builds/chaperone-ee-d5b22235a8cc.yaml
+- builds/mcp-gateway-ee-31354c9966bb.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
