@@ -26,7 +26,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.ec1c1f3"
+  version: "0.1.1-main.2b0c33b"
   requires:
     platform: ">=0.5"
   bridge:
@@ -47,6 +47,43 @@ spec:
           service: odoo-agent-bridge
           port: 8765
           path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible.
+        tools:
+          - {name: add-transcript, version: 1, class: change}
+          - {name: create-contact, version: 2, class: change}
+          - {name: create-contact-tag, version: 1, class: change}
+          - {name: create-opportunity, version: 2, class: change}
+          - {name: create-opportunity-tag, version: 1, class: change}
+          - {name: get-contact, version: 2, class: read}
+          - {name: get-opportunity, version: 2, class: read}
+          - {name: get-transcript, version: 1, class: read}
+          - {name: list-campaigns, version: 1, class: read}
+          - {name: list-contact-tags, version: 1, class: read}
+          - {name: list-industries, version: 1, class: read}
+          - {name: list-lost-reasons, version: 1, class: read}
+          - {name: list-mediums, version: 1, class: read}
+          - {name: list-opportunity-tags, version: 1, class: read}
+          - {name: list-recurring-plans, version: 1, class: read}
+          - {name: list-sales-teams, version: 1, class: read}
+          - {name: list-sources, version: 1, class: read}
+          - {name: list-stages, version: 1, class: read}
+          - {name: log-note, version: 1, class: change}
+          - {name: mark-lost, version: 1, class: change}
+          - {name: mark-won, version: 1, class: change}
+          - {name: restore-opportunity, version: 1, class: change}
+          - {name: search-contacts, version: 2, class: read}
+          - {name: search-countries, version: 1, class: read}
+          - {name: search-lost-opportunities, version: 1, class: read}
+          - {name: search-opportunities, version: 2, class: read}
+          - {name: search-salespeople, version: 1, class: read}
+          - {name: search-states, version: 1, class: read}
+          - {name: search-transcripts, version: 1, class: read}
+          - {name: send-email, version: 1, class: irreversible}
+          - {name: update-contact, version: 2, class: change}
+          - {name: update-opportunity, version: 2, class: change}
     # The Odoo add-ons selected in the tenant, by ID, which are the module
     # names the tool packs are kept under: only their packs are offered.
     addonsValuesPath: activeModules
@@ -54,7 +91,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: odoo-agent-bridge
-      version: "0.1.0-main.ec1c1f3"
+      version: "0.1.1-main.2b0c33b"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: odoo-agent-bridge
