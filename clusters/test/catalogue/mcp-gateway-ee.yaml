@@ -2,7 +2,7 @@
 # coding agent) reaches that person's apps. The person signs in at the
 # tenant's realm and agrees; the program then holds a token of theirs made
 # out to this entry and speaks MCP to it (services/mcp-gateway,
-# docs/agents.md).
+# docs/concepts/agents.md).
 #
 # The gateway decides nothing and holds no credential. The edge verifies the
 # token; the gateway hands the request to the chaperone, which verifies it
@@ -26,12 +26,12 @@ spec:
   # Nobody opens it in a browser: programs call it.
   launch: none
   trustTier: platform
-  version: "0.1.0-main.ec1c1f3"
+  version: "0.1.0-main.19d49cf"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: mcp-gateway
-      version: "0.1.0-main.ec1c1f3"
+      version: "0.1.0-main.19d49cf"
     valueMapping:
       integrations:
         # The chaperone's address, once the tenant's administrator has

@@ -973,6 +973,7 @@ resources:
 - builds/voles-ee-ecbbc35f3730.yaml
 - builds/open-webui-ce-4fe29238eecb.yaml
 - builds/openproject-ce-fd57336f98cc.yaml
+- builds/mcp-gateway-ee-9f9d3e140831.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
