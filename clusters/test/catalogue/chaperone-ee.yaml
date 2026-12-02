@@ -3,7 +3,7 @@
 # tenant's realm, or a pass the notary signed), asks the platform whether that
 # person may use the app, obtains the person's token for that app from the
 # realm, calls the app's agent bridge and journals the call
-# (services/chaperone, docs/agents.md).
+# (services/chaperone, docs/concepts/agents.md).
 #
 # It holds no credential of any app. As a component that speaks for people it
 # is one of the few the tenant's agent bridges admit, and the realm exchanges a
@@ -28,12 +28,12 @@ spec:
   launch: none
   # The rights check and the token exchange are given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.ec1c1f3"
+  version: "0.1.1-main.2b0c33b"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: chaperone
-      version: "0.1.0-main.ec1c1f3"
+      version: "0.1.1-main.2b0c33b"
     valueMapping:
       database:
         hostKey: database.host
@@ -87,10 +87,11 @@ spec:
       notices:
         starter: [notify-me]
         named: [notify-people]
-      # The agent bridges there are while the platform writes no list: Odoo's, at
-      # its Service in the same namespace.
-      agentBridges: '{"odoo": {"url": "http://odoo-agent-bridge:8765/mcp", "app": "odoo-base-ce"}}'
   requires:
+    # A floor is a version line. Within the line, 0.5.5 is the first
+    # platform that hands on the classes a bridge's profile gives its tools;
+    # on an older one every tool of a bridge in the tenant counts as
+    # irreversible.
     platform: ">=0.5"
     services:
       # The journal.
