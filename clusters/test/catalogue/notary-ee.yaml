@@ -1,7 +1,7 @@
 # The notary: keeps what a person has allowed an agent engine (a mandate),
 # derives the permission for each execution of a graph from it (a run) and
 # signs a short pass for a run, which the chaperone verifies on every tool
-# call (services/notary, docs/agents.md).
+# call (services/notary, docs/concepts/agents.md).
 #
 # It holds one key, the one passes are signed with, and one database. It
 # reaches no app and no agent bridge: which tools there are, the chaperone
@@ -38,12 +38,12 @@ spec:
   launch: none
   # The rights check is given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.ec1c1f3"
+  version: "0.1.0-main.19d49cf"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: notary
-      version: "0.1.0-main.ec1c1f3"
+      version: "0.1.0-main.19d49cf"
     valueMapping:
       database:
         hostKey: database.host
