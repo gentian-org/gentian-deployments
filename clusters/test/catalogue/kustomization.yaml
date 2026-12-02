@@ -993,6 +993,7 @@ resources:
 - builds/odoo-agent-bridge-ee-3aca43b22686.yaml
 - builds/test-echo-9412c9e8d361.yaml
 - builds/voles-agent-bridge-ee-e7abdc3e1d2d.yaml
+- builds/chaperone-ee-d5b22235a8cc.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
