@@ -995,6 +995,7 @@ resources:
 - builds/voles-agent-bridge-ee-e7abdc3e1d2d.yaml
 - builds/chaperone-ee-d5b22235a8cc.yaml
 - builds/mcp-gateway-ee-31354c9966bb.yaml
+- builds/notary-ee-05ea1d7ecadf.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
