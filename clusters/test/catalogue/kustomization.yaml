@@ -984,6 +984,7 @@ resources:
 - builds/notify-me-dbf2bd7a5580.yaml
 - builds/notify-people-741940580050.yaml
 - builds/test-echo-fa4b49b1eb58.yaml
+- builds/voles-ee-7286492e9bf6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
