@@ -1004,6 +1004,7 @@ resources:
 - builds/operations-sync-ee-3404dba4dd12.yaml
 - builds/voles-ee-38ca806904e0.yaml
 - builds/voles-ee-cde17f9e044f.yaml
+- builds/operations-console-ee-e3c065ad1257.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
