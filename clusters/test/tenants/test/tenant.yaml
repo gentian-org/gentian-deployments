@@ -273,3 +273,4 @@ spec:
     delegated: true
   trustedDomains:
     delegated: true
+  size: medium
