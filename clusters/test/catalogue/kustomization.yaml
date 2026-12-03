@@ -1029,6 +1029,7 @@ resources:
 - builds/voles-ee-e2cddfa6bbcd.yaml
 - builds/voles-ee-5d9e1aa18c62.yaml
 - builds/docmost-ce-1d02239a2f7e.yaml
+- builds/flowable-ce-726349b886e2.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
