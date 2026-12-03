@@ -1014,6 +1014,8 @@ resources:
 - builds/odoo-agent-bridge-ee-a016620194e1.yaml
 - builds/test-echo-b35f71e1fa17.yaml
 - builds/voles-agent-bridge-ee-a3d40f7e6660.yaml
+- builds/operations-console-ee-da25f8d99a35.yaml
+- builds/operations-sync-ee-88bdba627fe8.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
