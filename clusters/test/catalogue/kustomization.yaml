@@ -1018,6 +1018,7 @@ resources:
 - builds/operations-sync-ee-88bdba627fe8.yaml
 - builds/openproject-ce-6ee01fa47021.yaml
 - builds/voles-ee-216444abf890.yaml
+- builds/docmost-ce-148c35119d1f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
