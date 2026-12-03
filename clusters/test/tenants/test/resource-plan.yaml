@@ -8,7 +8,7 @@ metadata:
   name: test
   annotations:
     gentianos.io/resource-plan: nodes-2
-    gentianos.io/resource-plan-set-by: "admin@test.gentian-os.org"
+    gentianos.io/resource-plan-set-by: "admin@gentian-os.org"
 spec:
   quotas:
     requestsCpu: "8"
@@ -17,3 +17,6 @@ spec:
     memory: "64Gi"
     storage: "100Gi"
     maxPods: null
+    runsCpu: null
+    runsMemory: null
+    runsMaxPods: null
