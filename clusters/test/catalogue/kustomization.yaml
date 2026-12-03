@@ -1019,6 +1019,7 @@ resources:
 - builds/openproject-ce-6ee01fa47021.yaml
 - builds/voles-ee-216444abf890.yaml
 - builds/docmost-ce-148c35119d1f.yaml
+- builds/flowable-ce-2d05f772f141.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
