@@ -1024,6 +1024,7 @@ resources:
 - builds/odoo-base-ce-ec79911ee355.yaml
 - builds/open-webui-ce-1731bee5ff18.yaml
 - builds/openproject-ce-609d700e1cdf.yaml
+- builds/paperless-ngx-ce-b0aff6460bbd.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
