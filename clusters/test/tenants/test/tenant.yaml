@@ -214,9 +214,9 @@ spec:
       digest: sha256:ccdbaaad4da236016fdc4c25b7b6102b844995e3f0ec252bb1d41a1d96c3e5be
       catalogue: gentian
   - profile: paperless-ngx-ce
-    digest: sha256:7925d27ade3819fc4ae7842033685d315f61c57691b76bcb6b1e403c7cb5bb63
+    digest: sha256:b0aff6460bbd488460737821bddc35a86c278c69c2a8271007eec36aa7ff8300
     catalogue: gentian
-    movedAt: 2026-11-25T08:59:21Z
+    movedAt: 2026-12-03T21:51:56Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: nextcloud-base-ce
