@@ -247,9 +247,9 @@ spec:
     - name: nextcloud-richdocuments-ce
       defaultGrant: true
   - profile: docmost-ce
-    digest: sha256:148c35119d1f7b10a28eb4b0627cf8be2d5d08eab6fcc651d800fdf7420de3b3
+    digest: sha256:1d02239a2f7e25751e42be398da2e2c9996f7bb2950743db2bba3b78c810e45a
     catalogue: gentian
-    movedAt: 2026-12-03T21:51:09Z
+    movedAt: 2026-12-03T23:59:11Z
     movedBy: policy:latest
     defaultGrant: true
   platformAccess:
