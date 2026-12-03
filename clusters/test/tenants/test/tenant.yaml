@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: vikunja-ce
-    digest: sha256:ad9392800fc4d18bfb05cfd5023fa36abbcea5b3381f60cf828a30c0af243579
+    digest: sha256:2fa1940a06191ad093f84fc7b27f8545dc9edefa97abf3278afe047e38a84887
     catalogue: gentian
-    movedAt: 2026-11-25T08:59:35Z
+    movedAt: 2026-12-03T21:52:03Z
     movedBy: policy:latest
     positions: [core-team]
   - profile: openproject-ce
