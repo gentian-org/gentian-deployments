@@ -1023,6 +1023,7 @@ resources:
 - builds/nextcloud-base-ce-98bfede06528.yaml
 - builds/odoo-base-ce-ec79911ee355.yaml
 - builds/open-webui-ce-1731bee5ff18.yaml
+- builds/openproject-ce-609d700e1cdf.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
