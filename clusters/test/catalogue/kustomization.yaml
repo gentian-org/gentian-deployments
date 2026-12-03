@@ -1031,6 +1031,7 @@ resources:
 - builds/docmost-ce-1d02239a2f7e.yaml
 - builds/flowable-ce-726349b886e2.yaml
 - builds/nextcloud-base-ce-e1ca5289f0ac.yaml
+- builds/odoo-base-ce-6ba0fd6e44cb.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
