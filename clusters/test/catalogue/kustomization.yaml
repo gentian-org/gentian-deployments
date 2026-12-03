@@ -1027,6 +1027,7 @@ resources:
 - builds/paperless-ngx-ce-b0aff6460bbd.yaml
 - builds/vikunja-ce-2fa1940a0619.yaml
 - builds/voles-ee-e2cddfa6bbcd.yaml
+- builds/voles-ee-5d9e1aa18c62.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
