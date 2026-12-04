@@ -37,7 +37,7 @@ spec:
   # Platform trust, because it relays the forwarded token to the director,
   # which forwardToken below requires.
   trustTier: platform
-  version: "0.1.0-main.3c2f036"
+  version: "0.1.0-main.eddf3a9"
   # The cluster has one, in the platform tenant, for the cluster's
   # administrators: it looks after every tenant through the director's
   # cluster routes, so no other tenant gets one of its own.
@@ -50,7 +50,7 @@ spec:
     chart:
       repository: "oci://ghcr.io/aluvian-hq/charts"
       name: "operations-console"
-      version: "0.1.0-main.3c2f036"
+      version: "0.1.0-main.eddf3a9"
     valueMapping:
       # Where the console's chart takes the facts of the cluster it runs in.
       # Every key matches the chart's values.yaml, which are the Admin
@@ -74,6 +74,9 @@ spec:
         # and the login of storage bundles are imported from; and whether each
         # is kept. Naming the key is what lets it reach the custodian.
         custodianUrlKey: custodian.url
+        # Where the alert subscriptions are kept: the Alerts tab reads and
+        # changes who is mailed which alerts there, as the person.
+        registrarUrlKey: registrar.url
         clusterKey: director.cluster
         tenantKey: platform.tenant
         kernelDomainKey: platform.kernelDomain
@@ -105,6 +108,13 @@ spec:
           # the address its profile fixes; the Plans tab's Sync panel relays
           # there.
           SYNC_URL: http://operations-sync-api:8000
+          # The heartbeat service at Aluvian (services/heartbeat), for the
+          # Status tab: it watches the cluster from outside and is read with
+          # the person's own token. A cluster it does not watch says so.
+          HEARTBEAT_URL: https://heartbeat.team.aluvian.io
+          # The alert router of the same tenant (alert-router-ee), at the
+          # address its profile fixes; the Alerts tab's channels relay there.
+          ALERT_ROUTER_URL: http://alert-router:8000
   # The evidence store's read API, as a contract the store provides. Both are
   # placed by the platform at platform trust, so the platform grants it once
   # the store is placed; the grant opens the way to that port and nothing
