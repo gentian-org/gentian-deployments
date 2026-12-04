@@ -1052,6 +1052,7 @@ resources:
 - builds/vikunja-ce-2f0661b4e60d.yaml
 - builds/voles-ee-4bd31928dfb3.yaml
 - builds/chaperone-ee-c235b974145d.yaml
+- builds/mcp-gateway-ee-872404b70961.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
