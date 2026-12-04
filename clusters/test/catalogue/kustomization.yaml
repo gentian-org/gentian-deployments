@@ -1035,6 +1035,7 @@ resources:
 - builds/open-webui-ce-01f6a175956e.yaml
 - builds/openproject-ce-7d32cd33e5a7.yaml
 - builds/paperless-ngx-ce-ec7e6d873b06.yaml
+- builds/vikunja-ce-7c6057ba7fd6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
