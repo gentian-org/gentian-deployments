@@ -1051,6 +1051,7 @@ resources:
 - builds/aluvian-center-pe-1a8bab23af65.yaml
 - builds/vikunja-ce-2f0661b4e60d.yaml
 - builds/voles-ee-4bd31928dfb3.yaml
+- builds/chaperone-ee-c235b974145d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
