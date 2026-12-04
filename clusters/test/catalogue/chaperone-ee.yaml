@@ -28,12 +28,12 @@ spec:
   launch: none
   # The rights check and the token exchange are given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.3c2f036"
+  version: "0.1.0-main.eddf3a9"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: chaperone
-      version: "0.1.0-main.3c2f036"
+      version: "0.1.0-main.eddf3a9"
     valueMapping:
       database:
         hostKey: database.host
