@@ -249,8 +249,8 @@ spec:
   - profile: docmost-ce
     digest: sha256:1d02239a2f7e25751e42be398da2e2c9996f7bb2950743db2bba3b78c810e45a
     catalogue: gentian
-    movedAt: 2026-12-03T23:59:11Z
-    movedBy: policy:latest
+    movedAt: 2026-12-04T09:05:51Z
+    movedBy: admin@gentian-os.org
     defaultGrant: true
   platformAccess:
     adminsEnter: true
