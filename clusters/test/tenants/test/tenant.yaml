@@ -110,9 +110,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-me
-    digest: sha256:f26f3345e4bec5002e6e5f244d2a1350df741a25ba42659f0de71ba88ee14884
+    digest: sha256:59fd2c6c030737ac1f09627c33b8ac34006fbaa9daf3f434e2a5e10c84f4a400
     catalogue: aluvian
-    movedAt: 2026-12-04T01:20:12Z
+    movedAt: 2026-12-04T11:23:55Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-people
