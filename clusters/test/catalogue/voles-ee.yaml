@@ -185,6 +185,17 @@ spec:
     - contract: tool-calls
       provider: chaperone-ee
       capabilities: [actions]
+  # A graph that takes calls, for a service of the same tenant: the API's
+  # port, reached in the tenant's namespace once the tenant's administrator
+  # grants that service the contract. The address alone: every call is
+  # checked against the call key the graph's person made for its trigger,
+  # and only the call routes (/api/v1/calls) take one.
+  provides:
+    - name: voles-calls
+      protocol: http-json
+      endpoint:
+        service: voles-api
+        port: 8000
   # Installed together with Voles where the tenant does not have them,
   # and removed with it: the process engine, and what a program or an agent
   # reaches the tenant's apps through -- the chaperone every tool call
