@@ -78,9 +78,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: odoo-agent-bridge-ee
-    digest: sha256:4f35d8d2e46035d1be7b67201d5da451c3efce58f6cc4a2c04c8ca00bc125d7c
+    digest: sha256:ee033e9f9b2b2f3bf8ca0b5af9b84a4214f6f88f4191b5648a6c4ccd8a190087
     catalogue: aluvian
-    movedAt: 2026-12-04T11:24:10Z
+    movedAt: 2026-12-06T11:57:44Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: voles-agent-bridge-ee
