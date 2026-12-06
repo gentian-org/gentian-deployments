@@ -1064,6 +1064,7 @@ resources:
 - builds/voles-ee-3cb874c5c9a4.yaml
 - builds/voles-ee-ad7d6bca84d5.yaml
 - builds/voles-ee-4af5fdfb4c2c.yaml
+- builds/odoo-base-ce-324848d73de8.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
