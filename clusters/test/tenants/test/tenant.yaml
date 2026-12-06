@@ -116,9 +116,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-people
-    digest: sha256:4ffbdc8a12403af9ce31f097770ca3bea7d1c336905e9c8da89eac02cb2960dc
+    digest: sha256:faacde1594ee2e670a96e0684c5135c8aaac478ecf8fd6af0b3f7ebda8276958
     catalogue: aluvian
-    movedAt: 2026-12-04T11:24:02Z
+    movedAt: 2026-12-06T11:57:37Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: test-echo
