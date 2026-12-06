@@ -32,7 +32,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.58cdbff"
+  version: "0.1.0-main.2b27606"
   requires:
     platform: ">=0.5"
   bridge:
@@ -65,6 +65,7 @@ spec:
           - {name: get-version, version: 1, class: read}
           - {name: get-document, version: 1, class: read}
           - {name: check-graph, version: 1, class: read}
+          - {name: check-document, version: 1, class: read}
           - {name: list-dialects, version: 1, class: read}
           - {name: get-dialect, version: 1, class: read}
           - {name: list-templates, version: 1, class: read}
@@ -86,7 +87,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: voles-agent-bridge
-      version: "0.1.0-main.58cdbff"
+      version: "0.1.0-main.2b27606"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: voles-agent-bridge
