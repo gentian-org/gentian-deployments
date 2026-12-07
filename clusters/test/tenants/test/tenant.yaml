@@ -89,9 +89,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: voles-agent-bridge-ee
-    digest: sha256:b73ce0063f5cc0c0ef9bb6d1018c9b1d52002ae6f5a1e28cb82c97c59f19f94f
+    digest: sha256:29955df1c3b239fe7e39448f70e4ba26561005343ccb11b7991c9a2a72e77317
     catalogue: aluvian
-    movedAt: 2026-12-07T18:04:17Z
+    movedAt: 2026-12-07T23:56:13Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: homesync
