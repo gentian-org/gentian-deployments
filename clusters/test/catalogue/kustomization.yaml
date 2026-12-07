@@ -1081,6 +1081,7 @@ resources:
 - builds/app-store-pe-2a1fe863e80e.yaml
 - builds/aluvian-center-pe-71294c5ef2e6.yaml
 - builds/odoo-base-ce-b6fb1b48d0f4.yaml
+- builds/odoo-base-ce-d65efa1a82ae.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
