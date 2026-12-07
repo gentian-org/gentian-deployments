@@ -30,14 +30,14 @@ spec:
   # It asks the registrar with a person's token, which a platform-trust
   # component alone may be given the address of.
   trustTier: platform
-  version: "0.1.0-main.c7ab800"
+  version: "0.1.0-main.d8f4ca3"
   placement:
     tenants: platform
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: alert-router
-      version: "0.1.0-main.c7ab800"
+      version: "0.1.0-main.d8f4ca3"
     valueMapping:
       database:
         hostKey: database.host

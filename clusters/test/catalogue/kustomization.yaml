@@ -1123,6 +1123,12 @@ resources:
 - builds/voles-agent-bridge-ee-b73ce0063f5c.yaml
 - builds/voles-ee-aeaf04b03eaa.yaml
 - builds/voles-ee-8d34f39f6960.yaml
+- builds/operations-console-ee-f1d8e920589f.yaml
+- builds/backup-scheduler-ee-d760f7f7606a.yaml
+- builds/operations-sync-ee-06a1559d6cfc.yaml
+- builds/alert-router-ee-5717218bacea.yaml
+- builds/app-store-pe-945a9b0ae33e.yaml
+- builds/aluvian-center-pe-46fa11ee7677.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
