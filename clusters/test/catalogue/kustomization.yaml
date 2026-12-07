@@ -1130,6 +1130,7 @@ resources:
 - builds/app-store-pe-945a9b0ae33e.yaml
 - builds/aluvian-center-pe-46fa11ee7677.yaml
 - builds/voles-ee-aee07fa4458c.yaml
+- builds/chaperone-ee-ea9181c81a73.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
