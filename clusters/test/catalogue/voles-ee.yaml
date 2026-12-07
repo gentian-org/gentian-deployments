@@ -111,6 +111,10 @@ spec:
       # app, whose address the chart takes from the editor's host.
       store:
         url: https://store-service.aluvian.io
+      # Aluvian's Gym, whose public keys a verdict it signed is checked
+      # with before a run of the graph it judged (voles docs/verdicts.md).
+      gym:
+        url: https://gym-service.aluvian.io
       # The Secret the platform writes for the partner call below: with it
       # Voles asks the store for a person, to publish their graphs and
       # runsets and to take listed ones.
@@ -168,6 +172,11 @@ spec:
           reason: >-
             Publishes a person's graphs and runsets to the Aluvian store and
             fetches the ones they take from it, as that person.
+        - name: gym
+          hosts: [gym-service.aluvian.io]
+          reason: >-
+            Reads the public keys of Aluvian's Gym, to check the verdict it
+            signed on a graph before that graph runs. Nothing is sent.
         - name: usage-reports
           reason: >-
             Sends what was run, signed, to Aluvian's commerce service, which
