@@ -46,6 +46,13 @@ spec:
         nameKey: database.name
         userKey: database.user
         passwordKey: database.password
+        # The agent runner's own account, which reaches its schema and
+        # nothing else of Voles' database.
+        schemaRoles:
+          - name: runner
+            userKey: runner.state.user
+            passwordKey: runner.state.password
+            schemaKey: runner.state.schema
       platform:
         # The realm the front door's exchanged token comes from; the API
         # checks every request's token against it.
@@ -135,6 +142,12 @@ spec:
     services:
       database:
         engine: postgresql
+        # The agent runner keeps its runs, a chat's conversation among
+        # them, in a schema of its own, under an account that reaches
+        # nothing else: the library is the API's, and a run's state is not
+        # the API's to read.
+        schemaRoles:
+          - name: runner
       # A key of its own at the cluster's model gateway, and the way to it.
       # Optional: on a cluster that serves no models Voles is installed
       # without both, runs every graph that needs no model, and refuses a
@@ -214,6 +227,17 @@ spec:
     - test-echo
     - notify-me
   secrets:
+    generated:
+      # What the agent runner encrypts a run's state with before it is
+      # written. The platform makes it once for the install and keeps it
+      # across upgrades; a purge destroys it, with the runs.
+      - name: runner_state_key
+        valuePath: runner.state.key
+      # What the API encrypts with what the Run view keeps of a run: what
+      # it was started with and what its steps answered. A key of its own,
+      # so that the API does not read the runner's state.
+      - name: run_record_key
+        valuePath: records.key
     supplied:
       # Set by the App Store app from the purchase's confirmation; a person
       # can replace it but never read it. Voles signs its usage reports
