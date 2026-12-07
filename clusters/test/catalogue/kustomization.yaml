@@ -1099,6 +1099,7 @@ resources:
 - builds/gym-agent-bridge-ee-b4d0e8c599db.yaml
 - builds/mcp-gateway-ee-3d314b8e9ab7.yaml
 - builds/notary-ee-8ebfcbe4349f.yaml
+- builds/notify-me-e2d6f405b6e7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
