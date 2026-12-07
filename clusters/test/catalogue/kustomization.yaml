@@ -1092,6 +1092,7 @@ resources:
 - builds/voles-ee-883398d59947.yaml
 - alert-router-ee.yaml
 - builds/alert-router-ee-0e69d0137aa2.yaml
+- builds/voles-ee-6fade894a38e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
