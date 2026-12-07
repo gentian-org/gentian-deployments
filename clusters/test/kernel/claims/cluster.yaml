@@ -222,4 +222,4 @@ spec:
     chart:
       repository: ghcr.io/aluvian-hq/charts
       name: monitoring
-      version: "0.1.8-main"
+      version: "0.1.9-main"
