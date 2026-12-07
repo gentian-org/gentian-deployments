@@ -1088,6 +1088,7 @@ resources:
 - builds/gym-agent-bridge-ee-e57353be279f.yaml
 - builds/voles-ee-0ea5dac326ee.yaml
 - builds/voles-ee-da21e902771a.yaml
+- builds/openproject-ce-8188bd8477b8.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
