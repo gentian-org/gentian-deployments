@@ -17,6 +17,13 @@ spec:
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
       approvedAt: 2026-10-29T11:56:37Z
       reason: "it is needed"
+    - install: gym-agent-bridge-ee
+      privilege: egress/gym
+      approver: a9beb3d3-a909-46da-9841-6eb210a7ca01
+      approvedAt: 2026-12-07T10:43:20Z
+      reason: "approved with the install of the app"
+      hosts:
+        - "gym-service.aluvian.io"
     - install: liaison
       privilege: egress/outside-services
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
