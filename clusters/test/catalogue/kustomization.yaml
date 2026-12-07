@@ -1086,6 +1086,7 @@ resources:
 - builds/voles-ee-b1367f410745.yaml
 - gym-agent-bridge-ee.yaml
 - builds/gym-agent-bridge-ee-e57353be279f.yaml
+- builds/voles-ee-0ea5dac326ee.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
