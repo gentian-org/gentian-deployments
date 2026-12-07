@@ -8,6 +8,14 @@ metadata:
   name: platform
 spec:
   grants:
+  - app: alert-router-ee
+    consume:
+    - contract: notices
+      granted:
+      - publish
+    grantedAt: "2026-12-07T15:46:25Z"
+    grantedBy: platform:placement
+    reason: 'pre-approved by the platform: both components are placed by it'
   - app: operations-console-ee
     consume:
     - contract: aluvian-sync
