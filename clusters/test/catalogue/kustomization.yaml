@@ -1111,6 +1111,7 @@ resources:
 - builds/app-store-pe-73065caa7ecb.yaml
 - builds/aluvian-center-pe-a3efa79aebc2.yaml
 - builds/voles-ee-e6e2879c3ab2.yaml
+- builds/voles-ee-7a6dec15ff4f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
