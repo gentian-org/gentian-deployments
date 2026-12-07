@@ -1,0 +1,86 @@
+# The alert router: Alertmanager posts every alert of the cluster here, and
+# the router hands each to the channels set for it (services/alert-router).
+# A channel is an installed action of the platform tenant -- notify-people,
+# a chat bridge's action -- which the router starts at the platform's
+# dispatcher with the alert as its inputs: title, body, severity and the
+# runbook's link. A new channel is a new action; the router does not change.
+#
+# It holds no channel's credential: an action reaches its service through
+# its own bridge. Who may set a scope's channels is the registrar's answer
+# for that scope's alert subscriptions, asked with the person's own token.
+# A channel's run acts for the person who last saved the routes it belongs
+# to.
+#
+# The cluster has one, in the platform tenant, set from the Operations
+# Console's Alerts tab. The chart and image are private packages of
+# ghcr.io/aluvian-hq, pulled through registry.aluvian.io.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: alert-router-ee
+  labels:
+    gentianos.io/profile-name: alert-router-ee
+    gentianos.io/profile-edition: ee
+  annotations:
+    gentianos.io/store-listed: "false"
+spec:
+  classes: [app]
+  # Nobody opens it: Alertmanager posts to it and the console relays to it.
+  launch: none
+  # It asks the registrar with a person's token, which a platform-trust
+  # component alone may be given the address of.
+  trustTier: platform
+  version: "0.1.0-main.2b27606"
+  placement:
+    tenants: platform
+  package:
+    chart:
+      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      name: alert-router
+      version: "0.1.0-main.2b27606"
+    valueMapping:
+      database:
+        hostKey: database.host
+        portKey: database.port
+        nameKey: database.name
+        userKey: database.user
+        passwordKey: database.password
+      platform:
+        clusterKey: cluster
+        # Naming the key is what lets the router reach the registrar.
+        registrarUrlKey: registrar.url
+      integrations:
+        # Where a channel run's notice is published, once the contract is
+        # granted; until then such a notice answers 503.
+        notices:
+          endpointKey: notices.url
+          passwordKey: notices.key
+    extraValues:
+      # The Service Alertmanager posts to and the console relays to.
+      fullnameOverride: alert-router
+      image:
+        repository: registry.aluvian.io/aluvian-hq/alert-router
+      runs:
+        secretName: runs-alert-router-ee
+      notices:
+        starter: [notify-me]
+        named: [notify-people]
+  requires:
+    platform: ">=0.5"
+    services:
+      # The routes, and the runs under way.
+      database:
+        engine: postgresql
+      # A channel is started here: the router holds a key to the platform's
+      # dispatcher. The run's pod fetches its inputs from the router and
+      # delivers its outputs there, with a credential made for that run.
+      runs:
+        callback:
+          service: alert-router
+          port: 8000
+          path: /api/v1/action-callback
+  integrations:
+    # A channel run's notice goes into the desktop's inbox, and nowhere else.
+    - contract: notices
+      provider: desktop
+      capabilities: [publish]

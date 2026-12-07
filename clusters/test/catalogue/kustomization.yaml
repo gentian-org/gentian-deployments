@@ -1090,6 +1090,8 @@ resources:
 - builds/voles-ee-da21e902771a.yaml
 - builds/openproject-ce-8188bd8477b8.yaml
 - builds/voles-ee-883398d59947.yaml
+- alert-router-ee.yaml
+- builds/alert-router-ee-0e69d0137aa2.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -1150,3 +1152,4 @@ patches:
 - path: nextcloud-base-ce.bundle.yaml
 - path: operations-sync-ee.bundle.yaml
 - path: gym-agent-bridge-ee.bundle.yaml
+- path: alert-router-ee.bundle.yaml
