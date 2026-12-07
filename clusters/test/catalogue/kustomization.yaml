@@ -1084,6 +1084,8 @@ resources:
 - builds/odoo-base-ce-d65efa1a82ae.yaml
 - builds/openproject-ce-793de3e052d9.yaml
 - builds/voles-ee-b1367f410745.yaml
+- gym-agent-bridge-ee.yaml
+- builds/gym-agent-bridge-ee-e57353be279f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -1143,3 +1145,4 @@ patches:
 - path: synapse-ce.bundle.yaml
 - path: nextcloud-base-ce.bundle.yaml
 - path: operations-sync-ee.bundle.yaml
+- path: gym-agent-bridge-ee.bundle.yaml

@@ -1,0 +1,104 @@
+# The Gym agent bridge: Aluvian's feedback on a graph as a tool any graph can
+# call -- the chat drafts, asks for feedback, improves, asks again, and answers
+# the person once the feedback says the graph is fine. An MCP server at
+# gym-agent-bridge:8765/mcp with two tools (services/gym-agent-bridge/server.py):
+# ask-for-feedback and get-feedback.
+#
+# It connects no app of the workspace: the Gym runs at Aluvian and is called
+# at its public address, with a partner assertion. The workspace's chaperone
+# asks the rights check for this agent bridge itself, and hands each call on
+# with a token of the person the run is for, which names this agent bridge's
+# partner client. The agent bridge exchanges it at the workspace's realm for an
+# assertion towards Aluvian's realm (the partner "aluvian"); the Gym knows the
+# workspace by the assertion's issuer and decides whether it is entitled.
+# Without the Gym or the entitlement, a call answers that the document was not
+# tested, and why.
+#
+# Both tools change nothing in the workspace: class read. Asking sends the
+# document to Aluvian, which drops it once it is answered; the tool's
+# description says so.
+#
+# It holds no credential: its partner client authenticates with the pod's
+# service account token, projected for the workspace's realm.
+#
+# It comes with Voles: only a tenant holding voles-ee may acquire or pull it
+# (services/store, STORE_AGENT_BRIDGES_REQUIRE). The chart and image are
+# private packages of ghcr.io/aluvian-hq, pulled through registry.aluvian.io
+# with the credential the store minted at acquisition.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: gym-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: gym-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  # Nobody opens it: agents call it.
+  launch: none
+  trustTier: certified
+  version: "0.1.0-main.2b27606"
+  requires:
+    platform: ">=0.5"
+    services:
+      # Asks assertions towards Aluvian's realm, the workspace's partner
+      # "aluvian", as the client partner-gym-agent-bridge-ee.
+      partners:
+        call: [aluvian]
+        serviceAccount: gym-agent-bridge
+    # Outbound access beyond the workspace's own: asked for here, granted by
+    # the workspace's administrator on the install (Admin Console, Apps).
+    privileges:
+      egress:
+        - name: gym
+          reason: >-
+            Sends a graph a person's run asks feedback on to Aluvian's Gym at
+            gym-service.aluvian.io, over https, and reads the answer.
+          hosts: [gym-service.aluvian.io]
+  bridge:
+    # No app: it reaches the Gym where it runs, a partner's service, not an
+    # app of this workspace, and a call through it is for the bridge itself.
+    ways:
+      # The workspace's agents call its tools, as the person they act for.
+      # The endpoint is where the tool server answers: the platform tells
+      # the components that call tools for a person (the chaperone) that it
+      # is there.
+      - name: tools
+        caller: agents
+        callee: partner
+        protocol: mcp
+        speaksAs: person
+        endpoint:
+          service: gym-agent-bridge
+          port: 8765
+          path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible.
+        tools:
+          - {name: ask-for-feedback, version: 1, class: read}
+          - {name: get-feedback, version: 1, class: read}
+  package:
+    chart:
+      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      name: gym-agent-bridge
+      version: "0.1.0-main.2b27606"
+    valueMapping:
+      # The workspace's realm: the audience of the projected service account
+      # token the partner client presents.
+      platform:
+        issuerKey: partner.realmIssuer
+    extraValues:
+      # The Service callers reach the agent bridge at.
+      fullnameOverride: gym-agent-bridge
+      # The Secret the platform writes the partner client into is named
+      # after the profile (partners-<profile>).
+      partner:
+        secretName: partners-gym-agent-bridge-ee
+      # The chart's own image, through the registry; its tag stays the
+      # chart's, which names the build it was packaged from.
+      image:
+        repository: registry.aluvian.io/aluvian-hq/gym-agent-bridge
+      gymUrl: https://gym-service.aluvian.io
+      partnerName: aluvian
