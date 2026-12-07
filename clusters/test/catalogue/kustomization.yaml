@@ -1097,6 +1097,7 @@ resources:
 - builds/voles-ee-c64bdb6db300.yaml
 - builds/chaperone-ee-075d59dc61a4.yaml
 - builds/gym-agent-bridge-ee-b4d0e8c599db.yaml
+- builds/mcp-gateway-ee-3d314b8e9ab7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
