@@ -1080,6 +1080,7 @@ resources:
 - builds/operations-sync-ee-7b0129b23be2.yaml
 - builds/app-store-pe-2a1fe863e80e.yaml
 - builds/aluvian-center-pe-71294c5ef2e6.yaml
+- builds/odoo-base-ce-b6fb1b48d0f4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
