@@ -269,6 +269,38 @@ spec:
           - key: key
             format: token
             valuePath: metering.key
+      # Optional: Voles keeps each graph's project in its own git, in its
+      # database, until the workspace names a repository of its own.
+      - name: repository
+        displayName: Voles repository
+        optional: true
+        description: >-
+          The git repository the workspace's graphs are kept in, over https:
+          every version of a graph is a commit there, and what is committed
+          there can be taken in. The token is the repository's password: on
+          GitHub a fine-grained personal access token with read and write
+          access to the repository's contents, with username x-access-token.
+          The branch is main unless you name another. Until this is set,
+          Voles keeps the graphs in its own repository.
+        fields:
+          - key: url
+            format: url
+            public: true
+            valuePath: repository.url
+            example: https://github.com/example/graphs.git
+          - key: branch
+            format: string
+            public: true
+            valuePath: repository.branch
+            example: main
+          - key: username
+            format: string
+            public: true
+            valuePath: repository.username
+            example: x-access-token
+          - key: token
+            format: token
+            valuePath: repository.token
   expose:
     # The API, behind sign-in. Each request reaches it with a token for this
     # app alone, which it verifies; no identity header is taken on trust.
