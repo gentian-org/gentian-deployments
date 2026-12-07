@@ -50,8 +50,8 @@ spec:
   - profile: openproject-ce
     digest: sha256:8188bd8477b896d1ece00d8858c9ea65c69d4f24b49b690fc46193ec6497f501
     catalogue: gentian
-    movedAt: 2026-12-07T14:40:12Z
-    movedBy: policy:latest
+    movedAt: 2026-12-07T17:16:54Z
+    movedBy: admin@gentian-os.org
   - profile: gridcraft-ce
     digest: sha256:e6ae81c01c6129d44cf516e68f2f6beb6d71a03a26d28597f2c1c0015092ef78
     catalogue: gentian
