@@ -43,9 +43,9 @@ spec:
     movedBy: policy:latest
     positions: [core-team]
   - profile: openproject-ce
-    digest: sha256:7d32cd33e5a7d9974758b4ebf1ff9b23d0558baecabd8cb898eb8eb63c98b695
+    digest: sha256:793de3e052d9711ae6c93a0d1a151a58a4afea5485ea7374d6c4b8692833a759
     catalogue: gentian
-    movedAt: 2026-12-03T23:59:47Z
+    movedAt: 2026-12-07T08:07:53Z
     movedBy: policy:latest
   - profile: gridcraft-ce
     digest: sha256:e6ae81c01c6129d44cf516e68f2f6beb6d71a03a26d28597f2c1c0015092ef78
