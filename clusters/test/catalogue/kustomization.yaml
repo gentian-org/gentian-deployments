@@ -1158,6 +1158,12 @@ resources:
 - builds/app-store-pe-23e67ce474a8.yaml
 - builds/aluvian-center-pe-d50e4c6df684.yaml
 - builds/paperless-ngx-ce-ba68197c1c9e.yaml
+- builds/operations-console-ee-52597f0c539a.yaml
+- builds/backup-scheduler-ee-24cdfe88a7cb.yaml
+- builds/operations-sync-ee-f7f21e84c706.yaml
+- builds/alert-router-ee-a311ab25b411.yaml
+- builds/app-store-pe-94ca5e312f29.yaml
+- builds/aluvian-center-pe-21a9e8e2068a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

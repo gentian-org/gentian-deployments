@@ -12,8 +12,9 @@
 # to.
 #
 # The cluster has one, in the platform tenant, set from the Operations
-# Console's Alerts tab. The chart and image are private packages of
-# ghcr.io/aluvian-hq, pulled through registry.aluvian.io.
+# Console's Alerts tab. The chart and image are public packages of
+# ghcr.io/aluvian-hq: a placed app holds no acquisition, so it cannot pull
+# through registry.aluvian.io.
 apiVersion: gentianos.io/v1alpha1
 kind: ComponentProfile
 metadata:
@@ -30,14 +31,14 @@ spec:
   # It asks the registrar with a person's token, which a platform-trust
   # component alone may be given the address of.
   trustTier: platform
-  version: "0.1.0-main.ad196a6"
+  version: "0.1.0-main.0ad40f9"
   placement:
     tenants: platform
   package:
     chart:
-      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      repository: "oci://ghcr.io/aluvian-hq/charts"
       name: alert-router
-      version: "0.1.0-main.ad196a6"
+      version: "0.1.0-main.0ad40f9"
     valueMapping:
       database:
         hostKey: database.host
@@ -58,8 +59,6 @@ spec:
     extraValues:
       # The Service Alertmanager posts to and the console relays to.
       fullnameOverride: alert-router
-      image:
-        repository: registry.aluvian.io/aluvian-hq/alert-router
       runs:
         secretName: runs-alert-router-ee
       notices:
