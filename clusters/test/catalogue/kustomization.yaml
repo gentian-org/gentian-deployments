@@ -1146,6 +1146,7 @@ resources:
 - builds/mcp-gateway-ee-6af249cb7855.yaml
 - builds/notary-ee-785beccf4a9f.yaml
 - builds/notify-me-bd915618916a.yaml
+- builds/notify-people-64954a1db624.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
