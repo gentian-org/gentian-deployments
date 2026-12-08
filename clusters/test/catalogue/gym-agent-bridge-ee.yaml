@@ -37,7 +37,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.ad196a6"
+  version: "0.1.0-main.0ad40f9"
   requires:
     platform: ">=0.5"
     services:
@@ -83,7 +83,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: gym-agent-bridge
-      version: "0.1.0-main.ad196a6"
+      version: "0.1.0-main.0ad40f9"
     valueMapping:
       # The workspace's realm: the audience of the projected service account
       # token the partner client presents.
