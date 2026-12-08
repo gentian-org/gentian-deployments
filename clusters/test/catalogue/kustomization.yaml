@@ -1140,6 +1140,7 @@ resources:
 - builds/voles-agent-bridge-ee-29955df1c3b2.yaml
 - voles-ee.yaml
 - builds/voles-ee-da919c147c74.yaml
+- builds/voles-ee-cf761d8253c6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
