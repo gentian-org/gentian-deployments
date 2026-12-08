@@ -69,8 +69,10 @@ spec:
     - install: voles-ee
       privilege: egress/store
       approver: a9beb3d3-a909-46da-9841-6eb210a7ca01
-      approvedAt: 2026-11-26T22:02:36Z
+      approvedAt: 2026-12-08T07:13:43Z
+      reason: "Voles reads the Gym's verdict keys"
       hosts:
+        - "gym-service.aluvian.io"
         - "store-service.aluvian.io"
     - install: voles-ee
       privilege: egress/usage-reports
