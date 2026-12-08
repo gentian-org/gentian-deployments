@@ -1152,6 +1152,12 @@ resources:
 - builds/voles-agent-bridge-ee-40cfe8572095.yaml
 - builds/nextcloud-base-ce-f41dc5ee76fa.yaml
 - builds/paperless-ngx-ce-8fbb6168e932.yaml
+- builds/operations-console-ee-e72cc18148ad.yaml
+- builds/backup-scheduler-ee-1c33ff00c349.yaml
+- builds/operations-sync-ee-dbe9bbcd6499.yaml
+- builds/alert-router-ee-586d2255b627.yaml
+- builds/app-store-pe-23e67ce474a8.yaml
+- builds/aluvian-center-pe-d50e4c6df684.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
