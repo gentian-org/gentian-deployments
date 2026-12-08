@@ -1164,6 +1164,7 @@ resources:
 - builds/alert-router-ee-a311ab25b411.yaml
 - builds/app-store-pe-94ca5e312f29.yaml
 - builds/aluvian-center-pe-21a9e8e2068a.yaml
+- builds/chaperone-ee-aef3d0666f82.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
