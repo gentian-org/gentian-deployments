@@ -1138,7 +1138,6 @@ resources:
 - builds/odoo-agent-bridge-ee-7f1ff63dfff7.yaml
 - builds/test-echo-d4254ce5518e.yaml
 - builds/voles-agent-bridge-ee-29955df1c3b2.yaml
-- voles-ee.yaml
 - builds/voles-ee-da919c147c74.yaml
 - builds/voles-ee-cf761d8253c6.yaml
 - builds/chaperone-ee-86bb7d0d7c28.yaml
@@ -1218,4 +1217,3 @@ patches:
 - path: operations-sync-ee.bundle.yaml
 - path: gym-agent-bridge-ee.bundle.yaml
 - path: alert-router-ee.bundle.yaml
-- path: voles-ee.bundle.yaml
