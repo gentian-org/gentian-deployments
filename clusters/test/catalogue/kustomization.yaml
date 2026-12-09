@@ -1213,6 +1213,7 @@ resources:
 - builds/voles-ee-5936396db478.yaml
 - builds/voles-ee-2c804ab2d27b.yaml
 - builds/voles-ee-ebbe58909c6d.yaml
+- builds/chaperone-ee-9903e605be2c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
