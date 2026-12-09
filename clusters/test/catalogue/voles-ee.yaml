@@ -175,14 +175,6 @@ spec:
             store-service.aluvian.io. Reads the public keys of the Gentian Gym at
             gym-service.aluvian.io, to check the verdict it signed on a graph
             before that graph runs; nothing is sent there.
-        - name: repository
-          hostsAtApproval: true
-          reason: >-
-            Exchanges commits with the git repository the workspace named in
-            the credential "Voles repository", over https: fetches its branch
-            and pushes the versions written in Voles. The host is the
-            repository's, so the approver names it. Unanswered, Voles keeps
-            the graphs in its own repository, in its database.
         - name: usage-reports
           reason: >-
             Sends what was run, signed, to Aluvian's commerce service, which
@@ -287,9 +279,9 @@ spec:
           GitHub a fine-grained personal access token with read and write
           access to the repository's contents, with username x-access-token.
           The branch is main unless you name another. Until this is set,
-          Voles keeps the graphs in its own repository. Voles reaches the
-          repository's host once the workspace's perimeter approver has
-          approved it, as the host of the egress request "repository".
+          Voles keeps the graphs in its own repository. The repository's
+          host has to be one this workspace's network lets Voles reach;
+          the profile asks for none.
         fields:
           - key: url
             format: url

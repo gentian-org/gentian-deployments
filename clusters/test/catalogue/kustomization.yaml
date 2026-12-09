@@ -1207,6 +1207,7 @@ resources:
 - builds/test-echo-f28b60a7cb93.yaml
 - builds/voles-agent-bridge-ee-8931751f8489.yaml
 - builds/voles-ee-51209c5fdda8.yaml
+- builds/voles-ee-95368210a822.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
