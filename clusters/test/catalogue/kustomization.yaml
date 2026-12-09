@@ -1204,6 +1204,7 @@ resources:
 - builds/notify-me-f6b9b67ffb2f.yaml
 - builds/notify-people-a8dc58c06657.yaml
 - builds/odoo-agent-bridge-ee-cce1936b76f4.yaml
+- builds/test-echo-f28b60a7cb93.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
