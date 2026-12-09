@@ -134,9 +134,9 @@ spec:
     defaultGrant: true
   - profile: mcp-gateway-ee
     cameWith: voles-ee
-    digest: sha256:fc4050c4f10c7951361a3127d5380203089c55eb636eaff87a987fe22de9336d
+    digest: sha256:3a7dbdaf36b0e7bf8363af6dad3a04b1324cb94e63b24edd6c14a1dc4d935974
     catalogue: aluvian
-    movedAt: 2026-12-09T18:02:32Z
+    movedAt: 2026-12-09T18:29:29Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: notary-ee
