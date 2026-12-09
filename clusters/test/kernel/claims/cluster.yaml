@@ -104,6 +104,7 @@ spec:
     providers:
       - name: mistral
         displayName: Mistral
+        api: mistral
         apiBase: https://api.mistral.ai/v1
         apiKeyProperty: mistral_api_key
         models:
