@@ -111,7 +111,7 @@ spec:
       # app, whose address the chart takes from the editor's host.
       store:
         url: https://store-service.aluvian.io
-      # Aluvian's Gym, whose public keys a verdict it signed is checked
+      # The Gentian Gym, whose public keys a verdict it signed is checked
       # with before a run of the graph it judged (voles docs/verdicts.md).
       gym:
         url: https://gym-service.aluvian.io
@@ -172,7 +172,7 @@ spec:
           reason: >-
             Publishes a person's graphs and runsets to the Aluvian store and
             fetches the ones they take from it, as that person, at
-            store-service.aluvian.io. Reads the public keys of Aluvian's Gym at
+            store-service.aluvian.io. Reads the public keys of the Gentian Gym at
             gym-service.aluvian.io, to check the verdict it signed on a graph
             before that graph runs; nothing is sent there.
         - name: repository
