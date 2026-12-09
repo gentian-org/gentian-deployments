@@ -1219,6 +1219,7 @@ resources:
 - builds/notary-ee-185ccdc61627.yaml
 - builds/notify-me-34e002bb67cd.yaml
 - builds/notify-people-109684d097e5.yaml
+- builds/odoo-agent-bridge-ee-7295e25729ce.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
