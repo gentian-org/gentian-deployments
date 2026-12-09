@@ -46,6 +46,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: open-webui-ce
+    digest: sha256:01f6a175956e0d95c54370ce66a887531abb846ce451073958a1571d5ec20126
+    catalogue: gentian
   - profile: porter
     placed: true
   - profile: homesync
