@@ -1197,6 +1197,7 @@ resources:
 - builds/voles-ee-7709423ff483.yaml
 - builds/voles-ee-64accbaaf570.yaml
 - builds/voles-ee-71d9557689bf.yaml
+- builds/chaperone-ee-3964f85ac649.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
