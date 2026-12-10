@@ -31,21 +31,19 @@ spec:
   # It asks the registrar with a person's token, which a platform-trust
   # component alone may be given the address of.
   trustTier: platform
-  version: "0.1.0-main.0ad40f9"
+  version: "0.1.0-main.e10a659"
   placement:
     tenants: platform
   package:
     chart:
       repository: "oci://ghcr.io/aluvian-hq/charts"
       name: alert-router
-      version: "0.1.0-main.0ad40f9"
+      version: "0.1.0-main.e10a659"
     valueMapping:
+      # A placed component is given its database as a Secret holding
+      # DATABASE_URL, by name.
       database:
-        hostKey: database.host
-        portKey: database.port
-        nameKey: database.name
-        userKey: database.user
-        passwordKey: database.password
+        secretNameKey: database.secretName
       platform:
         clusterKey: cluster
         # Naming the key is what lets the router reach the registrar.
