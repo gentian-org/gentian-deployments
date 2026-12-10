@@ -1253,6 +1253,7 @@ resources:
 - builds/chaperone-ee-772a73ab861c.yaml
 - builds/gym-agent-bridge-ee-124595919b8c.yaml
 - builds/mcp-gateway-ee-7360a69a1ca7.yaml
+- builds/notary-ee-b93100c88253.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
