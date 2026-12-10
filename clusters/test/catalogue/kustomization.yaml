@@ -1254,6 +1254,7 @@ resources:
 - builds/gym-agent-bridge-ee-124595919b8c.yaml
 - builds/mcp-gateway-ee-7360a69a1ca7.yaml
 - builds/notary-ee-b93100c88253.yaml
+- builds/notify-me-1d20435cdb72.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
