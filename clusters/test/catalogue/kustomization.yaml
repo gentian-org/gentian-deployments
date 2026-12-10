@@ -1259,6 +1259,7 @@ resources:
 - builds/odoo-agent-bridge-ee-4f6e2c5881d2.yaml
 - builds/test-echo-6650bb18a392.yaml
 - builds/voles-agent-bridge-ee-2472cdfe5189.yaml
+- builds/voles-ee-5b0c1c317a8c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
