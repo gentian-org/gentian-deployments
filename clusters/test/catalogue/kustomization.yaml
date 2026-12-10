@@ -1249,6 +1249,7 @@ resources:
 - builds/aluvian-center-pe-83bc2da2f6a2.yaml
 - builds/voles-ee-19fd2a6452e3.yaml
 - builds/voles-ee-7aad22a2c6c1.yaml
+- builds/voles-ee-7ed2b99b1d81.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
