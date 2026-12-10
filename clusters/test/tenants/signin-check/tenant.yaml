@@ -66,3 +66,6 @@ spec:
     setBy: "admin@gentian-os.org"
     setAt: "2026-12-09T14:46:28Z"
     setAtCreation: true
+  storeTerms:
+    version: "2026-10"
+    acceptedAt: "2026-12-10T07:44:09Z"
