@@ -119,7 +119,6 @@ resources:
 - builds/aluvian-center-pe-8ba45b672105.yaml
 - mail-agent-bridge-ee.yaml
 - nextcloud-agent-bridge-ee.yaml
-- builds/nextcloud-agent-bridge-ee-0d0847f89327.yaml
 - granola-agent-bridge-ee.yaml
 - builds/granola-agent-bridge-ee-1e7b8e8c1cef.yaml
 - paperless-ngx-agent-bridge-ee.yaml
@@ -130,6 +129,7 @@ resources:
 - builds/mail-agent-bridge-ee-d37190fbe535.yaml
 - builds/mcp-gateway-ee-87ba33af1648.yaml
 - builds/nextcloud-agent-bridge-ee-1697a9391132.yaml
+- builds/notary-ee-c55bc73a92fe.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
