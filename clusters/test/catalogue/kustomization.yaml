@@ -105,7 +105,6 @@ resources:
 - builds/openproject-ce-b098677f3fb5.yaml
 - builds/paperless-ngx-ce-491f488a1ea3.yaml
 - builds/vikunja-ce-dee35dbd745c.yaml
-- builds/test-echo-21585bf8ba8f.yaml
 - builds/voles-agent-bridge-ee-bbccf4874514.yaml
 - builds/operations-console-ee-0e1831cbf7c6.yaml
 - builds/backup-scheduler-ee-177cd4ff037e.yaml
@@ -130,6 +129,7 @@ resources:
 - builds/odoo-agent-bridge-ee-33cf0a5c089e.yaml
 - builds/paperless-ngx-agent-bridge-ee-15b3dd0ceebc.yaml
 - builds/test-echo-547b4b2c3586.yaml
+- builds/voles-agent-bridge-ee-8ffc4b4c2293.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
