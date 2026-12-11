@@ -1295,6 +1295,7 @@ resources:
 - builds/app-store-pe-ca6fbb7293a9.yaml
 - builds/aluvian-center-pe-4ed65fd1cc18.yaml
 - builds/voles-ee-20b8a1c8d418.yaml
+- builds/voles-ee-100cc894deb5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
