@@ -86,7 +86,11 @@ spec:
       granted:
       - webdav:read
       - webdav:write
-    grantedAt: "2026-11-23T21:12:31Z"
+    - contract: calendar-store
+      granted:
+      - caldav:read
+      - caldav:write
+    grantedAt: "2026-12-11T22:35:34Z"
     grantedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
   - app: vikunja-ce
     consume:
