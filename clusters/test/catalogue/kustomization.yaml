@@ -105,7 +105,6 @@ resources:
 - builds/openproject-ce-b098677f3fb5.yaml
 - builds/paperless-ngx-ce-491f488a1ea3.yaml
 - builds/vikunja-ce-dee35dbd745c.yaml
-- builds/chaperone-ee-1ef078b6f9d9.yaml
 - builds/gym-agent-bridge-ee-5fd53674d924.yaml
 - builds/mcp-gateway-ee-cd9145ec6f3d.yaml
 - builds/notary-ee-ebb5e6d63ffa.yaml
@@ -130,6 +129,7 @@ resources:
 - builds/paperless-ngx-agent-bridge-ee-c6fd2c21f1c4.yaml
 - builds/voles-ee-fdfe587c6915.yaml
 - builds/chaperone-ee-d835ecf44c7b.yaml
+- builds/gym-agent-bridge-ee-39b826c6ed47.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
