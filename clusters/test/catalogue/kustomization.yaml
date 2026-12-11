@@ -1278,6 +1278,7 @@ resources:
 - builds/odoo-base-ce-3d05eebafb05.yaml
 - builds/openproject-ce-b098677f3fb5.yaml
 - builds/paperless-ngx-ce-491f488a1ea3.yaml
+- builds/vikunja-ce-dee35dbd745c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
