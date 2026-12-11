@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: gym-agent-bridge-ee
-    digest: sha256:124595919b8c2d16a3b226fcade0666c2155085f2defb64756ac338942186f16
+    digest: sha256:d6547a1e806725e6203098f8b30c1417fdead1558e9d722448330eb9bd6e8457
     catalogue: aluvian
-    movedAt: 2026-12-10T17:22:08Z
+    movedAt: 2026-12-11T08:10:42Z
     movedBy: policy:latest
   - profile: vikunja-ce
     digest: sha256:2f0661b4e60d84efeefd8c8803c9fcf71ded8507ffc94aa6529fdbab88c64193
