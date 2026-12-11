@@ -1,0 +1,197 @@
+# Granola, for the tenant's agents: the meetings, notes and transcripts of a
+# person's Granola account, read as that person. Nothing runs in the tenant:
+# the tool server is Granola's own, outside the cluster, and each person signs
+# in there on the connections page. The tools below are the ones that may be
+# called, as reviewed; all of them read. Granola's tools that write notes,
+# titles, summaries and folders are not among them.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: granola-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: granola-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  launch: none
+  trustTier: certified
+  version: "0.1.0"
+  requires:
+    platform: ">=0.5"
+    privileges:
+      egress:
+        - name: granola
+          hosts: [mcp.granola.ai, mcp-auth.granola.ai]
+          reason: >-
+            Calls Granola's tool server, mcp.granola.ai, over https, as the
+            person a call is made for, and Granola's sign-in server,
+            mcp-auth.granola.ai, where that person signs in.
+  package:
+    api:
+      baseUrl: https://mcp.granola.ai/mcp
+      tenantBinding: none
+  bridge:
+    ways:
+      - name: tools
+        caller: agents
+        callee: outside
+        protocol: mcp
+        speaksAs: person
+        outside:
+          signIn:
+            oauth:
+              issuer: https://mcp-auth.granola.ai
+              scopes: [mcp]
+          tools:
+            - name: get-account-info
+              tool: get_account_info
+              version: 1
+              class: read
+              description: >-
+                Says whose Granola account the calls are made for: its
+                e-mail address, its workspaces, which notes the connection
+                may search, and the server's current time.
+              inputSchema:
+                type: object
+                properties: {}
+            - name: search-meetings
+              tool: search_meetings
+              version: 1
+              class: read
+              description: >-
+                Finds the person's meetings by what they were about, by
+                words, by participant, by folder or by date, and lists
+                those to come. Searches titles, summaries and the person's
+                own notes, never transcripts. Without a query, words or a
+                participant it lists the last 7 days, newest first. Answers
+                text: each meeting's id, title, date, participants, folders
+                and note headings; call again with next_cursor for the next
+                page.
+              inputSchema:
+                type: object
+                properties:
+                  query: {type: string, minLength: 1, maxLength: 500, description: "What the meeting was about, in plain words; ranks by relevance."}
+                  keywords:
+                    type: array
+                    minItems: 1
+                    items: {type: string, minLength: 1}
+                    description: "Words to find in titles, summaries or the person's notes. Every word of one string has to be there; the strings are alternatives."
+                  participant: {type: string, maxLength: 200, description: "A whole name, e-mail address, company or domain among the participants or in the title."}
+                  from_date: {type: string, description: "Only meetings on or after this ISO date or time."}
+                  to_date: {type: string, description: "Only meetings on or before this ISO date or time."}
+                  updated_after: {type: string, description: "Only notes whose summary or content changed after this ISO date or time."}
+                  folder_id: {type: string, description: "Only meetings in this folder or the folders in it, as list-meeting-folders answers it."}
+                  attended_only: {type: boolean, description: "Only meetings the person captured or is listed in."}
+                  captured_by_me_only: {type: boolean, description: "Only notes the person captured."}
+                  workspace_only: {type: boolean, description: "Only meetings the whole workspace sees."}
+                  limit: {type: integer, minimum: 1, description: "Meetings per page; 30 where absent, 100 at the most."}
+                  max_participants: {type: integer, minimum: 0, description: "How many participants to list per meeting; all where absent."}
+                  cursor: {type: string, maxLength: 2048, description: "next_cursor of the call before; absent, the first page."}
+            - name: get-meetings
+              tool: get_meetings
+              version: 1
+              class: read
+              description: >-
+                Reads up to ten meetings by id: the person's own notes, the
+                summary, who took part, and where the note is. No
+                transcript. Answers text; meetings that did not fit are
+                named to read next.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [meeting_ids]
+                properties:
+                  meeting_ids:
+                    type: array
+                    minItems: 1
+                    maxItems: 10
+                    items: {type: string}
+                    description: "The meetings: ids as search-meetings answers them, or Granola note addresses."
+                  attachments:
+                    type: string
+                    enum: [list, count, none]
+                    description: "list (default) names each meeting's attachments, count says how many, none leaves them out."
+                  max_participants: {type: integer, minimum: 0, description: "How many participants to list per meeting; all where absent."}
+            - name: get-meeting-transcript
+              tool: get_meeting_transcript
+              version: 1
+              class: read
+              description: >-
+                The transcript of a meeting as it was spoken, a page at a
+                time: call again with next_offset as offset for the next
+                page. With chunk_ids it reads the passages search-transcripts
+                found instead. A meeting without a transcript says why.
+              inputSchema:
+                type: object
+                required: [meeting_ids]
+                properties:
+                  meeting_ids:
+                    type: array
+                    minItems: 1
+                    maxItems: 10
+                    items: {type: string}
+                    description: "The meetings (ten at the most); with chunk_ids, one."
+                  chunk_ids:
+                    type: array
+                    minItems: 1
+                    maxItems: 10
+                    items: {type: integer, minimum: 0}
+                    description: "Passages of one meeting to read instead of the whole, as search-transcripts names them."
+                  transcript_version: {type: string, minLength: 1, maxLength: 200, description: "With chunk_ids: the version search-transcripts answered."}
+                  offset: {type: integer, minimum: 0, description: "Where to go on: next_offset of the call before."}
+                  max_chars: {type: integer, minimum: 1000, description: "The size of a page; 40000 where absent."}
+                  include_timestamps: {type: boolean, description: "Put the time in front of each turn. Keep the same value when going on from next_offset."}
+            - name: search-transcripts
+              tool: search_transcripts
+              version: 1
+              class: read
+              description: >-
+                Finds words in what was said in the person's meetings and
+                answers the passages, with the chunk ids and the transcript
+                version get-meeting-transcript reads them by. Matching is
+                literal: give the other spellings as further keywords.
+                Needs keywords or a query.
+              inputSchema:
+                type: object
+                properties:
+                  keywords:
+                    type: array
+                    minItems: 1
+                    items: {type: string, minLength: 1, maxLength: 100}
+                    description: "Words to find. Every word of one string has to be in one passage; the strings are alternatives."
+                  query: {type: string, minLength: 1, maxLength: 500, description: "What was discussed, in plain words; ranks the passages found."}
+                  meeting_ids:
+                    type: array
+                    maxItems: 100
+                    items: {type: string}
+                    description: "Only these meetings; all the person may read where absent."
+                  participant: {type: string, maxLength: 200, description: "A whole name, e-mail address, company or domain among the participants or the speakers."}
+                  attendee_emails:
+                    type: array
+                    minItems: 1
+                    maxItems: 20
+                    items: {type: string}
+                    description: "Only meetings one of these addresses was invited to."
+                  attendee_domains:
+                    type: array
+                    minItems: 1
+                    maxItems: 20
+                    items: {type: string}
+                    description: "Only meetings somebody at one of these domains was invited to."
+                  from_date: {type: string, description: "Only meetings on or after this ISO date or time."}
+                  to_date: {type: string, description: "Only meetings on or before this ISO date or time."}
+                  limit: {type: integer, minimum: 1, description: "Passages per page with meeting_ids, meetings per page without; 10 where absent, 20 at the most."}
+                  cursor: {type: string, description: "next_cursor of the call before; absent, the first page."}
+            - name: list-meeting-folders
+              tool: list_meeting_folders
+              version: 1
+              class: read
+              description: >-
+                Lists the folders the person's meetings are kept in: id,
+                title, description, how many notes, who sees them, and what
+                the person may do there.
+              inputSchema:
+                type: object
+                properties:
+                  limit: {type: integer, minimum: 1, description: "Folders per page; 100 where absent and at the most."}
+                  offset: {type: integer, minimum: 0, description: "How many folders to skip: next_offset of the call before."}
