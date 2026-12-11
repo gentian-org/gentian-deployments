@@ -1306,6 +1306,7 @@ resources:
 - builds/test-echo-28a77bc7aa96.yaml
 - builds/voles-agent-bridge-ee-5d7af6d20aa0.yaml
 - builds/gym-agent-bridge-ee-d19b50edf45a.yaml
+- builds/voles-ee-4a67a5d2d1b5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
