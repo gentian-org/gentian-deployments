@@ -1,0 +1,88 @@
+# The Paperless agent bridge: turns a tenant's Paperless-ngx into tools for
+# programs that act for a person -- Voles' agents, and a person's assistant
+# through the MCP gateway: search and read the person's documents, file them
+# and hand in a scan. An MCP server at paperless-agent-bridge:8765/mcp whose
+# tools are a fixed table (services/paperless-agent-bridge/server.py) over
+# Paperless' REST API.
+#
+# It holds no credential of Paperless. Each call carries the token the
+# tenant's chaperone obtained for the person and paperless-ngx-ce, which goes
+# on to Paperless' API, so Paperless decides what the call may see and
+# change, and its log names the person. Paperless takes that token from the
+# build of paperless-ngx-ce that runs gentian-apps' own image
+# (images/paperless-ngx) and names realmTokens.audience; an earlier build
+# answers every call with 401. A person who has never signed in to Paperless
+# has no account there, and their calls are refused until they have.
+# Reading and changing only: deleting a document is not offered. As an agent
+# bridge it reaches paperless-ngx-ce and nothing else in the tenant, and only
+# the tenant's components that speak as a person reach it.
+#
+# It comes with Voles: the store lists it on Paperless' page, and only a
+# tenant holding voles-ee may acquire or pull it (services/store,
+# STORE_AGENT_BRIDGES_REQUIRE). The chart and image are private packages of
+# ghcr.io/aluvian-hq, pulled through registry.aluvian.io with the credential
+# the store minted at acquisition.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: paperless-ngx-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: paperless-ngx-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  # Nobody opens it: agents call it.
+  launch: none
+  trustTier: certified
+  version: "0.1.0-main.c7807ee"
+  requires:
+    platform: ">=0.5"
+  bridge:
+    app:
+      # Paperless' REST API at version 10, which every build of
+      # paperless-ngx-ce serves: no version is named.
+      profile: paperless-ngx-ce
+    ways:
+      # The tenant's agents call its tools, as the person they act for.
+      # The endpoint is where the tool server answers: the platform tells
+      # the components that call tools for a person (the chaperone) that it
+      # is there.
+      - name: tools
+        caller: agents
+        callee: app
+        protocol: mcp
+        speaksAs: person
+        endpoint:
+          service: paperless-agent-bridge
+          port: 8765
+          path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible.
+        tools:
+          - {name: search-documents, version: 1, class: read}
+          - {name: get-document, version: 1, class: read}
+          - {name: get-document-text, version: 1, class: read}
+          - {name: list-tags, version: 1, class: read}
+          - {name: list-correspondents, version: 1, class: read}
+          - {name: list-document-types, version: 1, class: read}
+          - {name: list-custom-fields, version: 1, class: read}
+          - {name: get-task, version: 1, class: read}
+          - {name: upload-document, version: 1, class: change}
+          - {name: update-document, version: 1, class: change}
+          - {name: create-tag, version: 1, class: change}
+  package:
+    chart:
+      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      name: paperless-agent-bridge
+      version: "0.1.0-main.c7807ee"
+    extraValues:
+      # The Service callers reach the agent bridge at.
+      fullnameOverride: paperless-agent-bridge
+      # The chart's own image, through the registry; its tag stays the
+      # chart's, which names the build it was packaged from.
+      image:
+        repository: registry.aluvian.io/aluvian-hq/paperless-agent-bridge
+      # paperless-ngx-ce's Service, in the same namespace.
+      paperlessUrl: http://paperless-ngx-ce:8000

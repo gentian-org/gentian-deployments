@@ -127,6 +127,8 @@ resources:
 - builds/nextcloud-agent-bridge-ee-0d0847f89327.yaml
 - granola-agent-bridge-ee.yaml
 - builds/granola-agent-bridge-ee-1e7b8e8c1cef.yaml
+- paperless-ngx-agent-bridge-ee.yaml
+- builds/paperless-ngx-agent-bridge-ee-c6fd2c21f1c4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -191,3 +193,4 @@ patches:
 - path: mail-agent-bridge-ee.bundle.yaml
 - path: nextcloud-agent-bridge-ee.bundle.yaml
 - path: granola-agent-bridge-ee.bundle.yaml
+- path: paperless-ngx-agent-bridge-ee.bundle.yaml
