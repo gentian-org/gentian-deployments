@@ -123,6 +123,8 @@ resources:
 - builds/aluvian-center-pe-8ba45b672105.yaml
 - mail-agent-bridge-ee.yaml
 - builds/mail-agent-bridge-ee-10c1cf5088c6.yaml
+- nextcloud-agent-bridge-ee.yaml
+- builds/nextcloud-agent-bridge-ee-0d0847f89327.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -185,3 +187,4 @@ patches:
 - path: alert-router-ee.bundle.yaml
 - path: voles-ee.bundle.yaml
 - path: mail-agent-bridge-ee.bundle.yaml
+- path: nextcloud-agent-bridge-ee.bundle.yaml
