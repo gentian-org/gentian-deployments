@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: mail-agent-bridge-ee
+    digest: sha256:10c1cf5088c6ed9a59f9915d9ebc1c8a843d37c8fb1d624597efb614d8f04ac3
+    catalogue: aluvian
   - profile: gym-agent-bridge-ee
     digest: sha256:5fd53674d924839942e178f3ba2014bb3202fef3ab33c882b87ab6da8e66f75d
     catalogue: aluvian
