@@ -118,10 +118,10 @@ resources:
 - builds/odoo-agent-bridge-ee-400ae090b173.yaml
 - builds/test-echo-28a77bc7aa96.yaml
 - builds/voles-agent-bridge-ee-5d7af6d20aa0.yaml
-- builds/gym-agent-bridge-ee-d19b50edf45a.yaml
 - builds/voles-ee-4a67a5d2d1b5.yaml
 - builds/chaperone-ee-1ef078b6f9d9.yaml
 - builds/gym-agent-bridge-ee-5fd53674d924.yaml
+- builds/mcp-gateway-ee-cd9145ec6f3d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
