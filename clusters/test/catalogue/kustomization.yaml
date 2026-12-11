@@ -1275,6 +1275,7 @@ resources:
 - builds/test-echo-379e9b04f3af.yaml
 - builds/voles-agent-bridge-ee-c10fee9063bd.yaml
 - builds/nextcloud-base-ce-bfc909175f5b.yaml
+- builds/odoo-base-ce-3d05eebafb05.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
