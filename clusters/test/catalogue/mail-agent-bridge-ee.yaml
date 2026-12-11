@@ -35,7 +35,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.c7807ee"
+  version: "0.1.0-main.b4f98c8"
   requires:
     platform: ">=0.5"
     services:
@@ -82,7 +82,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: mail-agent-bridge
-      version: "0.1.0-main.c7807ee"
+      version: "0.1.0-main.b4f98c8"
     valueMapping:
       imap:
         hostKey: mail.imap.host
