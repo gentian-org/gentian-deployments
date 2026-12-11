@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: nextcloud-agent-bridge-ee
+    digest: sha256:0d0847f89327ffe8884c1b6c4de1f21b597742482d4b00dfb8bbd7d1db5202ea
+    catalogue: aluvian
   - profile: mail-agent-bridge-ee
     digest: sha256:10c1cf5088c6ed9a59f9915d9ebc1c8a843d37c8fb1d624597efb614d8f04ac3
     catalogue: aluvian
