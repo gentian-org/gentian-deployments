@@ -48,10 +48,10 @@ spec:
     movedBy: policy:latest
     positions: [core-team]
   - profile: openproject-ce
-    digest: sha256:8188bd8477b896d1ece00d8858c9ea65c69d4f24b49b690fc46193ec6497f501
+    digest: sha256:b098677f3fb5ae4f8f88ddfc310c9ddaf10e99c282f807808720a91f37e3bd9c
     catalogue: gentian
-    movedAt: 2026-12-07T17:16:54Z
-    movedBy: admin@gentian-os.org
+    movedAt: 2026-12-11T08:45:48Z
+    movedBy: policy:latest
   - profile: gridcraft-ce
     digest: sha256:e6ae81c01c6129d44cf516e68f2f6beb6d71a03a26d28597f2c1c0015092ef78
     catalogue: gentian
