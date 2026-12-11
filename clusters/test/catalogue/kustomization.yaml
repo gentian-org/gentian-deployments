@@ -105,7 +105,6 @@ resources:
 - builds/openproject-ce-b098677f3fb5.yaml
 - builds/paperless-ngx-ce-491f488a1ea3.yaml
 - builds/vikunja-ce-dee35dbd745c.yaml
-- builds/mcp-gateway-ee-cd9145ec6f3d.yaml
 - builds/notary-ee-ebb5e6d63ffa.yaml
 - builds/notify-me-914537ef00a5.yaml
 - builds/notify-people-8c8a341f0769.yaml
@@ -130,6 +129,7 @@ resources:
 - builds/gym-agent-bridge-ee-39b826c6ed47.yaml
 - builds/mail-agent-bridge-ee-d37190fbe535.yaml
 - builds/mcp-gateway-ee-87ba33af1648.yaml
+- builds/nextcloud-agent-bridge-ee-1697a9391132.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
