@@ -122,6 +122,12 @@ resources:
 - builds/odoo-agent-bridge-ee-efcb8c824bee.yaml
 - builds/test-echo-21585bf8ba8f.yaml
 - builds/voles-agent-bridge-ee-bbccf4874514.yaml
+- builds/operations-console-ee-0e1831cbf7c6.yaml
+- builds/backup-scheduler-ee-177cd4ff037e.yaml
+- builds/operations-sync-ee-c97d7039e516.yaml
+- builds/alert-router-ee-51326c62c2e3.yaml
+- builds/app-store-pe-3c2362ac7359.yaml
+- builds/aluvian-center-pe-8ba45b672105.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

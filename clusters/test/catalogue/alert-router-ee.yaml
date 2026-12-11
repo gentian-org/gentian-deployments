@@ -31,14 +31,14 @@ spec:
   # It asks the registrar with a person's token, which a platform-trust
   # component alone may be given the address of.
   trustTier: platform
-  version: "0.1.0-main.b9f99d4"
+  version: "0.1.0-main.c7807ee"
   placement:
     tenants: platform
   package:
     chart:
       repository: "oci://ghcr.io/aluvian-hq/charts"
       name: alert-router
-      version: "0.1.0-main.b9f99d4"
+      version: "0.1.0-main.c7807ee"
     valueMapping:
       # A placed component is given its database as a Secret holding
       # DATABASE_URL, by name.
