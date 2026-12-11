@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: paperless-ngx-agent-bridge-ee
+    digest: sha256:c6fd2c21f1c45e4a5d1bbf2bb36d3d43bcedc2298703cfd3fc1df61da478e1ad
+    catalogue: aluvian
   - profile: granola-agent-bridge-ee
     digest: sha256:1e7b8e8c1cef2b39803a1471e311b367d86c9bb481a4cf9c5ed5fb8f6efabd23
     catalogue: aluvian
