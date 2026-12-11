@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: granola-agent-bridge-ee
+    digest: sha256:1e7b8e8c1cef2b39803a1471e311b367d86c9bb481a4cf9c5ed5fb8f6efabd23
+    catalogue: aluvian
   - profile: nextcloud-agent-bridge-ee
     digest: sha256:0d0847f89327ffe8884c1b6c4de1f21b597742482d4b00dfb8bbd7d1db5202ea
     catalogue: aluvian
