@@ -1299,6 +1299,7 @@ resources:
 - builds/voles-ee-af1634edacf2.yaml
 - builds/chaperone-ee-e0f912f2460c.yaml
 - builds/mcp-gateway-ee-143cac02d497.yaml
+- builds/notary-ee-578568b68768.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

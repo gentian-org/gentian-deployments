@@ -38,12 +38,12 @@ spec:
   launch: none
   # The rights check is given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.b9f99d4"
+  version: "0.1.0-main.a2ea6c7"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: notary
-      version: "0.1.0-main.b9f99d4"
+      version: "0.1.0-main.a2ea6c7"
     valueMapping:
       database:
         hostKey: database.host
