@@ -43,8 +43,10 @@ spec:
     digest: sha256:1e7b8e8c1cef2b39803a1471e311b367d86c9bb481a4cf9c5ed5fb8f6efabd23
     catalogue: aluvian
   - profile: nextcloud-agent-bridge-ee
-    digest: sha256:0d0847f89327ffe8884c1b6c4de1f21b597742482d4b00dfb8bbd7d1db5202ea
+    digest: sha256:1697a939113290998f8171f4ba74833573598d8c289af99fcf3b05129ed2d9e7
     catalogue: aluvian
+    movedAt: 2026-12-11T23:43:31Z
+    movedBy: policy:latest
   - profile: mail-agent-bridge-ee
     digest: sha256:d37190fbe5351fe7240b0255e15733c2e8423985303d5ac2b43ba87220da6e78
     catalogue: aluvian
