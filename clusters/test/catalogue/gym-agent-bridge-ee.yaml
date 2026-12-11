@@ -1,6 +1,6 @@
 # The Gym agent bridge: Aluvian's feedback on a graph as a tool any graph can
-# call -- the chat drafts, asks for feedback, improves, asks again, and answers
-# the person once the feedback says the graph is fine. An MCP server at
+# call -- the chat drafts and hands the draft in, and the Gym answers with the
+# improved graph, what it found and what it changed. An MCP server at
 # gym-agent-bridge:8765/mcp with two tools (services/gym-agent-bridge/server.py):
 # ask-for-feedback and get-feedback.
 #
@@ -37,7 +37,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.a2ea6c7"
+  version: "0.1.0-main.c7807ee"
   requires:
     platform: ">=0.5"
     services:
@@ -53,7 +53,9 @@ spec:
         - name: gym
           reason: >-
             Sends a graph a person's run asks feedback on to the Gentian Gym at
-            gym-service.aluvian.io, over https, and reads the answer.
+            gym-service.aluvian.io, over https, with what the person asked
+            for and the names of the workspace's agent bridges, their tools
+            and its actions, and reads the answer.
           hosts: [gym-service.aluvian.io]
   bridge:
     # No app: it reaches the Gym where it runs, a partner's service, not an
@@ -83,7 +85,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: gym-agent-bridge
-      version: "0.1.0-main.a2ea6c7"
+      version: "0.1.0-main.c7807ee"
     valueMapping:
       # The workspace's realm: the audience of the projected service account
       # token the partner client presents.

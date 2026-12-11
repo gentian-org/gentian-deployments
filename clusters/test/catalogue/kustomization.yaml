@@ -111,7 +111,6 @@ resources:
 - builds/alert-router-ee-a8668e64f444.yaml
 - builds/app-store-pe-ca6fbb7293a9.yaml
 - builds/aluvian-center-pe-4ed65fd1cc18.yaml
-- builds/chaperone-ee-e0f912f2460c.yaml
 - builds/mcp-gateway-ee-143cac02d497.yaml
 - builds/notary-ee-578568b68768.yaml
 - builds/notify-me-1ec7ecd0f802.yaml
@@ -122,6 +121,7 @@ resources:
 - builds/gym-agent-bridge-ee-d19b50edf45a.yaml
 - builds/voles-ee-4a67a5d2d1b5.yaml
 - builds/chaperone-ee-1ef078b6f9d9.yaml
+- builds/gym-agent-bridge-ee-5fd53674d924.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
