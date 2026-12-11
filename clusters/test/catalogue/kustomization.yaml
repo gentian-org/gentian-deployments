@@ -128,8 +128,8 @@ resources:
 - builds/granola-agent-bridge-ee-1e7b8e8c1cef.yaml
 - paperless-ngx-agent-bridge-ee.yaml
 - builds/paperless-ngx-agent-bridge-ee-c6fd2c21f1c4.yaml
-- builds/voles-ee-d2613e287281.yaml
 - builds/voles-ee-fdfe587c6915.yaml
+- builds/chaperone-ee-d835ecf44c7b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
