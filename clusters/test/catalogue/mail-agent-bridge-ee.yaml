@@ -1,0 +1,99 @@
+# The mail agent bridge: a person's mailbox on the platform's mail server as
+# tools for programs that act for that person -- their assistant through the
+# MCP gateway, and Voles' agents: list folders, search, read a message, mark
+# it read, flag it, move it, write a draft, and send. An MCP server at
+# mail-agent-bridge:8765/mcp whose tools are a fixed table
+# (services/mail-agent-bridge/server.py), each with its class: reading,
+# changing (each can be taken back), and send-message, which cannot, and
+# which the chaperone carries out only after the person has confirmed that
+# very message.
+#
+# It connects no app: it reaches the platform's mail server, at the
+# addresses the platform publishes (imap.<domain>:993, mail.<domain>:587).
+# The chaperone asks the rights check for the agent bridge itself, so whoever
+# holds a role on it may let a program work with their own mail; nobody
+# reaches anybody else's mailbox through it.
+#
+# It holds no credential of any mailbox, no client in the realm and no
+# secret. Each call carries the token the chaperone obtained for the person
+# and this agent bridge, with the scope "mailbox", which the mail server takes
+# as the person's sign-in (XOAUTH2) for their own mailbox; the agent bridge
+# signs in with it for that one call.
+#
+# The chaperone asks for that scope because this entry declares
+# mail.imap.tokenSignIn, and the realm grants it only where the tenant has
+# its mailboxes on the platform's mail server.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: mail-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: mail-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  # Nobody opens it: agents call it.
+  launch: none
+  trustTier: certified
+  version: "0.1.0-main.c7807ee"
+  requires:
+    platform: ">=0.5"
+    services:
+      mail:
+        # Reads the person's mailbox with the token a call carries: the
+        # chaperone asks the realm for the scope "mailbox" with it.
+        imap:
+          tokenSignIn: true
+        # Sends as the person, signed in with the same token. The platform's
+        # shared sending account is not handed in (valueMapping below names
+        # only the address).
+        smtp: {}
+  bridge:
+    # No app: it reaches the platform's mail server, and a call through it is
+    # for the agent bridge itself.
+    ways:
+      # The tenant's agents call its tools, as the person they act for.
+      # The endpoint is where the tool server answers: the platform tells
+      # the components that call tools for a person (the chaperone) that it
+      # is there.
+      - name: tools
+        caller: agents
+        callee: platform
+        protocol: mcp
+        speaksAs: person
+        endpoint:
+          service: mail-agent-bridge
+          port: 8765
+          path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible.
+        tools:
+          - {name: list-folders, version: 1, class: read}
+          - {name: search-messages, version: 1, class: read}
+          - {name: get-message, version: 1, class: read}
+          - {name: mark-read, version: 1, class: change}
+          - {name: flag, version: 1, class: change}
+          - {name: move-message, version: 1, class: change}
+          - {name: save-draft, version: 1, class: change}
+          - {name: send-message, version: 1, class: irreversible}
+  package:
+    chart:
+      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      name: mail-agent-bridge
+      version: "0.1.0-main.c7807ee"
+    valueMapping:
+      imap:
+        hostKey: mail.imap.host
+        portKey: mail.imap.port
+      smtp:
+        hostKey: mail.smtp.host
+        portKey: mail.smtp.port
+    extraValues:
+      # The Service callers reach the agent bridge at.
+      fullnameOverride: mail-agent-bridge
+      # The chart's own image, through the registry; its tag stays the
+      # chart's, which names the build it was packaged from.
+      image:
+        repository: registry.aluvian.io/aluvian-hq/mail-agent-bridge
