@@ -127,6 +127,7 @@ resources:
 - builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - builds/open-webui-ce-07493043df59.yaml
+- builds/docmost-ce-db917cf794d7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
