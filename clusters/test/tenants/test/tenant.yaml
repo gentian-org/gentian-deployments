@@ -42,8 +42,10 @@ spec:
     movedAt: 2026-12-11T23:44:05Z
     movedBy: policy:latest
   - profile: granola-agent-bridge-ee
-    digest: sha256:1e7b8e8c1cef2b39803a1471e311b367d86c9bb481a4cf9c5ed5fb8f6efabd23
+    digest: sha256:dca3df9ced60c42b8587284a679a83ec3e16178329335765c2ed83f594b86b59
     catalogue: aluvian
+    movedAt: 2026-12-12T22:29:02Z
+    movedBy: policy:latest
   - profile: nextcloud-agent-bridge-ee
     digest: sha256:1697a939113290998f8171f4ba74833573598d8c289af99fcf3b05129ed2d9e7
     catalogue: aluvian
