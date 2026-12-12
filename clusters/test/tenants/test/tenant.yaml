@@ -81,9 +81,9 @@ spec:
     movedAt: 2026-11-25T08:59:28Z
     movedBy: policy:latest
   - profile: deckcraft-ce
-    digest: sha256:f708292962316bc896334bcb1ab71e3a8e0e4cd2e63b3b0edcbcf9f3e70cb754
+    digest: sha256:b99f1c9581f5f32f83dfd3ad298c9c6dfc48f4ea89e2d9853f9a91d47634a6bd
     catalogue: gentian
-    movedAt: 2026-11-25T08:57:37Z
+    movedAt: 2026-12-12T22:12:02Z
     movedBy: policy:latest
   - profile: liaison
     cameWith: voles-ee
