@@ -85,7 +85,6 @@ resources:
 - builds/odoo-purchase-ce-60caedc39dea.yaml
 - builds/odoo-sales-ce-6d5e4ab08af5.yaml
 - builds/super-productivity-ce-268302fce137.yaml
-- builds/plaud-agent-bridge-ee-727396463f3a.yaml
 - builds/rehearsal-15a0d759abaf.yaml
 - operations-sync-ee.yaml
 - builds/docmost-ce-1d02239a2f7e.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/voles-ee-22e266268bd5.yaml
 - builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
+- builds/open-webui-ce-07493043df59.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
