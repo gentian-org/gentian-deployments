@@ -95,9 +95,9 @@ spec:
     movedAt: 2026-11-26T06:34:42Z
     movedBy: policy:latest
   - profile: wordcraft-ce
-    digest: sha256:f1a50cd01a2786f20d853d4ad5c3eb45cbb53e7a581bf46b22542e0bf33a1a03
+    digest: sha256:d884a5db8cefbea02a8d9aedef4ead5720763506857a07487ccdd335323f149f
     catalogue: gentian
-    movedAt: 2026-11-25T08:59:42Z
+    movedAt: 2026-12-12T22:12:14Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: odoo-agent-bridge-ee
