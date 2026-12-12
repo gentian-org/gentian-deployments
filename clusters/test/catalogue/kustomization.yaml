@@ -128,8 +128,8 @@ resources:
 - builds/paperless-ngx-agent-bridge-ee-15b3dd0ceebc.yaml
 - builds/test-echo-547b4b2c3586.yaml
 - builds/voles-agent-bridge-ee-8ffc4b4c2293.yaml
-- builds/voles-ee-d0354cb34583.yaml
 - builds/voles-ee-21515adfac52.yaml
+- builds/deckcraft-ce-b99f1c9581f5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
