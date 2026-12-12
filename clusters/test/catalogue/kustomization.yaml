@@ -125,8 +125,8 @@ resources:
 - builds/deckcraft-ce-b99f1c9581f5.yaml
 - builds/gridcraft-ce-79c36824dc4d.yaml
 - builds/wordcraft-ce-d884a5db8cef.yaml
-- builds/voles-ee-8f7460ebad85.yaml
 - builds/voles-ee-22e266268bd5.yaml
+- builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

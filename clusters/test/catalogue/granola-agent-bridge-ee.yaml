@@ -30,6 +30,10 @@ spec:
     api:
       baseUrl: https://mcp.granola.ai/mcp
       tenantBinding: none
+  # Of use only while the tenant has a chaperone to call it: without one
+  # the director uninstalls the bridge.
+  needs:
+    - contract: tool-calls
   bridge:
     ways:
       - name: tools
