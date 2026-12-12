@@ -125,8 +125,8 @@ resources:
 - builds/docmost-ce-db917cf794d7.yaml
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
-- builds/voles-ee-d2e0a01d3c18.yaml
 - builds/voles-ee-f97982f166ff.yaml
+- builds/chaperone-ee-1af864ec8bd6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
