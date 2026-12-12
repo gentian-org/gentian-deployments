@@ -85,7 +85,6 @@ resources:
 - builds/odoo-purchase-ce-60caedc39dea.yaml
 - builds/odoo-sales-ce-6d5e4ab08af5.yaml
 - builds/super-productivity-ce-268302fce137.yaml
-- builds/wordcraft-ce-f1a50cd01a27.yaml
 - builds/plaud-agent-bridge-ee-727396463f3a.yaml
 - builds/rehearsal-15a0d759abaf.yaml
 - operations-sync-ee.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/deckcraft-ce-b99f1c9581f5.yaml
 - builds/gridcraft-ce-79c36824dc4d.yaml
 - builds/wordcraft-ce-d884a5db8cef.yaml
+- builds/voles-ee-8f7460ebad85.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
