@@ -47,8 +47,10 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: open-webui-ce
-    digest: sha256:01f6a175956e0d95c54370ce66a887531abb846ce451073958a1571d5ec20126
+    digest: sha256:07493043df59aa9ea603eecc9ad631d09312ea61502f053abcb3ba27db8b99aa
     catalogue: gentian
+    movedAt: 2026-12-12T22:34:53Z
+    movedBy: policy:latest
   - profile: porter
     placed: true
   - profile: homesync
