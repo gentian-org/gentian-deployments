@@ -77,7 +77,6 @@ resources:
 - builds/synapse-ce-f3ba8bf207ff.yaml
 - builds/element-ce-86c44e1b6c9e.yaml
 - nextcloud-base-ce.yaml
-- builds/deckcraft-ce-f70829296231.yaml
 - builds/gridcraft-ce-e6ae81c01c61.yaml
 - builds/nextcloud-sync-ce-b143c30654fd.yaml
 - builds/odoo-calendar-ce-ccdbaaad4da2.yaml
@@ -130,6 +129,7 @@ resources:
 - builds/voles-agent-bridge-ee-8ffc4b4c2293.yaml
 - builds/voles-ee-21515adfac52.yaml
 - builds/deckcraft-ce-b99f1c9581f5.yaml
+- builds/gridcraft-ce-79c36824dc4d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
