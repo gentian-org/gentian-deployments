@@ -9,11 +9,12 @@
 # It holds no credential of Voles. Each call carries the token the
 # tenant's chaperone obtained for the person and voles-ee, which goes on
 # to Voles' API, so Voles decides what the call may see and change.
-# Reading and changing only: deleting a graph and invoking an action by
-# itself cannot be taken back, and are not offered. Starting a run is:
-# Voles decides it as it does in its Run panel. As an agent bridge it
-# reaches voles-ee and nothing else in the tenant, and only the tenant's
-# components that speak as a person reach it.
+# Reading and changing only: invoking an action by itself cannot be taken
+# back, and is not offered. Starting a run of a graph is, and starting a
+# runset by one of its entries: Voles decides each as it does on its own
+# pages, and either run is then read. As an agent bridge it reaches
+# voles-ee and nothing else in the tenant, and only the tenant's components
+# that speak as a person reach it.
 #
 # It comes with Voles: the store lists it on Voles' page, and only a
 # tenant holding voles-ee may acquire or pull it (services/store,
@@ -32,9 +33,13 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.b4f98c8"
+  version: "0.1.0-main.33aa59d"
   requires:
     platform: ">=0.5"
+  # Of use only while the tenant has a chaperone to call it: without one
+  # the director uninstalls the bridge.
+  needs:
+    - contract: tool-calls
   bridge:
     app:
       # Voles' API v1, which every build of it serves: no version is
@@ -83,11 +88,13 @@ spec:
           - {name: get-runset, version: 1, class: read}
           - {name: create-runset, version: 1, class: change}
           - {name: update-runset, version: 1, class: change}
+          - {name: get-runset-run, version: 1, class: read}
+          - {name: start-runset, version: 1, class: change}
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: voles-agent-bridge
-      version: "0.1.0-main.b4f98c8"
+      version: "0.1.0-main.33aa59d"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: voles-agent-bridge
