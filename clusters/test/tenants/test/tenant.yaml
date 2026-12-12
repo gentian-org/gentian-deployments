@@ -71,9 +71,9 @@ spec:
     movedAt: 2026-12-11T08:45:48Z
     movedBy: policy:latest
   - profile: gridcraft-ce
-    digest: sha256:e6ae81c01c6129d44cf516e68f2f6beb6d71a03a26d28597f2c1c0015092ef78
+    digest: sha256:79c36824dc4d09df6399139b641afb432b250989781a68a48a9129a44c6b06ca
     catalogue: gentian
-    movedAt: 2026-11-25T08:57:51Z
+    movedAt: 2026-12-12T22:12:08Z
     movedBy: policy:latest
   - profile: super-productivity-ce
     digest: sha256:268302fce1379dd3c620f611886d5f3af11dda7128ec275adbe6d273571a9822
