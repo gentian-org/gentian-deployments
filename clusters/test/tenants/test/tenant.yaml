@@ -92,9 +92,9 @@ spec:
   - profile: porter
     placed: true
   - profile: plaud-agent-bridge-ee
-    digest: sha256:727396463f3ad1f7ebfbd1c99a158926622e306048fd0cd5ea048d23752cf5da
+    digest: sha256:353a577414c6a74f9c9fc665c33e11e40920f2411c4464519526dff30edc00a1
     catalogue: aluvian
-    movedAt: 2026-11-26T06:34:42Z
+    movedAt: 2026-12-12T22:29:09Z
     movedBy: policy:latest
   - profile: wordcraft-ce
     digest: sha256:d884a5db8cefbea02a8d9aedef4ead5720763506857a07487ccdd335323f149f
