@@ -104,7 +104,6 @@ resources:
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
 - paperless-ngx-agent-bridge-ee.yaml
-- builds/notify-people-4788580aada6.yaml
 - builds/odoo-agent-bridge-ee-33cf0a5c089e.yaml
 - builds/paperless-ngx-agent-bridge-ee-15b3dd0ceebc.yaml
 - builds/test-echo-547b4b2c3586.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/notary-ee-766ac7512909.yaml
 - builds/notify-me-c5e1cd486e5a.yaml
 - builds/notify-people-3c5542078299.yaml
+- builds/odoo-agent-bridge-ee-022f03195ea1.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
