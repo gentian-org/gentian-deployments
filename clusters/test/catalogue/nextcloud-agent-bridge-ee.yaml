@@ -1,9 +1,10 @@
 # The Nextcloud agent bridge: turns a tenant's Nextcloud into tools for
 # programs that act for a person -- Voles' agents, and a person's assistant
-# through the MCP gateway: list a folder of the person's files, find a file
-# by its name, read a text file. An MCP server at
-# nextcloud-agent-bridge:8765/mcp whose tools are a fixed table
-# (services/nextcloud-agent-bridge/server.py) over Nextcloud's WebDAV server.
+# through the MCP gateway: the person's files (list a folder, find a file by
+# its name, read and write a text file), their calendars and to-dos, and their
+# Deck boards. An MCP server at nextcloud-agent-bridge:8765/mcp whose tools are
+# a fixed table (services/nextcloud-agent-bridge/server.py) over Nextcloud's
+# WebDAV and CalDAV servers and Deck's REST API.
 #
 # It holds no credential of Nextcloud. Each call carries the token the
 # tenant's chaperone obtained for the person, which goes on to Nextcloud, so
@@ -15,7 +16,8 @@
 # platform that does not list it answers every call with 401. A person who
 # has never signed in to Nextcloud has no account there, and their calls are
 # refused until they have.
-# Reading only. As an agent bridge it reaches nextcloud-base-ce and nothing
+# Nothing is deleted. The calendar, to-do and Deck tools are offered only
+# where their Nextcloud app is selected (addonsValuesPath). As an agent bridge it reaches nextcloud-base-ce and nothing
 # else in the tenant, and only the tenant's components that speak as a
 # person reach it.
 #
@@ -36,9 +38,13 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.b4f98c8"
+  version: "0.1.0-main.33aa59d"
   requires:
     platform: ">=0.5"
+  # Of use only while the tenant has a chaperone to call it: without one
+  # the director uninstalls the bridge.
+  needs:
+    - contract: tool-calls
   bridge:
     app:
       # Nextcloud's WebDAV server, which every build of nextcloud-base-ce
@@ -63,14 +69,28 @@ spec:
         # class from here, not from the running server; a tool the server
         # offers and this list does not name counts as irreversible.
         tools:
+          - {name: complete-todo, version: 1, class: change}
+          - {name: create-deck-card, version: 1, class: change}
+          - {name: create-event, version: 1, class: change}
+          - {name: create-todo, version: 1, class: change}
+          - {name: find-events, version: 1, class: read}
+          - {name: find-todos, version: 1, class: read}
+          - {name: get-deck-board, version: 1, class: read}
+          - {name: list-calendars, version: 1, class: read}
+          - {name: list-deck-boards, version: 1, class: read}
           - {name: list-files, version: 1, class: read}
-          - {name: search-files, version: 1, class: read}
+          - {name: move-deck-card, version: 1, class: change}
           - {name: read-file, version: 1, class: read}
+          - {name: search-files, version: 1, class: read}
+          - {name: write-file, version: 1, class: change}
+    # The Nextcloud apps selected in the tenant, by add-on ID (calendar,
+    # tasks, deck): only their tools are offered.
+    addonsValuesPath: activeApps
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: nextcloud-agent-bridge
-      version: "0.1.0-main.b4f98c8"
+      version: "0.1.0-main.33aa59d"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: nextcloud-agent-bridge
