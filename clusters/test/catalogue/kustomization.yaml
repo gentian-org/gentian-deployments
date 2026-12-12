@@ -84,11 +84,9 @@ resources:
 - builds/odoo-mrp-ce-f4860cda0200.yaml
 - builds/odoo-purchase-ce-60caedc39dea.yaml
 - builds/odoo-sales-ce-6d5e4ab08af5.yaml
-- builds/super-productivity-ce-268302fce137.yaml
 - builds/rehearsal-15a0d759abaf.yaml
 - operations-sync-ee.yaml
 - builds/flowable-ce-726349b886e2.yaml
-- builds/open-webui-ce-01f6a175956e.yaml
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
 - voles-ee.yaml
@@ -128,6 +126,7 @@ resources:
 - builds/docmost-ce-db917cf794d7.yaml
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
+- builds/voles-ee-d2e0a01d3c18.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
