@@ -104,7 +104,6 @@ resources:
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
 - paperless-ngx-agent-bridge-ee.yaml
-- builds/chaperone-ee-d835ecf44c7b.yaml
 - builds/gym-agent-bridge-ee-39b826c6ed47.yaml
 - builds/mail-agent-bridge-ee-d37190fbe535.yaml
 - builds/mcp-gateway-ee-87ba33af1648.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
 - builds/chaperone-ee-1af864ec8bd6.yaml
+- builds/gym-agent-bridge-ee-745d539d88ad.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
