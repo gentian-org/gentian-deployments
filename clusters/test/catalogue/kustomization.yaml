@@ -136,6 +136,12 @@ resources:
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
 - builds/voles-ee-488c1e70a849.yaml
+- builds/operations-console-ee-36c50697308a.yaml
+- builds/backup-scheduler-ee-a6b99b33bf6e.yaml
+- builds/operations-sync-ee-a36220478f31.yaml
+- builds/alert-router-ee-77e2a3604cea.yaml
+- builds/app-store-pe-13d71d157a34.yaml
+- builds/aluvian-center-pe-63524bf6299a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
