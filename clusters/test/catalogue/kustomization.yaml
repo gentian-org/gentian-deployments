@@ -109,7 +109,6 @@ resources:
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 - builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
-- builds/voles-agent-bridge-ee-40298c9a1b32.yaml
 - builds/docmost-ce-e25ec1640254.yaml
 - builds/flowable-ce-2fc5fe9a4893.yaml
 - builds/nextcloud-base-ce-e426cfb143ab.yaml
@@ -129,6 +128,7 @@ resources:
 - builds/paperless-ngx-agent-bridge-ee-f4f61bb984a6.yaml
 - builds/test-echo-3754d9046b11.yaml
 - builds/voles-agent-bridge-ee-db8ea95bebf3.yaml
+- builds/wordcraft-agent-bridge-ee-fecc9fe7c5b3.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
