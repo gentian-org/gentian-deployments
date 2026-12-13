@@ -109,7 +109,6 @@ resources:
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 - builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
-- builds/notify-people-d4a50c6f4fc0.yaml
 - builds/odoo-agent-bridge-ee-a30917ef7c64.yaml
 - builds/paperless-ngx-agent-bridge-ee-56ffd98b3a90.yaml
 - builds/test-echo-9f3556fd5326.yaml
@@ -129,6 +128,7 @@ resources:
 - builds/notary-ee-567b70dd4a29.yaml
 - builds/notify-me-aba6cc205158.yaml
 - builds/notify-people-dea19f5f2119.yaml
+- builds/odoo-agent-bridge-ee-824bbe168293.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
