@@ -62,9 +62,9 @@ spec:
     movedAt: 2026-12-13T08:34:52Z
     movedBy: policy:latest
   - profile: vikunja-ce
-    digest: sha256:dee35dbd745c588de80da23f238d222404b6bb2dfbf350ebc89d6241f59fde49
+    digest: sha256:61c6463d17ff2af944b48d4110dfc8a1c3ffb7b8187f7376609aac85ada3ce30
     catalogue: gentian
-    movedAt: 2026-12-11T08:46:01Z
+    movedAt: 2026-12-13T09:09:11Z
     movedBy: policy:latest
     positions: [core-team]
   - profile: openproject-ce
