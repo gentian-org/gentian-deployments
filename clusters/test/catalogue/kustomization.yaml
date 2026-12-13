@@ -109,7 +109,6 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
-- builds/chaperone-ee-9062989ce393.yaml
 - builds/gym-agent-bridge-ee-87ccf4221022.yaml
 - builds/mail-agent-bridge-ee-c21de901da28.yaml
 - builds/mcp-gateway-ee-db98e769faa7.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/rehearsal-86fce709832e.yaml
 - builds/voles-ee-892ee3dde000.yaml
 - builds/chaperone-ee-e20a344e6399.yaml
+- builds/gym-agent-bridge-ee-a6cec2a1ab1b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
