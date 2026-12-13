@@ -97,10 +97,8 @@ resources:
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
 - paperless-ngx-agent-bridge-ee.yaml
-- builds/wordcraft-ce-d884a5db8cef.yaml
 - builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
-- builds/open-webui-ce-07493043df59.yaml
 - builds/voles-ee-f97982f166ff.yaml
 - wordcraft-agent-bridge-ee.yaml
 - builds/chaperone-ee-622c7dc8a3ff.yaml
@@ -133,6 +131,7 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
+- builds/chaperone-ee-9062989ce393.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
