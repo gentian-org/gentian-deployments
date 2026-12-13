@@ -56,7 +56,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.4a84ded"
+  version: "0.1.0-main.bd01cc1"
   requires:
     platform: ">=0.5"
   # Of use only while the tenant has a chaperone to call it: without one
@@ -104,9 +104,11 @@ spec:
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
-      name: wordcraft-agent-bridge
-      version: "0.1.0-main.4a84ded"
+      name: craft-agent-bridge
+      version: "0.1.0-main.bd01cc1"
     extraValues:
+      # The Crafting apps share the chart; each runs its own image.
+      app: wordcraft
       # The Service callers reach the agent bridge at.
       fullnameOverride: wordcraft-agent-bridge
       # The chart's own image, through the registry; its tag stays the
