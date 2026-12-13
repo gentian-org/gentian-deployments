@@ -90,7 +90,6 @@ resources:
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
 - voles-ee.yaml
-- builds/nextcloud-base-ce-bfc909175f5b.yaml
 - builds/odoo-base-ce-3d05eebafb05.yaml
 - builds/openproject-ce-b098677f3fb5.yaml
 - builds/vikunja-ce-dee35dbd745c.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/test-echo-4c6079d3598f.yaml
 - builds/voles-agent-bridge-ee-4430ec876897.yaml
 - builds/nextcloud-base-ce-4e4ea5a2169d.yaml
+- builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
