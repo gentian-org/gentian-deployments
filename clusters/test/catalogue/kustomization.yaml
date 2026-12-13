@@ -81,7 +81,6 @@ resources:
 - builds/odoo-mrp-ce-f4860cda0200.yaml
 - builds/odoo-purchase-ce-60caedc39dea.yaml
 - builds/odoo-sales-ce-6d5e4ab08af5.yaml
-- builds/rehearsal-15a0d759abaf.yaml
 - operations-sync-ee.yaml
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
@@ -129,6 +128,8 @@ resources:
 - builds/voles-agent-bridge-ee-db8ea95bebf3.yaml
 - builds/wordcraft-agent-bridge-ee-fecc9fe7c5b3.yaml
 - builds/rehearsal-ae257eaf5276.yaml
+- deckcraft-ce.yaml
+- builds/deckcraft-ce-9cefd7913704.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -192,3 +193,4 @@ patches:
 - path: granola-agent-bridge-ee.bundle.yaml
 - path: paperless-ngx-agent-bridge-ee.bundle.yaml
 - path: wordcraft-agent-bridge-ee.bundle.yaml
+- path: deckcraft-ce.bundle.yaml
