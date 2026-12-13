@@ -80,11 +80,6 @@ spec:
     catalogue: gentian
     movedAt: 2026-12-13T13:17:04Z
     movedBy: policy:latest
-  - profile: super-productivity-ce
-    digest: sha256:f1debe950b708a15ca2b1460b6f05d8f5089116a524b6f02163acc910e1ea0f1
-    catalogue: gentian
-    movedAt: 2026-12-13T13:17:42Z
-    movedBy: policy:latest
   - profile: deckcraft-ce
     digest: sha256:9cefd7913704205f3830bd2e94d908a62d007419684b9092e16299aaaec74bc5
     catalogue: gentian
