@@ -109,7 +109,6 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
-- builds/wordcraft-agent-bridge-ee-0ea585a986e6.yaml
 - builds/operations-console-ee-b0ba138a4be8.yaml
 - builds/backup-scheduler-ee-fe1c3c81248c.yaml
 - builds/operations-sync-ee-3d66f98779b7.yaml
@@ -132,6 +131,8 @@ resources:
 - builds/test-echo-fb4b317609e4.yaml
 - builds/voles-agent-bridge-ee-1baf925c1527.yaml
 - builds/wordcraft-agent-bridge-ee-2cbfdc4272eb.yaml
+- deckcraft-agent-bridge-ee.yaml
+- builds/deckcraft-agent-bridge-ee-a5e67f6bb070.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -198,3 +199,4 @@ patches:
 - path: deckcraft-ce.bundle.yaml
 - path: gridcraft-ce.bundle.yaml
 - path: wordcraft-ce.bundle.yaml
+- path: deckcraft-agent-bridge-ee.bundle.yaml

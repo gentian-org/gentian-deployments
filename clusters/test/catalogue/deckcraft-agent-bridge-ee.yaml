@@ -1,0 +1,122 @@
+# The DeckCraft agent bridge: turns DeckCraft into tools for programs that
+# act for a person -- Voles' agents, and a person's assistant through the MCP
+# gateway: read a presentation's text and structure and one slide's shapes,
+# edit it with DeckCraft's own commands (the ones behind its ribbon and
+# menus), start one from a theme or a starter template, and save one in
+# another format (PDF, a slide as an image, an animated GIF). An MCP server
+# at deckcraft-agent-bridge:8765/mcp whose tools are a fixed table
+# (services/craft-agent-bridge/craftbridge/deckcraft.py).
+#
+# On the platform DeckCraft runs in the person's browser, so there is nothing
+# of it in the tenant for an agent to call. The bridge runs upstream's
+# command-line program (storytold/deckcraft, unchanged, the release
+# deckcraft-ce serves) in its own pod: for each call the presentation is
+# fetched from the tenant's file home into a folder made for that call, the
+# program works there, confined to that folder by its own switches, the
+# result is written back and the folder removed. Nothing is kept between
+# calls.
+#
+# ── Files ──
+# It has no grant of its own. It works in the tenant's file home by
+# DeckCraft's grant (bridge.homes): while the tenant's administrator grants
+# deckcraft-ce the files as the person, the platform lists this bridge with
+# the home's scope, which the chaperone asks for beside the app's, tells it
+# the home's address, and opens its way there. The grant withdrawn, or
+# DeckCraft uninstalled, all of that ends, and every call says so. It holds
+# no credential: each call carries the token the chaperone obtained for the
+# person, which goes on to the home, so the home decides what the call may
+# see and its log names the person.
+#
+# The token covers the person's files, not single ones. What a call opens is
+# narrowed by the bridge: only the kinds of file DeckCraft opens and saves; a
+# presentation changed since it was fetched is not written over; a file that
+# is there is replaced only when the call says so; and no command names a
+# path, opens, saves, exports or fetches by itself (a picture, a sound or a
+# file to compare with is given as data). Nothing is deleted: the home keeps
+# the earlier version of a presentation written over.
+#
+# Unlike DeckCraft's own page, which reaches a person's files only while they
+# are signed in there, an agent may call this bridge while the person is
+# away; every call is checked by the chaperone, as for any agent bridge.
+#
+# As an agent bridge it reaches deckcraft-ce and the home and nothing else in
+# the tenant, and only the tenant's components that call tools for a person
+# reach it. It asks for no egress.
+#
+# It comes with Voles: the store lists it on DeckCraft's page, and only a
+# tenant holding voles-ee may acquire or pull it (services/store,
+# STORE_AGENT_BRIDGES_REQUIRE). The chart and image are private packages of
+# ghcr.io/aluvian-hq, pulled through registry.aluvian.io with the credential
+# the store minted at acquisition.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: deckcraft-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: deckcraft-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  # Nobody opens it: agents call it.
+  launch: none
+  trustTier: certified
+  version: "0.1.0-main.bd01cc1"
+  requires:
+    platform: ">=0.5"
+  # Of use only while the tenant has a chaperone to call it: without one
+  # the director uninstalls the bridge.
+  needs:
+    - contract: tool-calls
+  bridge:
+    app:
+      # The release that serves DeckCraft 0.18.1, whose command-line program
+      # the image carries: a command means the same in the bridge as in the
+      # app.
+      profile: deckcraft-ce
+      versions: ["0.1.0"]
+    # The tenant's file home, by DeckCraft's grant and only while it stands.
+    homes:
+      - contract: file-store
+        endpointKey: home.url
+    ways:
+      # The tenant's agents call its tools, as the person they act for.
+      # The endpoint is where the tool server answers: the platform tells
+      # the components that call tools for a person (the chaperone) that it
+      # is there.
+      - name: tools
+        caller: agents
+        callee: app
+        protocol: mcp
+        speaksAs: person
+        endpoint:
+          service: deckcraft-agent-bridge
+          port: 8765
+          path: /mcp
+        # The tools of the tool server and the class of each: read, change
+        # (can be taken back) or irreversible. The chaperone takes a tool's
+        # class from here, not from the running server; a tool the server
+        # offers and this list does not name counts as irreversible. A
+        # change here is one the home keeps the earlier version of, or a new
+        # file.
+        tools:
+          - {name: convert-presentation, version: 1, class: change}
+          - {name: create-presentation, version: 1, class: change}
+          - {name: edit-presentation, version: 1, class: change}
+          - {name: get-presentation-text, version: 1, class: read}
+          - {name: inspect-presentation, version: 1, class: read}
+          - {name: inspect-slide, version: 1, class: read}
+          - {name: list-commands, version: 1, class: read}
+  package:
+    chart:
+      repository: "oci://registry.aluvian.io/aluvian-hq/charts"
+      name: craft-agent-bridge
+      version: "0.1.0-main.bd01cc1"
+    extraValues:
+      # The Crafting apps share the chart; each runs its own image.
+      app: deckcraft
+      # The Service callers reach the agent bridge at.
+      fullnameOverride: deckcraft-agent-bridge
+      # The chart's own image, through the registry; its tag stays the
+      # chart's, which names the build it was packaged from.
+      image:
+        repository: registry.aluvian.io/aluvian-hq/deckcraft-agent-bridge
