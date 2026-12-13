@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: wordcraft-agent-bridge-ee
+    digest: sha256:c379ed58599b576044d5c3487fab1ed59cbc133f51ce58e0506bbfe7eb00fa07
+    catalogue: aluvian
   - profile: paperless-ngx-agent-bridge-ee
     digest: sha256:56ffd98b3a903cf7855f8969beffc6d029231f2f8274a461bfac0875a225e278
     catalogue: aluvian
