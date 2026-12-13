@@ -110,7 +110,6 @@ resources:
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
-- builds/gym-agent-bridge-ee-745d539d88ad.yaml
 - builds/mail-agent-bridge-ee-fe42713c13db.yaml
 - builds/mcp-gateway-ee-76163f370d69.yaml
 - builds/nextcloud-agent-bridge-ee-b26532a81d7b.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
 - builds/chaperone-ee-d34eb7dc0aac.yaml
 - builds/gym-agent-bridge-ee-c5f3a03f82f1.yaml
+- builds/mail-agent-bridge-ee-ca25b5d67bb4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
