@@ -109,7 +109,6 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
-- builds/mcp-gateway-ee-db98e769faa7.yaml
 - builds/nextcloud-agent-bridge-ee-9101972dd0dd.yaml
 - builds/notary-ee-fe2e6a7a4689.yaml
 - builds/notify-me-7207eb41f68d.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/gym-agent-bridge-ee-a6cec2a1ab1b.yaml
 - builds/mail-agent-bridge-ee-0ba283eb484a.yaml
 - builds/mcp-gateway-ee-45a95e875b1e.yaml
+- builds/nextcloud-agent-bridge-ee-a9ee6924b5bf.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
