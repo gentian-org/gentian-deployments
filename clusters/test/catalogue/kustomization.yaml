@@ -87,12 +87,6 @@ resources:
 - voles-ee.yaml
 - builds/odoo-base-ce-3d05eebafb05.yaml
 - builds/openproject-ce-b098677f3fb5.yaml
-- builds/operations-console-ee-0e1831cbf7c6.yaml
-- builds/backup-scheduler-ee-177cd4ff037e.yaml
-- builds/operations-sync-ee-c97d7039e516.yaml
-- builds/alert-router-ee-51326c62c2e3.yaml
-- builds/app-store-pe-3c2362ac7359.yaml
-- builds/aluvian-center-pe-8ba45b672105.yaml
 - mail-agent-bridge-ee.yaml
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
@@ -101,7 +95,6 @@ resources:
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - builds/voles-ee-f97982f166ff.yaml
 - wordcraft-agent-bridge-ee.yaml
-- builds/wordcraft-agent-bridge-ee-fecc9fe7c5b3.yaml
 - builds/rehearsal-ae257eaf5276.yaml
 - deckcraft-ce.yaml
 - builds/deckcraft-ce-9cefd7913704.yaml
@@ -138,6 +131,7 @@ resources:
 - builds/alert-router-ee-791c4d19187b.yaml
 - builds/app-store-pe-c185a0de70fe.yaml
 - builds/aluvian-center-pe-613694b26599.yaml
+- builds/odoo-base-ce-453fccdcb855.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
