@@ -37,8 +37,10 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: wordcraft-agent-bridge-ee
-    digest: sha256:c379ed58599b576044d5c3487fab1ed59cbc133f51ce58e0506bbfe7eb00fa07
+    digest: sha256:fecc9fe7c5b34fab913301c43b198e5454d3b03f74b413b6122af9c8ed5f65b0
     catalogue: aluvian
+    movedAt: 2026-12-13T12:06:04Z
+    movedBy: policy:latest
   - profile: paperless-ngx-agent-bridge-ee
     digest: sha256:f4f61bb984a6d72ecd21d008fc46d7efe0ea00409bb59a2d8c9e43e315bdc4d5
     catalogue: aluvian
