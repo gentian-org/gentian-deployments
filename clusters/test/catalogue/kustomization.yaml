@@ -132,6 +132,12 @@ resources:
 - builds/test-echo-c96b8fb67931.yaml
 - builds/voles-agent-bridge-ee-05964bb84fd1.yaml
 - builds/wordcraft-agent-bridge-ee-0ea585a986e6.yaml
+- builds/operations-console-ee-b0ba138a4be8.yaml
+- builds/backup-scheduler-ee-fe1c3c81248c.yaml
+- builds/operations-sync-ee-3d66f98779b7.yaml
+- builds/alert-router-ee-791c4d19187b.yaml
+- builds/app-store-pe-c185a0de70fe.yaml
+- builds/aluvian-center-pe-613694b26599.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
