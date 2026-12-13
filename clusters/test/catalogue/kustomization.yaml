@@ -128,6 +128,7 @@ resources:
 - builds/vikunja-ce-61c6463d17ff.yaml
 - wordcraft-agent-bridge-ee.yaml
 - builds/wordcraft-agent-bridge-ee-c379ed58599b.yaml
+- builds/chaperone-ee-622c7dc8a3ff.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
