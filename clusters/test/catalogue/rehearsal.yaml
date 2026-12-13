@@ -21,12 +21,16 @@ metadata:
   labels:
     gentianos.io/profile-name: rehearsal
     gentianos.io/profile-edition: pe
+  annotations:
+    # Where the build's source is: the repository at the commit the digest
+    # below was built from.
+    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/140002ff645ef59f7b7cebc93be4c1c52f8752ae
 spec:
   classes: [action]
   # Nobody opens it: a process's step runs it.
   launch: none
   trustTier: certified
-  version: "0.1.8"
+  version: "0.1.9"
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/rehearsal

@@ -85,7 +85,6 @@ resources:
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
 - voles-ee.yaml
-- builds/odoo-base-ce-3d05eebafb05.yaml
 - builds/openproject-ce-b098677f3fb5.yaml
 - mail-agent-bridge-ee.yaml
 - nextcloud-agent-bridge-ee.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/app-store-pe-c185a0de70fe.yaml
 - builds/aluvian-center-pe-613694b26599.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
+- builds/rehearsal-86fce709832e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
