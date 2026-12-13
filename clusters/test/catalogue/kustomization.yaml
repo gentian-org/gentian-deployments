@@ -110,7 +110,6 @@ resources:
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
-- builds/paperless-ngx-agent-bridge-ee-ee7eeba36b28.yaml
 - builds/test-echo-4c6079d3598f.yaml
 - builds/voles-agent-bridge-ee-4430ec876897.yaml
 - builds/nextcloud-base-ce-4e4ea5a2169d.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/notify-people-d4a50c6f4fc0.yaml
 - builds/odoo-agent-bridge-ee-a30917ef7c64.yaml
 - builds/paperless-ngx-agent-bridge-ee-56ffd98b3a90.yaml
+- builds/test-echo-9f3556fd5326.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
