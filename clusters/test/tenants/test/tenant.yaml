@@ -83,9 +83,9 @@ spec:
     movedAt: 2026-12-13T13:17:04Z
     movedBy: policy:latest
   - profile: super-productivity-ce
-    digest: sha256:8d9dcdbbae51afc4ad82311c5224e5166957f5e39618412af7b3d12029296eb4
+    digest: sha256:f1debe950b708a15ca2b1460b6f05d8f5089116a524b6f02163acc910e1ea0f1
     catalogue: gentian
-    movedAt: 2026-12-12T22:35:09Z
+    movedAt: 2026-12-13T13:17:42Z
     movedBy: policy:latest
   - profile: deckcraft-ce
     digest: sha256:9cefd7913704205f3830bd2e94d908a62d007419684b9092e16299aaaec74bc5
