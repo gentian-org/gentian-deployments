@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: paperless-ngx-agent-bridge-ee
-    digest: sha256:ee7eeba36b2886699637199b5deccbd8a6cc86049444ab83e5c659e954151c1c
+    digest: sha256:56ffd98b3a903cf7855f8969beffc6d029231f2f8274a461bfac0875a225e278
     catalogue: aluvian
-    movedAt: 2026-12-12T23:44:58Z
+    movedAt: 2026-12-13T08:35:40Z
     movedBy: policy:latest
   - profile: granola-agent-bridge-ee
     digest: sha256:dca3df9ced60c42b8587284a679a83ec3e16178329335765c2ed83f594b86b59
