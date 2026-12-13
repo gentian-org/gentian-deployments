@@ -109,7 +109,6 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
-- builds/notify-me-7207eb41f68d.yaml
 - builds/notify-people-a96faf1255a6.yaml
 - builds/odoo-agent-bridge-ee-b55c955fdfd9.yaml
 - builds/paperless-ngx-agent-bridge-ee-9f2e80941d5c.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/nextcloud-agent-bridge-ee-a9ee6924b5bf.yaml
 - builds/notary-ee-9477d5b86adc.yaml
 - builds/notify-me-8550c8b8ea42.yaml
+- builds/notify-people-06cfe9fdfc8b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
