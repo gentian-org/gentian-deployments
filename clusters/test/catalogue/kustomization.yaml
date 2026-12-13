@@ -133,6 +133,8 @@ resources:
 - builds/wordcraft-agent-bridge-ee-2cbfdc4272eb.yaml
 - deckcraft-agent-bridge-ee.yaml
 - builds/deckcraft-agent-bridge-ee-a5e67f6bb070.yaml
+- pdfcraft-agent-bridge-ee.yaml
+- builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -200,3 +202,4 @@ patches:
 - path: gridcraft-ce.bundle.yaml
 - path: wordcraft-ce.bundle.yaml
 - path: deckcraft-agent-bridge-ee.bundle.yaml
+- path: pdfcraft-agent-bridge-ee.bundle.yaml
