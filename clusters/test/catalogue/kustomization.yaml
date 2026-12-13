@@ -92,7 +92,6 @@ resources:
 - paperless-ngx-agent-bridge-ee.yaml
 - builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
-- builds/voles-ee-f97982f166ff.yaml
 - wordcraft-agent-bridge-ee.yaml
 - deckcraft-ce.yaml
 - builds/deckcraft-ce-9cefd7913704.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
 - builds/voles-ee-892ee3dde000.yaml
+- builds/chaperone-ee-e20a344e6399.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
