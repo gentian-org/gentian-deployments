@@ -94,7 +94,6 @@ resources:
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - builds/voles-ee-f97982f166ff.yaml
 - wordcraft-agent-bridge-ee.yaml
-- builds/rehearsal-ae257eaf5276.yaml
 - deckcraft-ce.yaml
 - builds/deckcraft-ce-9cefd7913704.yaml
 - builds/docmost-ce-fb4cc4c07aa4.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/aluvian-center-pe-613694b26599.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
+- builds/voles-ee-892ee3dde000.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
