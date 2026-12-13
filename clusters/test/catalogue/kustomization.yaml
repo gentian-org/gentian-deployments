@@ -33,7 +33,6 @@ resources:
 - paperless-ngx-ce.yaml
 - odoo-sales-ce.yaml
 - builds/erpnext-ce-ce2743cfadc1.yaml
-- builds/nextcloud-calendar-ce-75483158b311.yaml
 - builds/nextcloud-collectives-ce-b22f1e57ab0c.yaml
 - builds/nextcloud-richdocuments-ce-6027c3d6c1d7.yaml
 - backup-scheduler-ee.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/voles-agent-bridge-ee-4430ec876897.yaml
 - builds/nextcloud-base-ce-4e4ea5a2169d.yaml
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
+- builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
