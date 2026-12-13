@@ -103,7 +103,6 @@ resources:
 - builds/open-webui-ce-07493043df59.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
-- builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
 - builds/paperless-ngx-ce-232ed8f9ab5b.yaml
 - builds/vikunja-ce-61c6463d17ff.yaml
 - wordcraft-agent-bridge-ee.yaml
@@ -131,6 +130,7 @@ resources:
 - builds/nextcloud-calendar-ce-ff5818e5db88.yaml
 - builds/nextcloud-collectives-ce-289c01865905.yaml
 - builds/nextcloud-richdocuments-ce-1842c6949d20.yaml
+- builds/open-webui-ce-e13c63714503.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
