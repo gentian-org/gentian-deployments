@@ -111,7 +111,6 @@ resources:
 - builds/wordcraft-ce-cf24ff4cb206.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
-- builds/gym-agent-bridge-ee-a6cec2a1ab1b.yaml
 - builds/mail-agent-bridge-ee-0ba283eb484a.yaml
 - builds/mcp-gateway-ee-45a95e875b1e.yaml
 - builds/nextcloud-agent-bridge-ee-a9ee6924b5bf.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/chaperone-ee-e59054dfcb13.yaml
 - builds/deckcraft-agent-bridge-ee-27f99c78fd6b.yaml
 - builds/gym-agent-bridge-ee-a753fca7bab4.yaml
+- builds/mail-agent-bridge-ee-04f659ab7a28.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
