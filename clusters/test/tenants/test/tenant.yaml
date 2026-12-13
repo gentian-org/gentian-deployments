@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: deckcraft-agent-bridge-ee
+    digest: sha256:a5e67f6bb070ee86f5bb4a8c3bc4fd8947be8cded26d4366a98bd0b99142bbb7
+    catalogue: aluvian
   - profile: wordcraft-agent-bridge-ee
     digest: sha256:2cbfdc4272eb3ff9c720774a1ba8c6c503f08edb809fd0779de49f09969cf727
     catalogue: aluvian
