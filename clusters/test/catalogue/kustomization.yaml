@@ -107,7 +107,6 @@ resources:
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 - builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
-- builds/flowable-ce-2fc5fe9a4893.yaml
 - builds/nextcloud-base-ce-e426cfb143ab.yaml
 - builds/paperless-ngx-ce-232ed8f9ab5b.yaml
 - builds/vikunja-ce-61c6463d17ff.yaml
@@ -130,6 +129,8 @@ resources:
 - builds/deckcraft-ce-9cefd7913704.yaml
 - builds/docmost-ce-fb4cc4c07aa4.yaml
 - builds/flowable-ce-3715a8ed0752.yaml
+- gridcraft-ce.yaml
+- builds/gridcraft-ce-a230a56449bd.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -194,3 +195,4 @@ patches:
 - path: paperless-ngx-agent-bridge-ee.bundle.yaml
 - path: wordcraft-agent-bridge-ee.bundle.yaml
 - path: deckcraft-ce.bundle.yaml
+- path: gridcraft-ce.bundle.yaml
