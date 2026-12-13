@@ -26,12 +26,12 @@ spec:
   # Nobody opens it in a browser: programs call it.
   launch: none
   trustTier: platform
-  version: "0.1.0-main.3aae19b"
+  version: "0.1.0-main.a8bce00"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: mcp-gateway
-      version: "0.1.0-main.3aae19b"
+      version: "0.1.0-main.a8bce00"
     valueMapping:
       integrations:
         # The chaperone's address, once the tenant's administrator has
