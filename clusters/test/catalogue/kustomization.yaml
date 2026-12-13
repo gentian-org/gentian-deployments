@@ -108,7 +108,6 @@ resources:
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
-- builds/nextcloud-base-ce-4e4ea5a2169d.yaml
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 - builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/docmost-ce-e25ec1640254.yaml
 - builds/flowable-ce-2fc5fe9a4893.yaml
 - builds/nextcloud-base-ce-e426cfb143ab.yaml
+- builds/paperless-ngx-ce-232ed8f9ab5b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
