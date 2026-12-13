@@ -40,9 +40,9 @@ spec:
     digest: sha256:c379ed58599b576044d5c3487fab1ed59cbc133f51ce58e0506bbfe7eb00fa07
     catalogue: aluvian
   - profile: paperless-ngx-agent-bridge-ee
-    digest: sha256:56ffd98b3a903cf7855f8969beffc6d029231f2f8274a461bfac0875a225e278
+    digest: sha256:f4f61bb984a6d72ecd21d008fc46d7efe0ea00409bb59a2d8c9e43e315bdc4d5
     catalogue: aluvian
-    movedAt: 2026-12-13T08:35:40Z
+    movedAt: 2026-12-13T12:05:43Z
     movedBy: policy:latest
   - profile: granola-agent-bridge-ee
     digest: sha256:dca3df9ced60c42b8587284a679a83ec3e16178329335765c2ed83f594b86b59
