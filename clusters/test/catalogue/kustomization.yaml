@@ -101,7 +101,6 @@ resources:
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - builds/voles-ee-f97982f166ff.yaml
 - wordcraft-agent-bridge-ee.yaml
-- builds/mail-agent-bridge-ee-6bcf3865cb51.yaml
 - builds/mcp-gateway-ee-647faaa9eca1.yaml
 - builds/nextcloud-agent-bridge-ee-bfc6482ae298.yaml
 - builds/notary-ee-567b70dd4a29.yaml
@@ -132,6 +131,7 @@ resources:
 - builds/chaperone-ee-9062989ce393.yaml
 - builds/gym-agent-bridge-ee-87ccf4221022.yaml
 - builds/mail-agent-bridge-ee-c21de901da28.yaml
+- builds/mcp-gateway-ee-db98e769faa7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
