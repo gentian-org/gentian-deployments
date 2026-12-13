@@ -135,6 +135,7 @@ resources:
 - builds/deckcraft-agent-bridge-ee-a5e67f6bb070.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
+- builds/voles-ee-488c1e70a849.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
