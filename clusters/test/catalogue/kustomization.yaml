@@ -111,7 +111,6 @@ resources:
 - builds/wordcraft-ce-cf24ff4cb206.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
-- builds/chaperone-ee-e20a344e6399.yaml
 - builds/gym-agent-bridge-ee-a6cec2a1ab1b.yaml
 - builds/mail-agent-bridge-ee-0ba283eb484a.yaml
 - builds/mcp-gateway-ee-45a95e875b1e.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/chaperone-ee-e59054dfcb13.yaml
+- builds/deckcraft-agent-bridge-ee-27f99c78fd6b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
