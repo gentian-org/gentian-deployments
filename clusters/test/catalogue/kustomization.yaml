@@ -104,7 +104,6 @@ resources:
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
 - paperless-ngx-agent-bridge-ee.yaml
-- builds/voles-agent-bridge-ee-8ffc4b4c2293.yaml
 - builds/deckcraft-ce-b99f1c9581f5.yaml
 - builds/gridcraft-ce-79c36824dc4d.yaml
 - builds/wordcraft-ce-d884a5db8cef.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/paperless-ngx-agent-bridge-ee-ee7eeba36b28.yaml
 - builds/test-echo-4c6079d3598f.yaml
 - builds/voles-agent-bridge-ee-4430ec876897.yaml
+- builds/nextcloud-base-ce-4e4ea5a2169d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
