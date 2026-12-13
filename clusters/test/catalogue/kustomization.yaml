@@ -83,7 +83,6 @@ resources:
 - builds/odoo-sales-ce-6d5e4ab08af5.yaml
 - builds/rehearsal-15a0d759abaf.yaml
 - operations-sync-ee.yaml
-- builds/flowable-ce-726349b886e2.yaml
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
 - voles-ee.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/voles-agent-bridge-ee-40298c9a1b32.yaml
 - builds/docmost-ce-e25ec1640254.yaml
 - builds/flowable-ce-2fc5fe9a4893.yaml
+- builds/nextcloud-base-ce-e426cfb143ab.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
