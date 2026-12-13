@@ -256,7 +256,7 @@ spec:
     - nextcloud-richdocuments-ce
     addonPins:
     - name: nextcloud-calendar-ce
-      digest: sha256:75483158b31105b852ca0f20d7d42fd5e7e2160acd0abbe952d6cd79881a4aab
+      digest: sha256:45dabcc4196d68546e1878ee1f433b85b36e71cd75d6858b8ebf8a96fe9cbac2
       catalogue: gentian
     - name: nextcloud-collectives-ce
       digest: sha256:b22f1e57ab0c1c03470a71ce193dd59b22e2e3a5e5f108a27153930fcf1c94e6
@@ -264,13 +264,6 @@ spec:
     - name: nextcloud-richdocuments-ce
       digest: sha256:6027c3d6c1d71d919b05e4a0d6809b1b066b8a1a6379bcb0ee00552a7bac2d06
       catalogue: gentian
-    addonGrants:
-    - name: nextcloud-calendar-ce
-      defaultGrant: true
-    - name: nextcloud-collectives-ce
-      defaultGrant: true
-    - name: nextcloud-richdocuments-ce
-      defaultGrant: true
   - profile: docmost-ce
     digest: sha256:db917cf794d7d810e529311180dc818f0b53709996c2f577b81d8a9c850aec24
     catalogue: gentian
