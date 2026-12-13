@@ -106,7 +106,6 @@ resources:
 - builds/granola-agent-bridge-ee-dca3df9ced60.yaml
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - builds/open-webui-ce-07493043df59.yaml
-- builds/docmost-ce-db917cf794d7.yaml
 - builds/paperless-ngx-ce-139bc131b681.yaml
 - builds/super-productivity-ce-8d9dcdbbae51.yaml
 - builds/voles-ee-f97982f166ff.yaml
@@ -127,6 +126,7 @@ resources:
 - builds/test-echo-9f3556fd5326.yaml
 - builds/voles-agent-bridge-ee-40298c9a1b32.yaml
 - builds/docmost-ce-e25ec1640254.yaml
+- builds/flowable-ce-2fc5fe9a4893.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
