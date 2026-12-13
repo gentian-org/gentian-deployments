@@ -134,9 +134,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: rehearsal
-    digest: sha256:15a0d759abaf38256304c5ca93c9f1d73609541cdec143448872455f54e45dc0
+    digest: sha256:ae257eaf5276c817f416244fb3faad06ada32ca18f9f939a86db1144d0ece46e
     catalogue: aluvian
-    movedAt: 2026-11-26T16:19:48Z
+    movedAt: 2026-12-13T13:13:45Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-me
