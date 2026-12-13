@@ -111,7 +111,6 @@ resources:
 - builds/wordcraft-ce-cf24ff4cb206.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
-- builds/notify-people-06cfe9fdfc8b.yaml
 - builds/odoo-agent-bridge-ee-91d53f80fc35.yaml
 - builds/paperless-ngx-agent-bridge-ee-2c1702830303.yaml
 - builds/test-echo-fb4b317609e4.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/notary-ee-57dce1286756.yaml
 - builds/notify-me-0e699d55a958.yaml
 - builds/notify-people-94e7215b1ec4.yaml
+- builds/odoo-agent-bridge-ee-6c9f12360c90.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
