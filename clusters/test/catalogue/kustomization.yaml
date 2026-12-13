@@ -109,7 +109,6 @@ resources:
 - builds/nextcloud-calendar-ce-45dabcc4196d.yaml
 - builds/nextcloud-collectives-ce-230efa4bdf2f.yaml
 - builds/nextcloud-richdocuments-ce-87e6533d3d4b.yaml
-- builds/notary-ee-3be477b17948.yaml
 - builds/notify-me-5c23b4799764.yaml
 - builds/notify-people-d4a50c6f4fc0.yaml
 - builds/odoo-agent-bridge-ee-a30917ef7c64.yaml
@@ -129,6 +128,7 @@ resources:
 - builds/mcp-gateway-ee-647faaa9eca1.yaml
 - builds/nextcloud-agent-bridge-ee-bfc6482ae298.yaml
 - builds/notary-ee-567b70dd4a29.yaml
+- builds/notify-me-aba6cc205158.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
