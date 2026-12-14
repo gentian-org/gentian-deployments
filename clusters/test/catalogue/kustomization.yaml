@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/voles-ee-8f0997f4b823.yaml
-- builds/chaperone-ee-26eb8f83697c.yaml
 - builds/deckcraft-agent-bridge-ee-2b8455be9ebb.yaml
 - builds/gym-agent-bridge-ee-e83f3c902be1.yaml
 - builds/mail-agent-bridge-ee-991975f842c4.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/voles-agent-bridge-ee-d17d9400fe3e.yaml
 - builds/wordcraft-agent-bridge-ee-9695118dcddf.yaml
 - builds/chaperone-ee-46d790aba78a.yaml
+- builds/deckcraft-agent-bridge-ee-dcef706b911c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
