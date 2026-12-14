@@ -134,8 +134,8 @@ resources:
 - builds/test-echo-3ff10ecdf920.yaml
 - builds/voles-agent-bridge-ee-e4b3689c0875.yaml
 - builds/wordcraft-agent-bridge-ee-25e1e1c6b254.yaml
-- builds/voles-ee-0e0d7fe511e7.yaml
 - builds/voles-ee-587da7c279c4.yaml
+- builds/chaperone-ee-c3916fc8c30c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
