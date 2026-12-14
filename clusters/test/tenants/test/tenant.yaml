@@ -57,9 +57,9 @@ spec:
     movedAt: 2026-12-12T22:29:02Z
     movedBy: policy:latest
   - profile: nextcloud-agent-bridge-ee
-    digest: sha256:5fd385f4c2542aed60b5b2ad8d64f80fb14de25f0dbdea93b0174d7163b9cf00
+    digest: sha256:ea9f2f464b8522bc0d66d02481630dfdc70fad5ffb7a9309c0bf1eb38efcca8c
     catalogue: aluvian
-    movedAt: 2026-12-14T10:56:01Z
+    movedAt: 2026-12-14T11:56:03Z
     movedBy: policy:latest
   - profile: mail-agent-bridge-ee
     digest: sha256:43ccd70b097d50b4367502069a24aa7ab47c0691682409f20ab75ffdf4c15615
