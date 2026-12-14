@@ -114,7 +114,6 @@ resources:
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
-- builds/voles-ee-488c1e70a849.yaml
 - builds/operations-console-ee-36c50697308a.yaml
 - builds/backup-scheduler-ee-a6b99b33bf6e.yaml
 - builds/operations-sync-ee-a36220478f31.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/voles-agent-bridge-ee-3602fcd36195.yaml
 - builds/wordcraft-agent-bridge-ee-0a891883845e.yaml
 - builds/voles-ee-1f95f060182e.yaml
+- builds/voles-ee-1ae848016487.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
