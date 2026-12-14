@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/voles-ee-8f0997f4b823.yaml
-- builds/notify-people-35a9ed27ed47.yaml
 - builds/odoo-agent-bridge-ee-ffbf7c083f81.yaml
 - builds/paperless-ngx-agent-bridge-ee-c8b91c4d6b4c.yaml
 - builds/test-echo-a9cb014e1d05.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/notary-ee-f34fb5cbe89c.yaml
 - builds/notify-me-98cfe49274da.yaml
 - builds/notify-people-9e90ae29b465.yaml
+- builds/odoo-agent-bridge-ee-293acb8c6cb6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
