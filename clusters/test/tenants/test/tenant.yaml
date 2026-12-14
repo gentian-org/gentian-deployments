@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: deckcraft-agent-bridge-ee
-    digest: sha256:2b8455be9ebb1f6262cc022a593c0d5f3c296c3a0559e0e338d9ee25c46521f4
+    digest: sha256:dcef706b911c48b76594ccb6fbf2cc6e7b3f32a92892b3db8b1314facf25d4d5
     catalogue: aluvian
-    movedAt: 2026-12-14T09:22:34Z
+    movedAt: 2026-12-14T10:10:35Z
     movedBy: policy:latest
   - profile: wordcraft-agent-bridge-ee
     digest: sha256:9695118dcddfdd2f45ff54927a5388e92e8b412ea3de73103df0f6b1b0bb7e1e
