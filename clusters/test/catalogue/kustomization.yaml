@@ -111,7 +111,6 @@ resources:
 - builds/wordcraft-ce-cf24ff4cb206.yaml
 - builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
-- builds/wordcraft-agent-bridge-ee-2cbfdc4272eb.yaml
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/test-echo-f1c5b49cd879.yaml
 - builds/voles-agent-bridge-ee-3602fcd36195.yaml
 - builds/wordcraft-agent-bridge-ee-0a891883845e.yaml
+- builds/voles-ee-1f95f060182e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
