@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/voles-ee-587da7c279c4.yaml
-- builds/test-echo-67c0b29f12e4.yaml
 - builds/voles-agent-bridge-ee-e931ba1a7e57.yaml
 - builds/wordcraft-agent-bridge-ee-e51a0ee93b0b.yaml
 - builds/chaperone-ee-eb1511cc863d.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/odoo-agent-bridge-ee-78151a281058.yaml
 - builds/paperless-ngx-agent-bridge-ee-c07d66ad5edc.yaml
 - builds/test-echo-d5189c84fb8a.yaml
+- builds/voles-agent-bridge-ee-33b88eab616a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
