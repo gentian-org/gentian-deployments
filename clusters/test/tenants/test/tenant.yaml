@@ -135,9 +135,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-me
-    digest: sha256:6081cd135b687a89abb224efc4a588adee4d0d814813b36dad95db2f0910c480
+    digest: sha256:5557cc69d5a6a4c5efa0718085c0265ae90b1a17ebfdf765047851298a40ebe8
     catalogue: aluvian
-    movedAt: 2026-12-14T10:56:14Z
+    movedAt: 2026-12-14T11:56:16Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: notify-people
