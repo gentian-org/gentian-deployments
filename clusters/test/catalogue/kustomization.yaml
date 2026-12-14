@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/voles-ee-587da7c279c4.yaml
-- builds/notary-ee-6a2ccac3baa4.yaml
 - builds/notify-me-39e47df2f62a.yaml
 - builds/notify-people-ce9e939888f3.yaml
 - builds/odoo-agent-bridge-ee-473c7ac9d1e3.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/mcp-gateway-ee-fe8e66aa97e9.yaml
 - builds/nextcloud-agent-bridge-ee-5fd385f4c254.yaml
 - builds/notary-ee-bb31adf830c3.yaml
+- builds/notify-me-6081cd135b68.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
