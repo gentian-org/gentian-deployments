@@ -94,7 +94,6 @@ resources:
 - builds/plaud-agent-bridge-ee-353a577414c6.yaml
 - wordcraft-agent-bridge-ee.yaml
 - deckcraft-ce.yaml
-- builds/deckcraft-ce-9cefd7913704.yaml
 - builds/flowable-ce-3715a8ed0752.yaml
 - gridcraft-ce.yaml
 - builds/gridcraft-ce-a230a56449bd.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/docmost-ce-cf4575e3aa08.yaml
 - builds/paperless-ngx-ce-627643139086.yaml
 - builds/deckcraft-ce-7a175c8229f4.yaml
+- builds/docmost-ce-5975dedceb94.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
