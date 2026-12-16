@@ -95,7 +95,6 @@ resources:
 - wordcraft-agent-bridge-ee.yaml
 - deckcraft-ce.yaml
 - gridcraft-ce.yaml
-- builds/nextcloud-calendar-ce-ff5818e5db88.yaml
 - builds/nextcloud-collectives-ce-289c01865905.yaml
 - builds/nextcloud-richdocuments-ce-1842c6949d20.yaml
 - builds/open-webui-ce-e13c63714503.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/gridcraft-ce-cd0be633df5e.yaml
 - builds/nextcloud-base-ce-7b24b78703a9.yaml
 - builds/nextcloud-calendar-ce-eee571dfc46c.yaml
+- builds/nextcloud-collectives-ce-e06815e4afbd.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
