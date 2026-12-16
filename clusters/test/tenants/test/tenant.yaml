@@ -72,9 +72,9 @@ spec:
     movedAt: 2026-12-14T11:55:43Z
     movedBy: policy:latest
   - profile: vikunja-ce
-    digest: sha256:52c225d747eed9b9cddfccab9f60cf1750bd036597eb0e46567cffcba4118f57
+    digest: sha256:0de40fd627860368c71397bc834e4aaf17e161bbd323e46d9d9b0f5bae4a54c0
     catalogue: gentian
-    movedAt: 2026-12-13T13:17:49Z
+    movedAt: 2026-12-16T06:06:40Z
     movedBy: policy:latest
     positions: [core-team]
   - profile: gridcraft-ce
