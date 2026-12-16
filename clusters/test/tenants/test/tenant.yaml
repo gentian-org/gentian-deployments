@@ -259,7 +259,7 @@ spec:
       digest: sha256:eee571dfc46c0de80c65a4b4af29e9fc95a61c5b86b07ce9cfcba14602f7c50f
       catalogue: gentian
     - name: nextcloud-collectives-ce
-      digest: sha256:289c0186590557fcd0589a841fbf3f8850f32241a813dfa3438e992c64ddf0be
+      digest: sha256:e06815e4afbd1ecf9d843af91c47b124c10bac9212c3ab4a7f2ed4a4922ee342
       catalogue: gentian
     - name: nextcloud-richdocuments-ce
       digest: sha256:1842c6949d201fe91c9971de6caa817d139c96d829f9a896429edaf11de3f15c
