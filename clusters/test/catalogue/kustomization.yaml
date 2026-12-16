@@ -136,6 +136,7 @@ resources:
 - builds/nextcloud-richdocuments-ce-b18e49b77543.yaml
 - builds/odoo-base-ce-799cf23bdf64.yaml
 - builds/open-webui-ce-5e80f2a003c9.yaml
+- builds/paperless-ngx-ce-1ae9f1a64513.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
