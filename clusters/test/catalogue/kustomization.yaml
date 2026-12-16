@@ -125,7 +125,6 @@ resources:
 - builds/test-echo-42e1ff060211.yaml
 - builds/voles-agent-bridge-ee-4d09f574af26.yaml
 - builds/wordcraft-agent-bridge-ee-17d02f42fbac.yaml
-- builds/paperless-ngx-ce-627643139086.yaml
 - builds/deckcraft-ce-7a175c8229f4.yaml
 - builds/docmost-ce-5975dedceb94.yaml
 - builds/flowable-ce-61454b6d637d.yaml
@@ -137,6 +136,7 @@ resources:
 - builds/odoo-base-ce-799cf23bdf64.yaml
 - builds/open-webui-ce-5e80f2a003c9.yaml
 - builds/paperless-ngx-ce-1ae9f1a64513.yaml
+- builds/vikunja-ce-0de40fd62786.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
