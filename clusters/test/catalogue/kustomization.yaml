@@ -100,7 +100,6 @@ resources:
 - builds/vikunja-ce-52c225d747ee.yaml
 - wordcraft-ce.yaml
 - builds/wordcraft-ce-cf24ff4cb206.yaml
-- builds/odoo-base-ce-453fccdcb855.yaml
 - builds/rehearsal-86fce709832e.yaml
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/nextcloud-collectives-ce-e06815e4afbd.yaml
 - builds/nextcloud-richdocuments-ce-b18e49b77543.yaml
 - builds/odoo-base-ce-799cf23bdf64.yaml
+- builds/open-webui-ce-5e80f2a003c9.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
