@@ -175,9 +175,9 @@ spec:
     defaultGrant: true
   - profile: flowable-ce
     cameWith: voles-ee
-    digest: sha256:3715a8ed0752e4abe7ce5fe76d666be1dbb666809d04a3ad508791943cd1b4af
+    digest: sha256:61454b6d637d1c22c460b00c19589a50481fdc83541bf1b99c4ff6da878de719
     catalogue: gentian
-    movedAt: 2026-12-13T13:16:58Z
+    movedAt: 2026-12-16T06:05:47Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: desktop
