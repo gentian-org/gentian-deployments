@@ -78,9 +78,9 @@ spec:
     movedBy: policy:latest
     positions: [core-team]
   - profile: gridcraft-ce
-    digest: sha256:a230a56449bdd54d1b87199c3b9733d4f0c6719732edf8875adc643f2f399a7e
+    digest: sha256:cd0be633df5e198152d670d3d97c204ae8af30dd7817e398a2e155e9be72af5f
     catalogue: gentian
-    movedAt: 2026-12-13T13:17:04Z
+    movedAt: 2026-12-16T06:05:53Z
     movedBy: policy:latest
   - profile: deckcraft-ce
     digest: sha256:7a175c8229f47985c2e4f75164d9e98d26fb1db7874ed7e32c73dc33f141d442
