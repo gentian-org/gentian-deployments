@@ -265,9 +265,9 @@ spec:
       digest: sha256:1842c6949d201fe91c9971de6caa817d139c96d829f9a896429edaf11de3f15c
       catalogue: gentian
   - profile: docmost-ce
-    digest: sha256:cf4575e3aa08c44846f305b072a0672ce88de4527834366269624a8124f1fa01
+    digest: sha256:5975dedceb949e94af1f5921645f8c3f7a06623f48291126dca946ac4c9b09e2
     catalogue: gentian
-    movedAt: 2026-12-15T20:55:57Z
+    movedAt: 2026-12-16T06:05:40Z
     movedBy: policy:latest
     defaultGrant: true
   platformAccess:
