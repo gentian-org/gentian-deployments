@@ -195,9 +195,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: odoo-base-ce
-    digest: sha256:453fccdcb855bbf2258f651316d4e61c41107f4cd6fcc2bdc2b4cdf79029d71b
+    digest: sha256:799cf23bdf646c25daebe7cce8553fdaa475a2cba701a6cd140780b5b352d420
     catalogue: gentian
-    movedAt: 2026-12-13T20:01:49Z
+    movedAt: 2026-12-16T06:06:19Z
     movedBy: policy:latest
     defaultGrant: true
     addons:
