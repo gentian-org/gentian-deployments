@@ -245,9 +245,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: nextcloud-base-ce
-    digest: sha256:7b24b78703a9e2b76ea15f374a79f23d62509e923d6030a0a35da501de29cb6f
+    digest: sha256:c7a4fd0b83a44a253463606dc9324375ebde7c65d25fcc1bac3a0c797e41f167
     catalogue: gentian
-    movedAt: 2026-12-16T06:05:59Z
+    movedAt: 2026-12-19T17:45:19Z
     movedBy: policy:latest
     defaultGrant: true
     addons:
