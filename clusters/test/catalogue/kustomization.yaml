@@ -106,7 +106,6 @@ resources:
 - builds/alert-router-ee-77e2a3604cea.yaml
 - builds/app-store-pe-13d71d157a34.yaml
 - builds/aluvian-center-pe-63524bf6299a.yaml
-- builds/voles-ee-b6e722d5f658.yaml
 - builds/chaperone-ee-d8c083e5604b.yaml
 - builds/deckcraft-agent-bridge-ee-0f3741f40544.yaml
 - builds/gym-agent-bridge-ee-c5f860f42e62.yaml
@@ -135,6 +134,7 @@ resources:
 - builds/wordcraft-ce-051dd2212114.yaml
 - builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
 - builds/voles-ee-976d0aa67c30.yaml
+- builds/voles-ee-ff48fc5bde90.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
