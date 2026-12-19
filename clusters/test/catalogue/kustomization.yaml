@@ -100,12 +100,6 @@ resources:
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
-- builds/operations-console-ee-36c50697308a.yaml
-- builds/backup-scheduler-ee-a6b99b33bf6e.yaml
-- builds/operations-sync-ee-a36220478f31.yaml
-- builds/alert-router-ee-77e2a3604cea.yaml
-- builds/app-store-pe-13d71d157a34.yaml
-- builds/aluvian-center-pe-63524bf6299a.yaml
 - builds/chaperone-ee-d8c083e5604b.yaml
 - builds/deckcraft-agent-bridge-ee-0f3741f40544.yaml
 - builds/gym-agent-bridge-ee-c5f860f42e62.yaml
@@ -133,7 +127,6 @@ resources:
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
 - builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
-- builds/voles-ee-976d0aa67c30.yaml
 - builds/voles-ee-ff48fc5bde90.yaml
 - builds/operations-console-ee-073e8f950aaf.yaml
 - builds/backup-scheduler-ee-6568bedd197a.yaml
@@ -141,6 +134,7 @@ resources:
 - builds/alert-router-ee-c6e0d81db247.yaml
 - builds/app-store-pe-8b160b349fa2.yaml
 - builds/aluvian-center-pe-96a351d5c517.yaml
+- nextcloud-base-ce.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -208,3 +202,4 @@ patches:
 - path: wordcraft-ce.bundle.yaml
 - path: deckcraft-agent-bridge-ee.bundle.yaml
 - path: pdfcraft-agent-bridge-ee.bundle.yaml
+- path: nextcloud-base-ce.bundle.yaml
