@@ -95,10 +95,8 @@ resources:
 - wordcraft-agent-bridge-ee.yaml
 - deckcraft-ce.yaml
 - gridcraft-ce.yaml
-- builds/open-webui-ce-e13c63714503.yaml
 - builds/super-productivity-ce-f1debe950b70.yaml
 - wordcraft-ce.yaml
-- builds/wordcraft-ce-cf24ff4cb206.yaml
 - builds/rehearsal-86fce709832e.yaml
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
@@ -137,6 +135,7 @@ resources:
 - builds/paperless-ngx-ce-1ae9f1a64513.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
+- builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
