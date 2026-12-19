@@ -125,7 +125,6 @@ resources:
 - builds/docmost-ce-5975dedceb94.yaml
 - builds/flowable-ce-61454b6d637d.yaml
 - builds/gridcraft-ce-cd0be633df5e.yaml
-- builds/nextcloud-base-ce-7b24b78703a9.yaml
 - builds/nextcloud-calendar-ce-eee571dfc46c.yaml
 - builds/nextcloud-collectives-ce-e06815e4afbd.yaml
 - builds/nextcloud-richdocuments-ce-b18e49b77543.yaml
@@ -135,6 +134,7 @@ resources:
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
 - builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
+- builds/voles-ee-976d0aa67c30.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
