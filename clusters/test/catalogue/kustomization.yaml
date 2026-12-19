@@ -135,6 +135,7 @@ resources:
 - builds/app-store-pe-8b160b349fa2.yaml
 - builds/aluvian-center-pe-96a351d5c517.yaml
 - nextcloud-base-ce.yaml
+- builds/voles-ee-a22eec973cb7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
