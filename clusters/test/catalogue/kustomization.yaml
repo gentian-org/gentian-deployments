@@ -70,7 +70,6 @@ resources:
 - synapse-ce.yaml
 - builds/synapse-ce-f3ba8bf207ff.yaml
 - builds/element-ce-86c44e1b6c9e.yaml
-- nextcloud-base-ce.yaml
 - builds/nextcloud-sync-ce-b143c30654fd.yaml
 - builds/odoo-calendar-ce-ccdbaaad4da2.yaml
 - builds/odoo-contacts-ce-81331f1f9766.yaml
@@ -189,7 +188,6 @@ patches:
 - path: element-ce.bundle.yaml
 - path: openproject-ce.bundle.yaml
 - path: synapse-ce.bundle.yaml
-- path: nextcloud-base-ce.bundle.yaml
 - path: operations-sync-ee.bundle.yaml
 - path: gym-agent-bridge-ee.bundle.yaml
 - path: alert-router-ee.bundle.yaml
