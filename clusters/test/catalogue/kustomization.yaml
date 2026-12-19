@@ -127,7 +127,6 @@ resources:
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
 - builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
-- builds/voles-ee-ff48fc5bde90.yaml
 - builds/operations-console-ee-073e8f950aaf.yaml
 - builds/backup-scheduler-ee-6568bedd197a.yaml
 - builds/operations-sync-ee-d2436867a74a.yaml
@@ -136,6 +135,7 @@ resources:
 - builds/aluvian-center-pe-96a351d5c517.yaml
 - nextcloud-base-ce.yaml
 - builds/voles-ee-a22eec973cb7.yaml
+- builds/voles-ee-b82f04bd1259.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
