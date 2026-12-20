@@ -100,7 +100,6 @@ resources:
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
-- builds/chaperone-ee-d8c083e5604b.yaml
 - builds/deckcraft-agent-bridge-ee-0f3741f40544.yaml
 - builds/gym-agent-bridge-ee-c5f860f42e62.yaml
 - builds/mail-agent-bridge-ee-43ccd70b097d.yaml
@@ -138,6 +137,7 @@ resources:
 - builds/coding-run-3fe74f5419e7.yaml
 - builds/voles-ee-66b3328e4771.yaml
 - builds/chaperone-ee-86367f760475.yaml
+- builds/deckcraft-agent-bridge-ee-acf24574c62e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
