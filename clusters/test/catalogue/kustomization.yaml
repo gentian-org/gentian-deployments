@@ -133,11 +133,11 @@ resources:
 - builds/aluvian-center-pe-96a351d5c517.yaml
 - nextcloud-base-ce.yaml
 - coding-run.yaml
-- builds/coding-run-db0dd06f4e98.yaml
 - builds/voles-ee-4056a36a52df.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
 - builds/coding-run-3fe74f5419e7.yaml
+- builds/voles-ee-66b3328e4771.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
