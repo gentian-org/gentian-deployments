@@ -115,14 +115,12 @@ resources:
 - builds/voles-agent-bridge-ee-4d09f574af26.yaml
 - builds/wordcraft-agent-bridge-ee-17d02f42fbac.yaml
 - builds/deckcraft-ce-7a175c8229f4.yaml
-- builds/docmost-ce-5975dedceb94.yaml
 - builds/flowable-ce-61454b6d637d.yaml
 - builds/gridcraft-ce-cd0be633df5e.yaml
 - builds/nextcloud-calendar-ce-eee571dfc46c.yaml
 - builds/nextcloud-collectives-ce-e06815e4afbd.yaml
 - builds/nextcloud-richdocuments-ce-b18e49b77543.yaml
 - builds/odoo-base-ce-799cf23bdf64.yaml
-- builds/open-webui-ce-5e80f2a003c9.yaml
 - builds/paperless-ngx-ce-1ae9f1a64513.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
@@ -139,6 +137,7 @@ resources:
 - builds/voles-ee-4056a36a52df.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
+- builds/coding-run-3fe74f5419e7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
