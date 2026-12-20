@@ -28,12 +28,12 @@ spec:
   launch: none
   # The rights check and the token exchange are given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.1611eed"
+  version: "0.1.0-main.048c5b6"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: chaperone
-      version: "0.1.0-main.1611eed"
+      version: "0.1.0-main.048c5b6"
     valueMapping:
       database:
         hostKey: database.host
@@ -41,6 +41,11 @@ spec:
         nameKey: database.name
         userKey: database.user
         passwordKey: database.password
+      # The cluster's model gateway and the chaperone's own key there: a run
+      # of an action that may ask a model asks it through the chaperone.
+      llm:
+        baseUrlKey: models.url
+        apiKeyKey: models.key
       platform:
         issuerKey: auth.issuer
         tenantKey: tenant
@@ -67,6 +72,11 @@ spec:
         notices:
           endpointKey: notices.url
           passwordKey: notices.key
+        # Voles' address: a run fetches Voles' repository through the
+        # chaperone, with the token Voles made for that run. Until the
+        # contract is granted, a step that carries such a token is refused.
+        voles-calls:
+          endpointKey: repository.url
     extraValues:
       # The Service the MCP gateway and the engines reach it at.
       fullnameOverride: chaperone
@@ -87,6 +97,12 @@ spec:
       notices:
         starter: [notify-me]
         named: [notify-people]
+      # The actions whose runs may ask a model through the chaperone, and
+      # fetch Voles' repository through it: the coding run does both.
+      models:
+        actions: [coding-run]
+      repository:
+        actions: [coding-run]
   requires:
     # A floor is a version line. Within the line, 0.5.5 is the first
     # platform that hands on the classes a bridge's profile gives its tools;
@@ -118,6 +134,13 @@ spec:
           service: chaperone
           port: 8000
           path: /api/v1/action-callback
+      # A key of its own at the cluster's model gateway, and the way to it:
+      # a run's pod asks a model through the chaperone and holds no key. The
+      # chaperone names the step's model and its person on every request.
+      # Optional: on a cluster that serves no models it is installed without
+      # both, and a step that names a model is refused.
+      llm:
+        optional: true
   # What the MCP gateway and the engines call: one tool call, carried and
   # journalled. A caller reaches it once the tenant's administrator has
   # granted it the contract.
@@ -142,6 +165,10 @@ spec:
     - contract: notices
       provider: desktop
       capabilities: [publish]
+    # A run's fetch of Voles' repository is passed on to Voles, read-only.
+    - contract: voles-calls
+      provider: voles-ee
+      capabilities: [repository]
   secrets:
     generated:
       # What an action's secret outputs are sealed with before an engine is
