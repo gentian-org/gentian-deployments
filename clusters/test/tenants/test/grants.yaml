@@ -27,6 +27,9 @@ spec:
     - contract: connections
       granted:
       - credentials
+    - contract: voles-calls
+      granted:
+      - repository
     grantedAt: "2026-11-21T08:05:47Z"
     grantedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
   - app: deckcraft-ce
