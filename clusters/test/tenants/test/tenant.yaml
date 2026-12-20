@@ -43,9 +43,9 @@ spec:
     movedAt: 2026-12-20T13:55:00Z
     movedBy: policy:latest
   - profile: deckcraft-agent-bridge-ee
-    digest: sha256:0f3741f405448a64192d79f2435b5684c0bbd8453c85bdead24fd1712c9afa82
+    digest: sha256:acf24574c62edb8ae5dc6d4e394b3dea4e8f9ba5636fab03ef1f74650659a0d6
     catalogue: aluvian
-    movedAt: 2026-12-14T11:55:37Z
+    movedAt: 2026-12-20T15:04:11Z
     movedBy: policy:latest
   - profile: wordcraft-agent-bridge-ee
     digest: sha256:17d02f42fbac9387b887af8c1b45e297762fcc7b76ae59933e238468d91ca00a
