@@ -100,7 +100,6 @@ resources:
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
-- builds/odoo-agent-bridge-ee-0ec3b9dfed5e.yaml
 - builds/paperless-ngx-agent-bridge-ee-97c899438916.yaml
 - builds/test-echo-42e1ff060211.yaml
 - builds/voles-agent-bridge-ee-4d09f574af26.yaml
@@ -138,6 +137,7 @@ resources:
 - builds/notify-me-ec80e93a032b.yaml
 - builds/notify-people-c28526dfa97a.yaml
 - builds/odoo-agent-bridge-ee-31c5942bd232.yaml
+- builds/paperless-ngx-agent-bridge-ee-fe67fec3a998.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
