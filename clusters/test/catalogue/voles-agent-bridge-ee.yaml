@@ -33,7 +33,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.1611eed"
+  version: "0.1.0-main.048c5b6"
   requires:
     platform: ">=0.5"
   # Of use only while the tenant has a chaperone to call it: without one
@@ -94,7 +94,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: voles-agent-bridge
-      version: "0.1.0-main.1611eed"
+      version: "0.1.0-main.048c5b6"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: voles-agent-bridge
