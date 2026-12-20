@@ -41,6 +41,18 @@ spec:
       publishedAt: 2026-11-14T09:05:28Z
       lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
       lastReviewedAt: 2026-11-14T09:05:28Z
+    - install: nextcloud-base-ce
+      exposureName: guests
+      kind: publicAppSession
+      # The app's own cookies, and the paths they pass on.
+      signInCookies:
+        names: [gentian_nc_session, oc_sessionPassphrase, __Host-nc_sameSiteCookielax, __Host-nc_sameSiteCookiestrict]
+        paths: [/s, /index.php/s, /call, /index.php/call, /public.php, /ocs/v2.php/apps/spreed/api, /apps/files_sharing, /index.php/apps/files_sharing, /apps/text, /index.php/apps/text, /avatar, /index.php/avatar, /csrftoken, /index.php/csrftoken]
+      owner: 0ba53245-73b8-4649-a405-e09122ea84d1
+      reviewAt: 2027-12-20T09:22:09Z
+      publishedAt: 2026-12-20T09:22:09Z
+      lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
+      lastReviewedAt: 2026-12-20T09:22:09Z
     - install: nextcloud-sync-ce
       exposureName: calendars
       kind: tokenEntry
