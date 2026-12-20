@@ -1,0 +1,90 @@
+# coding-run: an action that lets a coding agent work on a task in the
+# workspace's repository and answers what it changed as a patch
+# (aluvian-hq/voles, docs/coding-run.md). One run clones the repository,
+# lets Mistral Vibe work on the task once, and ends. It pushes nothing: the
+# patch is its answer, and a person or a later step decides what becomes of
+# it.
+#
+# Its run holds no key. It asks a model through the chaperone that started
+# it, which names the model and the person, and fetches the repository
+# through the chaperone too, read-only, with the token Voles made for this
+# run (chaperone-ee, models.actions and repository.actions). Besides the
+# chaperone it reaches the package registries below. The action can be
+# used once the workspace's approver has granted them.
+#
+# The image is built by Voles, a private package of ghcr.io/aluvian-hq,
+# pulled through registry.aluvian.io by a tenant that holds Voles. Voles'
+# CI writes each develop build's digest and commit here.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: coding-run
+  labels:
+    gentianos.io/profile-name: coding-run
+    gentianos.io/profile-edition: pe
+  annotations:
+    # Where the build's source is: the repository at the commit the digest
+    # below was built from.
+    gentianos.io/source: https://github.com/aluvian-hq/voles/tree/6fc77338f866634c969992b7689fe79215de6d46
+spec:
+  classes: [action]
+  # Nobody opens it: a graph's step runs it.
+  launch: none
+  trustTier: certified
+  version: "0.1.0"
+  package:
+    images:
+      - repository: registry.aluvian.io/aluvian-hq/voles-coding
+        digest: sha256:3cfd439746ed877ce4d95dddb97302cb4d74ee3cedbc1f9616217faff889f177
+  action:
+    # Reads the inputs on standard input, writes the outputs to standard
+    # output.
+    command: ["python", "/coding/run.py"]
+    # The agent works for 50 minutes at most; the rest is for the clone and
+    # the answer.
+    deadlineSeconds: 3600
+    # Two runs fit a workspace's default quota for runs.
+    resources: {cpu: "1", memory: 2Gi}
+    inputs:
+      type: object
+      required: [task]
+      properties:
+        # What to do, in plain words.
+        task: {type: string}
+        # The most turns the agent takes and the longest it works, where
+        # the step wants less than the most.
+        maxTurns: {type: integer, minimum: 1, maximum: 80}
+        seconds: {type: integer, minimum: 1, maximum: 3000}
+    outputs:
+      type: object
+      properties:
+        # What the agent said at the end.
+        answer: {type: string}
+        # Every change as one patch against the commit `base`, and the
+        # files it touches.
+        patch: {type: string}
+        files: {type: array, items: {type: string}}
+        base: {type: string}
+        # How the agent ended, and why where it was stopped at a limit.
+        outcome: {type: string}
+        stopReason: {type: string}
+        # The tokens the model calls took.
+        usage: {type: object}
+        # Each thing the agent did: the tool, a summary, how it ended.
+        log: {type: array}
+  requires:
+    platform: ">=0.5"
+    privileges:
+      egress:
+        - name: package-registries
+          hosts:
+            - pypi.org
+            - files.pythonhosted.org
+            - registry.npmjs.org
+            - proxy.golang.org
+            - sum.golang.org
+          reason: >-
+            Fetches the packages the repository's code needs to build and to
+            test, for Python, Node and Go, from their public registries
+            over https. The agent's commands run with this way out: what
+            they send there is theirs to choose.

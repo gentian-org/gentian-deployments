@@ -136,6 +136,8 @@ resources:
 - nextcloud-base-ce.yaml
 - builds/voles-ee-2fd85641730f.yaml
 - builds/voles-ee-b918240151b8.yaml
+- coding-run.yaml
+- builds/coding-run-9408e7d2140b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -204,3 +206,4 @@ patches:
 - path: deckcraft-agent-bridge-ee.bundle.yaml
 - path: pdfcraft-agent-bridge-ee.bundle.yaml
 - path: nextcloud-base-ce.bundle.yaml
+- path: coding-run.bundle.yaml
