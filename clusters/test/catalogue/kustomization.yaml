@@ -100,7 +100,6 @@ resources:
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
-- builds/nextcloud-agent-bridge-ee-ea9f2f464b85.yaml
 - builds/notary-ee-654aef8c01e3.yaml
 - builds/notify-me-5557cc69d5a6.yaml
 - builds/notify-people-2da3b8226faa.yaml
@@ -138,6 +137,7 @@ resources:
 - builds/mail-agent-bridge-ee-07b419eed42e.yaml
 - builds/mcp-gateway-ee-ccbc32569b58.yaml
 - builds/nextcloud-agent-bridge-ee-cf68e926a446.yaml
+- builds/notary-ee-21a32052d5d7.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
