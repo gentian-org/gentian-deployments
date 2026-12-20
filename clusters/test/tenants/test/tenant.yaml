@@ -36,6 +36,10 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: coding-run
+    cameWith: voles-ee
+    digest: sha256:9408e7d2140b71f4ff156b71a0961426ffeeabbfd97655ec84cf25a227be6b50
+    catalogue: aluvian
   - profile: deckcraft-agent-bridge-ee
     digest: sha256:0f3741f405448a64192d79f2435b5684c0bbd8453c85bdead24fd1712c9afa82
     catalogue: aluvian
