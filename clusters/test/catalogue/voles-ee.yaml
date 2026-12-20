@@ -233,6 +233,7 @@ spec:
     - mcp-gateway-ee
     - test-echo
     - notify-me
+    - coding-run
   secrets:
     generated:
       # What the agent runner encrypts a run's state with before it is
