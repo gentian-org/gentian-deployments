@@ -55,6 +55,11 @@ spec:
         # the step wants less than the most.
         maxTurns: {type: integer, minimum: 1, maximum: 80}
         seconds: {type: integer, minimum: 1, maximum: 3000}
+        # The model the agent asks, one of the workspace's: the step's to
+        # choose. Voles hands it to the chaperone as the step's model, and
+        # the chaperone names it on every request of the run. Without one
+        # the run asks the model Voles' install names for actions.
+        model: {type: string, format: model}
     outputs:
       type: object
       properties:
