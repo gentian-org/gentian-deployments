@@ -12,6 +12,16 @@ metadata:
   name: test
 spec:
   privileges:
+    - install: coding-run
+      privilege: egress/package-registries
+      approver: 0ba53245-73b8-4649-a405-e09122ea84d1
+      approvedAt: 2026-12-21T14:13:26Z
+      hosts:
+        - "files.pythonhosted.org"
+        - "proxy.golang.org"
+        - "pypi.org"
+        - "registry.npmjs.org"
+        - "sum.golang.org"
     - install: fellwort-ee
       privilege: egress/usage-reports
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
