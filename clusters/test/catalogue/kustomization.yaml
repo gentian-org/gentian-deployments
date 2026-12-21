@@ -135,11 +135,11 @@ resources:
 - builds/odoo-purchase-ce-e049cc4ac8ec.yaml
 - builds/odoo-sales-ce-f02202f7291e.yaml
 - builds/coding-run-ac0ae9c38634.yaml
-- builds/nextcloud-base-ce-5c013739dfc4.yaml
 - builds/nextcloud-richdocuments-ce-5165ced0a491.yaml
 - builds/rehearsal-8a64dae21689.yaml
 - builds/voles-ee-89aefabe5cf4.yaml
 - builds/nextcloud-base-ce-a1c1656bf5fb.yaml
+- builds/coding-run-0bc135d995f2.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
