@@ -86,7 +86,6 @@ resources:
 - gridcraft-ce.yaml
 - builds/super-productivity-ce-f1debe950b70.yaml
 - wordcraft-ce.yaml
-- builds/rehearsal-86fce709832e.yaml
 - deckcraft-agent-bridge-ee.yaml
 - pdfcraft-agent-bridge-ee.yaml
 - builds/pdfcraft-agent-bridge-ee-92bcc6663d6f.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/nextcloud-richdocuments-ce-5165ced0a491.yaml
 - builds/voles-ee-b8e188d0cc31.yaml
 - builds/rehearsal-8a64dae21689.yaml
+- builds/voles-ee-89aefabe5cf4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

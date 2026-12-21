@@ -117,7 +117,7 @@ spec:
         url: https://gym-service.aluvian.io
       # The Secret the platform writes for the partner call below: with it
       # Voles asks the store for a person, to publish their graphs and
-      # runsets and to take listed ones.
+      # to take listed ones.
       partner:
         secretName: partners-voles-ee
       runner:
@@ -158,7 +158,7 @@ spec:
       # run that needs one.
       llm:
         optional: true
-      # Publishing a person's graph or runset to the store, and taking a
+      # Publishing a person's graph to the store, and taking a
       # listed one, are done as that person: Voles exchanges their token for
       # an assertion towards Aluvian's realm, once per call, and holds no
       # credential for the store.
@@ -170,7 +170,7 @@ spec:
         - name: store
           hosts: [store-service.aluvian.io, gym-service.aluvian.io]
           reason: >-
-            Publishes a person's graphs and runsets to the Aluvian store and
+            Publishes a person's graphs to the Aluvian store and
             fetches the ones they take from it, as that person, at
             store-service.aluvian.io. Reads the public keys of the Gentian Gym at
             gym-service.aluvian.io, to check the verdict it signed on a graph
