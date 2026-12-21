@@ -236,7 +236,7 @@ spec:
       digest: sha256:60caedc39dea72b9f721229b07a19bd7e6d4cb84f243e0b7037020104dfdba64
       catalogue: gentian
     - name: odoo-meeting-transcripts-ce
-      digest: sha256:2df8ceee66e201b2d99e9f113b3c8a7d8de335d17f5dc810ce6a6363476292cf
+      digest: sha256:d1a8181a59ee01964fb4133815fc5c6d4bbd3a5c68458364f91336e4b6cd503f
       catalogue: gentian
     - name: odoo-invoicing-ce
       digest: sha256:17feda1ca67381278d062f7f7febf605f2bafd51f9a05c448ab3a16aa3f559a7
