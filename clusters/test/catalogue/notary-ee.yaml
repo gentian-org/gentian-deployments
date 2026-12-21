@@ -3,7 +3,8 @@
 # signs a short pass for a run, which the chaperone verifies on every tool
 # call (services/notary, docs/concepts/agents.md).
 #
-# It holds one key, the one passes are signed with, and one database. It
+# It holds the key passes are signed with, a second one for statements a
+# component has signed to be checked later, and one database. It
 # reaches no app and no agent bridge: which tools there are, the chaperone
 # tells it. What a person may do with an app, and which installed action
 # they may use, is the platform's answer.
@@ -38,12 +39,12 @@ spec:
   launch: none
   # The rights check is given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.96f11c1"
+  version: "0.1.0-main.88784977071a"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: notary
-      version: "0.1.0-main.96f11c1"
+      version: "0.1.0-main.88784977071a"
     valueMapping:
       database:
         hostKey: database.host
@@ -67,6 +68,10 @@ spec:
         # installed agent bridges offer.
         passes:
           passwordKey: chaperone.key
+        # The credential of the contract statements are handed in under:
+        # whoever presents it is the component the contract was granted to.
+        statements:
+          passwordKey: statements.key
     extraValues:
       # The Service the chaperone and the engines reach it at.
       fullnameOverride: notary
@@ -121,6 +126,15 @@ spec:
       endpoint:
         service: notary
         port: 8000
+    # What a component has signed to be checked later: it hands in a
+    # statement and gets it back signed, with a key that is not the one for
+    # passes. The notary does not judge what a statement says. A component
+    # reaches it once the tenant's administrator has granted it the contract.
+    - name: statements
+      protocol: http-json
+      endpoint:
+        service: notary
+        port: 8000
   expose:
     # The confirmation page and the two routes it calls, behind sign-in.
     # Each request reaches the notary with a token of the person for this
@@ -143,3 +157,7 @@ spec:
       - name: pass_signing_key
         format: ec-p256
         valuePath: signingKey.pem
+      # The key statements are signed with, made and kept the same way.
+      - name: statement_signing_key
+        format: ec-p256
+        valuePath: statements.signingKey.pem
