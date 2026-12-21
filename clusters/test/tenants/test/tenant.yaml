@@ -239,7 +239,7 @@ spec:
       digest: sha256:2df8ceee66e201b2d99e9f113b3c8a7d8de335d17f5dc810ce6a6363476292cf
       catalogue: gentian
     - name: odoo-invoicing-ce
-      digest: sha256:505bbb3d86b04689ddfdb677ffc2d4debcb23738d7880bd7ebedb9cc798c39cb
+      digest: sha256:17feda1ca67381278d062f7f7febf605f2bafd51f9a05c448ab3a16aa3f559a7
       catalogue: gentian
     - name: odoo-mrp-ce
       digest: sha256:f4860cda0200bc43f69abbdde4ce24b1156fb544f698104e802a76221535cdf2
