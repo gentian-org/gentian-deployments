@@ -70,7 +70,6 @@ resources:
 - synapse-ce.yaml
 - builds/synapse-ce-f3ba8bf207ff.yaml
 - builds/element-ce-86c44e1b6c9e.yaml
-- builds/odoo-employees-ce-213da3205896.yaml
 - builds/odoo-invoicing-ce-505bbb3d86b0.yaml
 - builds/odoo-meeting-transcripts-ce-2df8ceee66e2.yaml
 - builds/odoo-mrp-ce-f4860cda0200.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/odoo-contacts-ce-ebc3994f54e6.yaml
 - builds/odoo-crm-ce-211f30a95e32.yaml
 - builds/odoo-employees-ce-35e9e970badf.yaml
+- builds/odoo-invoicing-ce-17feda1ca673.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
