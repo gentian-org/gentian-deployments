@@ -105,7 +105,6 @@ resources:
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
-- builds/test-echo-0fbeb0a63449.yaml
 - builds/voles-agent-bridge-ee-7938888b8ce9.yaml
 - builds/wordcraft-agent-bridge-ee-51e16a4cc4e5.yaml
 - gridcraft-agent-bridge-ee.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/odoo-agent-bridge-ee-1a4eccb6617b.yaml
 - builds/paperless-ngx-agent-bridge-ee-b1e7da23bc78.yaml
 - builds/test-echo-eee3e2d6a196.yaml
+- builds/voles-agent-bridge-ee-e810d0fc3550.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
