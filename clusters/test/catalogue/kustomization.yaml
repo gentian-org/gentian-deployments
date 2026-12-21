@@ -118,7 +118,6 @@ resources:
 - builds/voles-agent-bridge-ee-7938888b8ce9.yaml
 - builds/wordcraft-agent-bridge-ee-51e16a4cc4e5.yaml
 - gridcraft-agent-bridge-ee.yaml
-- builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
 - builds/nextcloud-calendar-ce-a3be6bcf3c86.yaml
 - builds/nextcloud-collectives-ce-508cf9152f2f.yaml
 - builds/nextcloud-sync-ce-79e65d260b09.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/chaperone-ee-83b06c156546.yaml
 - builds/deckcraft-agent-bridge-ee-187809652c74.yaml
 - builds/gridcraft-agent-bridge-ee-3e56d767b1e1.yaml
+- builds/gym-agent-bridge-ee-71446e095779.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
