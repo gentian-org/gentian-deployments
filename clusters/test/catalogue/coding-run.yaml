@@ -27,7 +27,7 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/voles/tree/fd8feb8baa7a37dbaeeb2524d23c811a7d05b25d
+    gentianos.io/source: https://github.com/aluvian-hq/voles/tree/a409bff33af72681a48c1875aadf6c788c5b93ec
 spec:
   classes: [action]
   # Nobody opens it: a graph's step runs it.
@@ -37,7 +37,7 @@ spec:
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/voles-coding
-        digest: sha256:c5d58af3578a34db37e11df91b93eb4d84222383c7aa30b1736fe7bb7ef45782
+        digest: sha256:b4d713e97302fd79a8654cfecb7ba2bf5f3dfa9136211e4195a33ba228613830
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output.
@@ -66,6 +66,11 @@ spec:
         # one that exists goes on from it. Without one the step gets a
         # draft of its own.
         draft: {type: string, format: draft}
+        # A command that says whether the change works, such as the one
+        # that runs the tests. The run runs it in the clone after the
+        # agent has ended, with the agent's rights; one that fails does
+        # not fail the step.
+        check: {type: string, maxLength: 2000}
     outputs:
       type: object
       properties:
@@ -82,13 +87,23 @@ spec:
         draft: {type: string, format: draft}
         commit: {type: string, format: commit}
         # What did not go as it should, in words: a push that was not
-        # taken, a patch too long to answer, a setup that failed.
+        # taken, a patch too long to answer, a setup or a check that failed.
         problems: {type: array, items: {type: string}}
         # What the repository's setup (.voles/setup.sh) did before the
         # agent started: whether it ran, how it ended, how long it took and
         # the end of what it printed.
         setup:
           type: object
+          properties:
+            ran: {type: boolean}
+            outcome: {type: string}
+            seconds: {type: integer}
+            log: {type: string}
+        # How the step's check ended, where it named one. Voles writes the
+        # outcome into the draft's commit.
+        check:
+          type: object
+          format: check
           properties:
             ran: {type: boolean}
             outcome: {type: string}
