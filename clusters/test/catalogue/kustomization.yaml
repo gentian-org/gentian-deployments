@@ -137,9 +137,9 @@ resources:
 - builds/nextcloud-collectives-ce-508cf9152f2f.yaml
 - builds/nextcloud-richdocuments-ce-fa4c939bb2f4.yaml
 - builds/nextcloud-base-ce-5ba4e2fde739.yaml
-- builds/odoo-base-ce-923cf1c36e7b.yaml
 - builds/nextcloud-sync-ce-79e65d260b09.yaml
 - builds/odoo-base-ce-823232ad61a7.yaml
+- builds/odoo-calendar-ce-8f1f652dc9c2.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
