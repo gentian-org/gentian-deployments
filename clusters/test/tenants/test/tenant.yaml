@@ -177,9 +177,9 @@ spec:
     defaultGrant: true
   - profile: chaperone-ee
     cameWith: voles-ee
-    digest: sha256:88abdc92ddf3c9f6242f60dfb5d6aeaaa4b1f3ca4141d486797335ccfb102872
+    digest: sha256:83b06c156546fd38d5b0b601a795d403dbcdd4d9ad955b23b80781d192ebc962
     catalogue: aluvian
-    movedAt: 2026-12-21T04:14:02Z
+    movedAt: 2026-12-21T16:24:26Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: flowable-ce
