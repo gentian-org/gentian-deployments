@@ -121,7 +121,6 @@ resources:
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
-- builds/wordcraft-agent-bridge-ee-7c9bb1df35e9.yaml
 - builds/coding-run-92e2334fb69e.yaml
 - builds/voles-ee-d684e967d6f3.yaml
 - builds/chaperone-ee-88abdc92ddf3.yaml
@@ -138,6 +137,8 @@ resources:
 - builds/test-echo-0fbeb0a63449.yaml
 - builds/voles-agent-bridge-ee-7938888b8ce9.yaml
 - builds/wordcraft-agent-bridge-ee-51e16a4cc4e5.yaml
+- gridcraft-agent-bridge-ee.yaml
+- builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -207,3 +208,4 @@ patches:
 - path: pdfcraft-agent-bridge-ee.bundle.yaml
 - path: nextcloud-base-ce.bundle.yaml
 - path: coding-run.bundle.yaml
+- path: gridcraft-agent-bridge-ee.bundle.yaml
