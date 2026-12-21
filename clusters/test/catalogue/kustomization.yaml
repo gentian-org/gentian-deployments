@@ -105,7 +105,6 @@ resources:
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
-- builds/notify-me-d069ff28f3cc.yaml
 - builds/notify-people-fe9702eec62f.yaml
 - builds/odoo-agent-bridge-ee-91058e27b231.yaml
 - builds/paperless-ngx-agent-bridge-ee-18ab0afd67e2.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/nextcloud-agent-bridge-ee-c567b25eba4d.yaml
 - builds/notary-ee-9d618814ab42.yaml
 - builds/notify-me-3bcaf100b37e.yaml
+- builds/notify-people-aee818b14beb.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
