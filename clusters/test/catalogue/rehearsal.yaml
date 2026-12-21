@@ -13,7 +13,7 @@
 # The image is built by cluster-provisioning, a private package of
 # ghcr.io/aluvian-hq, pulled through registry.aluvian.io by a tenant that
 # holds this action. Its digest is written here by hand: this one is the
-# build of cluster-provisioning 140002f.
+# build of cluster-provisioning 69d7f4a.
 apiVersion: gentianos.io/v1alpha1
 kind: ComponentProfile
 metadata:
@@ -24,17 +24,17 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/140002ff645ef59f7b7cebc93be4c1c52f8752ae
+    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/69d7f4a1db621d8ffac9be8932560b272fc098c1
 spec:
   classes: [action]
   # Nobody opens it: a process's step runs it.
   launch: none
   trustTier: certified
-  version: "0.1.9"
+  version: "0.1.10"
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/rehearsal
-        digest: sha256:a4f5db147830fea90c3222e3f7abfb603f8ce30b0d3e250b51c4bd4b87adc59d
+        digest: sha256:55d92f4564a3e50ed3d3b4a8d51cb05fe452e0c5891a3ccf1a4a16682d797376
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output. Without an argument: the phase the input `stage` names, or
@@ -59,6 +59,11 @@ spec:
         state: {type: string}
         # The phase to run, as a step of a process says it for itself.
         stage: {type: string}
+        # A credential given per run in place of the matching supplied secret
+        # below, such as the zone's token when a run targets a zone other than
+        # the installed one. Only a declared credential is accepted; it is
+        # sealed for the run and never kept in the state.
+        credentials: {type: object, additionalProperties: {type: string}}
     outputs:
       type: object
       properties:
