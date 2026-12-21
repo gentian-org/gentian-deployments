@@ -28,12 +28,12 @@ spec:
   launch: none
   # The rights check and the token exchange are given at this tier only.
   trustTier: platform
-  version: "0.1.0-main.048c5b6"
+  version: "0.1.0-main.96f11c1"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: chaperone
-      version: "0.1.0-main.048c5b6"
+      version: "0.1.0-main.96f11c1"
     valueMapping:
       database:
         hostKey: database.host
@@ -73,8 +73,9 @@ spec:
           endpointKey: notices.url
           passwordKey: notices.key
         # Voles' address: a run fetches Voles' repository through the
-        # chaperone, with the token Voles made for that run. Until the
-        # contract is granted, a step that carries such a token is refused.
+        # chaperone, and pushes what it changed to its step's draft, with
+        # the token Voles made for that run. Until the contract is
+        # granted, a step that carries such a token is refused.
         voles-calls:
           endpointKey: repository.url
     extraValues:
@@ -97,12 +98,14 @@ spec:
       notices:
         starter: [notify-me]
         named: [notify-people]
-      # The actions whose runs may ask a model through the chaperone, and
-      # fetch Voles' repository through it: the coding run does both.
+      # The actions whose runs may ask a model through the chaperone, fetch
+      # Voles' repository through it, and push what they changed to their
+      # step's draft: the coding run does all three.
       models:
         actions: [coding-run]
       repository:
         actions: [coding-run]
+        draftActions: [coding-run]
   requires:
     # A floor is a version line. Within the line, 0.5.5 is the first
     # platform that hands on the classes a bridge's profile gives its tools;
@@ -165,7 +168,8 @@ spec:
     - contract: notices
       provider: desktop
       capabilities: [publish]
-    # A run's fetch of Voles' repository is passed on to Voles, read-only.
+    # A run's fetch of Voles' repository is passed on to Voles, and so is
+    # its push to its step's draft, which moves no branch there.
     - contract: voles-calls
       provider: voles-ee
       capabilities: [repository]
