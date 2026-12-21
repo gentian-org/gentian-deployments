@@ -138,8 +138,8 @@ resources:
 - builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
 - builds/voles-ee-5f37f99bf0f7.yaml
 - builds/nextcloud-base-ce-120540629cf2.yaml
-- builds/coding-run-8417a1ce4e62.yaml
 - builds/coding-run-067ebdbc646c.yaml
+- builds/voles-ee-5a2f2e4991f5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
