@@ -126,9 +126,9 @@ spec:
   - profile: homesync
     placed: true
   - profile: nextcloud-sync-ce
-    digest: sha256:b143c30654fd29b115608c407cf35b6072370c15a5ffff4e135a80d4783eeaef
+    digest: sha256:79e65d260b09f5ee276395b7f38ce1c9037c27fc63329c1f58aafc1c810905c3
     catalogue: gentian
-    movedAt: 2026-11-25T08:58:06Z
+    movedAt: 2026-12-21T13:34:55Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: voles-ee
