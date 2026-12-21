@@ -135,11 +135,11 @@ resources:
 - builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
 - builds/coding-run-067ebdbc646c.yaml
 - builds/voles-ee-5a2f2e4991f5.yaml
-- builds/nextcloud-base-ce-554b78099a3f.yaml
 - builds/nextcloud-calendar-ce-a3be6bcf3c86.yaml
 - builds/nextcloud-collectives-ce-508cf9152f2f.yaml
 - builds/nextcloud-richdocuments-ce-fa4c939bb2f4.yaml
 - builds/nextcloud-base-ce-5ba4e2fde739.yaml
+- builds/odoo-base-ce-923cf1c36e7b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
