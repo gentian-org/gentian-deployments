@@ -122,7 +122,6 @@ resources:
 - builds/wordcraft-agent-bridge-ee-51e16a4cc4e5.yaml
 - gridcraft-agent-bridge-ee.yaml
 - builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
-- builds/coding-run-067ebdbc646c.yaml
 - builds/voles-ee-5a2f2e4991f5.yaml
 - builds/nextcloud-calendar-ce-a3be6bcf3c86.yaml
 - builds/nextcloud-collectives-ce-508cf9152f2f.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/odoo-purchase-ce-e049cc4ac8ec.yaml
 - builds/odoo-sales-ce-f02202f7291e.yaml
 - builds/coding-run-91a782f22d4e.yaml
+- builds/voles-ee-609b5145b4f4.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
