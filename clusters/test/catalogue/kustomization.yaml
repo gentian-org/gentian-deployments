@@ -70,7 +70,6 @@ resources:
 - synapse-ce.yaml
 - builds/synapse-ce-f3ba8bf207ff.yaml
 - builds/element-ce-86c44e1b6c9e.yaml
-- builds/odoo-sales-ce-6d5e4ab08af5.yaml
 - operations-sync-ee.yaml
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/odoo-mrp-ce-b629f9403809.yaml
 - builds/odoo-purchase-ce-e049cc4ac8ec.yaml
 - builds/odoo-sales-ce-f02202f7291e.yaml
+- builds/coding-run-91a782f22d4e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
