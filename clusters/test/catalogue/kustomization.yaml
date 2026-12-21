@@ -103,7 +103,6 @@ resources:
 - builds/deckcraft-ce-7a175c8229f4.yaml
 - builds/flowable-ce-61454b6d637d.yaml
 - builds/gridcraft-ce-cd0be633df5e.yaml
-- builds/nextcloud-calendar-ce-eee571dfc46c.yaml
 - builds/nextcloud-collectives-ce-e06815e4afbd.yaml
 - builds/nextcloud-richdocuments-ce-b18e49b77543.yaml
 - builds/odoo-base-ce-799cf23bdf64.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/voles-ee-5a2f2e4991f5.yaml
 - builds/nextcloud-base-ce-554b78099a3f.yaml
 - builds/nextcloud-calendar-ce-a3be6bcf3c86.yaml
+- builds/nextcloud-collectives-ce-508cf9152f2f.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
