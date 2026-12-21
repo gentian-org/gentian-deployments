@@ -132,9 +132,9 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: voles-ee
-    digest: sha256:609b5145b4f44330e9353c2bca0d67d61c13f0d33e6ead47e9710ad48be10b8b
+    digest: sha256:b8e188d0cc31fec8b2d0da076e76967f8073da0e00d9bde504a39d03dda8e046
     catalogue: aluvian
-    movedAt: 2026-12-21T13:48:07Z
+    movedAt: 2026-12-21T14:42:49Z
     movedBy: policy:latest
     defaultGrant: true
   - profile: rehearsal
