@@ -242,7 +242,7 @@ spec:
       digest: sha256:17feda1ca67381278d062f7f7febf605f2bafd51f9a05c448ab3a16aa3f559a7
       catalogue: gentian
     - name: odoo-mrp-ce
-      digest: sha256:f4860cda0200bc43f69abbdde4ce24b1156fb544f698104e802a76221535cdf2
+      digest: sha256:b629f9403809b5e728f70e44f8360d8aaacf356f9591b7373db416b120c817c7
       catalogue: gentian
     - name: odoo-calendar-ce
       digest: sha256:8f1f652dc9c264d0feb4bdc874af37cb1fdaafcd69ffca9056a35a10750e9133
