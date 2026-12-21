@@ -60,7 +60,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.048c5b6"
+  version: "0.1.0-main.96f11c1"
   requires:
     platform: ">=0.5"
   # Of use only while the tenant has a chaperone to call it: without one
@@ -69,11 +69,12 @@ spec:
     - contract: tool-calls
   bridge:
     app:
-      # The release that serves DeckCraft 0.18.1, whose command-line program
+      # The releases that serve DeckCraft 0.18.1, whose command-line program
       # the image carries: a command means the same in the bridge as in the
       # app.
+      # 0.1.0 to 0.1.2 differ only in packaging.
       profile: deckcraft-ce
-      versions: ["0.1.0"]
+      versions: ["0.1.0", "0.1.1", "0.1.2"]
     # The tenant's file home, by DeckCraft's grant and only while it stands.
     homes:
       - contract: file-store
@@ -110,7 +111,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: craft-agent-bridge
-      version: "0.1.0-main.048c5b6"
+      version: "0.1.0-main.96f11c1"
     extraValues:
       # The Crafting apps share the chart; each runs its own image.
       app: deckcraft
