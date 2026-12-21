@@ -265,7 +265,7 @@ spec:
     - nextcloud-richdocuments-ce
     addonPins:
     - name: nextcloud-calendar-ce
-      digest: sha256:eee571dfc46c0de80c65a4b4af29e9fc95a61c5b86b07ce9cfcba14602f7c50f
+      digest: sha256:a3be6bcf3c86a818ffe3c68fbc706df3e6710f47d3531318b609ee6ba713c6b1
       catalogue: gentian
     - name: nextcloud-collectives-ce
       digest: sha256:e06815e4afbd1ecf9d843af91c47b124c10bac9212c3ab4a7f2ed4a4922ee342
