@@ -224,7 +224,7 @@ spec:
       digest: sha256:ebc3994f54e6cfe468cbcd9fd6db96b1bfc2a13d2db9acb923ae5c076feba935
       catalogue: gentian
     - name: odoo-crm-ce
-      digest: sha256:576db0266a272217645ba042424501a0dac6db539584576a587c75813ce8c1bc
+      digest: sha256:211f30a95e32600fa2ca422a3cf90fc74c207a8b4c5a40cae42f0d7d672a9bf1
       catalogue: gentian
     - name: odoo-employees-ce
       digest: sha256:213da3205896c775108fcc904dfb7558bbcb871f43a9b2580a04afd9ea1b77ef
