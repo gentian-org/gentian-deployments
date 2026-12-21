@@ -41,9 +41,9 @@ spec:
     catalogue: aluvian
   - profile: coding-run
     cameWith: voles-ee
-    digest: sha256:8417a1ce4e62bde06b1a01196d94e02867dd570c67509d32bc6986af21d1a587
+    digest: sha256:067ebdbc646c923cffe8951eec340a2f76e31a323aaf32ff50e19d22ea29f1b7
     catalogue: aluvian
-    movedAt: 2026-12-21T11:18:46Z
+    movedAt: 2026-12-21T11:31:47Z
     movedBy: policy:latest
   - profile: deckcraft-agent-bridge-ee
     digest: sha256:51784054b9e7213825c8ac913964483fafa84e4c32d97fc8c099079976ca5ff0
