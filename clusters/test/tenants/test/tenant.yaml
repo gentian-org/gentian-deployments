@@ -230,7 +230,7 @@ spec:
       digest: sha256:35e9e970badf3fc106856b3ddab900db830b14bf88297ad6558ceab650f55cc2
       catalogue: gentian
     - name: odoo-sales-ce
-      digest: sha256:6d5e4ab08af5d44307e69c93d121c21d3b46c3f5a556cb648d0cd64613c1e069
+      digest: sha256:f02202f7291e716ea77d1eb9552e0077804570e17c4c0bbecb383bad8dd4c352
       catalogue: gentian
     - name: odoo-purchase-ce
       digest: sha256:e049cc4ac8ec94eb11c83987c4ba109986b877729707956833d15785b688aca6
