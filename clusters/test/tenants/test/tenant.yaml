@@ -227,7 +227,7 @@ spec:
       digest: sha256:211f30a95e32600fa2ca422a3cf90fc74c207a8b4c5a40cae42f0d7d672a9bf1
       catalogue: gentian
     - name: odoo-employees-ce
-      digest: sha256:213da3205896c775108fcc904dfb7558bbcb871f43a9b2580a04afd9ea1b77ef
+      digest: sha256:35e9e970badf3fc106856b3ddab900db830b14bf88297ad6558ceab650f55cc2
       catalogue: gentian
     - name: odoo-sales-ce
       digest: sha256:6d5e4ab08af5d44307e69c93d121c21d3b46c3f5a556cb648d0cd64613c1e069
