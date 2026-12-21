@@ -105,7 +105,6 @@ resources:
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
-- builds/mcp-gateway-ee-41aab4aa3c6d.yaml
 - builds/nextcloud-agent-bridge-ee-0cba642f1c46.yaml
 - builds/notary-ee-0f9728714bca.yaml
 - builds/notify-me-d069ff28f3cc.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/gym-agent-bridge-ee-71446e095779.yaml
 - builds/mail-agent-bridge-ee-a156341ab976.yaml
 - builds/mcp-gateway-ee-f80944a1580f.yaml
+- builds/nextcloud-agent-bridge-ee-c567b25eba4d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
