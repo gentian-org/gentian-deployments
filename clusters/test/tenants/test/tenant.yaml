@@ -48,9 +48,9 @@ spec:
     movedAt: 2026-12-21T04:14:08Z
     movedBy: policy:latest
   - profile: wordcraft-agent-bridge-ee
-    digest: sha256:7c9bb1df35e951220da8aa9b96b46066261c6d34985cde2226362b563f7d8641
+    digest: sha256:51e16a4cc4e51e2a75f0d876839a83e125d6caa88b6a5e50d653c345ea545f29
     catalogue: aluvian
-    movedAt: 2026-12-20T15:05:31Z
+    movedAt: 2026-12-21T04:15:30Z
     movedBy: policy:latest
   - profile: paperless-ngx-agent-bridge-ee
     digest: sha256:18ab0afd67e2ada4563f42ad5a7231fc295519b926d4cf1c32db244643b7eb6c
