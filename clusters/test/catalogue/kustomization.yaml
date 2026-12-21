@@ -121,7 +121,6 @@ resources:
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
 - builds/docmost-ce-e45df69a18c2.yaml
-- builds/voles-ee-d684e967d6f3.yaml
 - builds/chaperone-ee-88abdc92ddf3.yaml
 - builds/deckcraft-agent-bridge-ee-51784054b9e7.yaml
 - builds/gym-agent-bridge-ee-446490d48f7f.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/gridcraft-agent-bridge-ee-a8594c48b067.yaml
 - builds/coding-run-ef9f6edfc74f.yaml
 - builds/voles-ee-213bc67b8924.yaml
+- builds/coding-run-80e0afdad698.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
