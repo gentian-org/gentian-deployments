@@ -70,7 +70,6 @@ resources:
 - synapse-ce.yaml
 - builds/synapse-ce-f3ba8bf207ff.yaml
 - builds/element-ce-86c44e1b6c9e.yaml
-- builds/odoo-calendar-ce-ccdbaaad4da2.yaml
 - builds/odoo-contacts-ce-81331f1f9766.yaml
 - builds/odoo-crm-ce-576db0266a27.yaml
 - builds/odoo-employees-ce-213da3205896.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/nextcloud-sync-ce-79e65d260b09.yaml
 - builds/odoo-base-ce-823232ad61a7.yaml
 - builds/odoo-calendar-ce-8f1f652dc9c2.yaml
+- builds/odoo-contacts-ce-ebc3994f54e6.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
