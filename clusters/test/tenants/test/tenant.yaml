@@ -221,7 +221,7 @@ spec:
     - odoo-calendar-ce
     addonPins:
     - name: odoo-contacts-ce
-      digest: sha256:81331f1f97666849a42b5a1b255d32b5f040bad93bedb5be88c14a5682483f85
+      digest: sha256:ebc3994f54e6cfe468cbcd9fd6db96b1bfc2a13d2db9acb923ae5c076feba935
       catalogue: gentian
     - name: odoo-crm-ce
       digest: sha256:576db0266a272217645ba042424501a0dac6db539584576a587c75813ce8c1bc
