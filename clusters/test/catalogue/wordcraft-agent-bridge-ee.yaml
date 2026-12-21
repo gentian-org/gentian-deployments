@@ -56,7 +56,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.048c5b6"
+  version: "0.1.0-main.96f11c1"
   requires:
     platform: ">=0.5"
   # Of use only while the tenant has a chaperone to call it: without one
@@ -67,9 +67,9 @@ spec:
     app:
       # The releases that serve WordCraft 0.18.1, whose command-line program
       # the image carries: a command means the same in the bridge as in the
-      # app. 0.2.2 and 0.2.3 differ only in how their upstream is followed.
+      # app. 0.2.2 to 0.2.4 differ only in packaging.
       profile: wordcraft-ce
-      versions: ["0.2.2", "0.2.3"]
+      versions: ["0.2.2", "0.2.3", "0.2.4"]
     # The tenant's file home, by WordCraft's grant and only while it stands.
     homes:
       - contract: file-store
@@ -105,7 +105,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: craft-agent-bridge
-      version: "0.1.0-main.048c5b6"
+      version: "0.1.0-main.96f11c1"
     extraValues:
       # The Crafting apps share the chart; each runs its own image.
       app: wordcraft
