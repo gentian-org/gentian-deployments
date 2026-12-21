@@ -245,7 +245,7 @@ spec:
       digest: sha256:f4860cda0200bc43f69abbdde4ce24b1156fb544f698104e802a76221535cdf2
       catalogue: gentian
     - name: odoo-calendar-ce
-      digest: sha256:ccdbaaad4da236016fdc4c25b7b6102b844995e3f0ec252bb1d41a1d96c3e5be
+      digest: sha256:8f1f652dc9c264d0feb4bdc874af37cb1fdaafcd69ffca9056a35a10750e9133
       catalogue: gentian
   - profile: paperless-ngx-ce
     digest: sha256:1ae9f1a64513de188a037585ed6f877d17baa024c1a26eb86eab1a72773a32f7
