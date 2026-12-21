@@ -110,7 +110,6 @@ resources:
 - builds/paperless-ngx-ce-1ae9f1a64513.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
-- builds/nextcloud-base-ce-c7a4fd0b83a4.yaml
 - builds/operations-console-ee-073e8f950aaf.yaml
 - builds/backup-scheduler-ee-6568bedd197a.yaml
 - builds/operations-sync-ee-d2436867a74a.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/coding-run-c9e1e50f4a87.yaml
 - builds/voles-ee-5f37f99bf0f7.yaml
 - builds/nextcloud-base-ce-120540629cf2.yaml
+- builds/coding-run-8417a1ce4e62.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

@@ -82,8 +82,18 @@ spec:
         draft: {type: string, format: draft}
         commit: {type: string, format: commit}
         # What did not go as it should, in words: a push that was not
-        # taken, a patch too long to answer.
+        # taken, a patch too long to answer, a setup that failed.
         problems: {type: array, items: {type: string}}
+        # What the repository's setup (.voles/setup.sh) did before the
+        # agent started: whether it ran, how it ended, how long it took and
+        # the end of what it printed.
+        setup:
+          type: object
+          properties:
+            ran: {type: boolean}
+            outcome: {type: string}
+            seconds: {type: integer}
+            log: {type: string}
         # How the agent ended, and why where it was stopped at a limit.
         outcome: {type: string}
         stopReason: {type: string}
