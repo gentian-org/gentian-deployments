@@ -120,7 +120,6 @@ resources:
 - builds/nextcloud-richdocuments-ce-5165ced0a491.yaml
 - builds/rehearsal-8a64dae21689.yaml
 - builds/nextcloud-base-ce-a1c1656bf5fb.yaml
-- builds/chaperone-ee-83b06c156546.yaml
 - builds/deckcraft-agent-bridge-ee-187809652c74.yaml
 - builds/gridcraft-agent-bridge-ee-3e56d767b1e1.yaml
 - builds/gym-agent-bridge-ee-71446e095779.yaml
@@ -141,6 +140,7 @@ resources:
 - builds/coding-run-9624c5f4a51b.yaml
 - builds/voles-ee-84f64907359a.yaml
 - builds/chaperone-ee-23c9d727655c.yaml
+- builds/deckcraft-agent-bridge-ee-d1ed2f5084c9.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
