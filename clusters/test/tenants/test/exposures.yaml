@@ -36,11 +36,15 @@ spec:
     - install: mcp-gateway-ee
       exposureName: mcp
       kind: tokenEntry
+      # Further addresses a program may be sent back to after sign-in,
+      # beside the profile's: the approver's own word.
+      clientRedirectURIs:
+        - "https://ai-chat.test.gentian-os.org/oauth/clients/mcp:agent-bridges/callback"
       owner: 0ba53245-73b8-4649-a405-e09122ea84d1
-      reviewAt: 2027-11-14T09:05:28Z
+      reviewAt: 2027-12-22T22:57:28Z
       publishedAt: 2026-11-14T09:05:28Z
       lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
-      lastReviewedAt: 2026-11-14T09:05:28Z
+      lastReviewedAt: 2026-12-22T22:57:28Z
     - install: nextcloud-base-ce
       exposureName: guests
       kind: publicAppSession
