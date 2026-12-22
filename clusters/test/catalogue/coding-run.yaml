@@ -27,7 +27,7 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/voles/tree/1939b00fe5479d5b237d14734315d7a8de83fd26
+    gentianos.io/source: https://github.com/aluvian-hq/voles/tree/fb7fa5f50d72275559dedf4c5c6d37edfe85f783
 spec:
   classes: [action]
   # Nobody opens it: a graph's step runs it.
@@ -37,7 +37,7 @@ spec:
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/voles-coding
-        digest: sha256:5503375cde1dd6df28f8329e028ee444b07caf2d6b5e71217b62959d5b84dac9
+        digest: sha256:54db17998a3ffe8ad8dcfd10071ca65b53b09560f939057ad5d8188f9dab2722
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output.
