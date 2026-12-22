@@ -138,9 +138,9 @@ resources:
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
 - builds/open-webui-ce-8d5929d73450.yaml
-- builds/coding-run-b76c7c4daf16.yaml
 - builds/voles-ee-f085f042a7d7.yaml
 - builds/coding-run-9624c5f4a51b.yaml
+- builds/voles-ee-84f64907359a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
