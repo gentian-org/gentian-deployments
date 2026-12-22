@@ -92,7 +92,6 @@ resources:
 - builds/deckcraft-ce-7a175c8229f4.yaml
 - builds/flowable-ce-61454b6d637d.yaml
 - builds/gridcraft-ce-cd0be633df5e.yaml
-- builds/paperless-ngx-ce-1ae9f1a64513.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
 - builds/operations-console-ee-073e8f950aaf.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/voles-ee-876d47ba2c10.yaml
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
+- builds/open-webui-ce-8d5929d73450.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
