@@ -141,6 +141,12 @@ resources:
 - builds/wordcraft-agent-bridge-ee-54f8290878ef.yaml
 - builds/coding-run-cc4e3393a4e3.yaml
 - builds/voles-ee-6e913bd9d3f1.yaml
+- builds/operations-console-ee-4b3a4f5eac92.yaml
+- builds/backup-scheduler-ee-cb4a232c7aba.yaml
+- builds/operations-sync-ee-726c00d5ffb8.yaml
+- builds/alert-router-ee-bd3c3277702b.yaml
+- builds/app-store-pe-c7cb538997dc.yaml
+- builds/aluvian-center-pe-903807be28f5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
