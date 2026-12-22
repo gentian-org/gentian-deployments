@@ -135,12 +135,12 @@ resources:
 - builds/test-echo-eee3e2d6a196.yaml
 - builds/voles-agent-bridge-ee-e810d0fc3550.yaml
 - builds/wordcraft-agent-bridge-ee-eb34dd381c14.yaml
-- builds/coding-run-0af49fbb37e0.yaml
 - builds/voles-ee-876d47ba2c10.yaml
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
 - builds/open-webui-ce-8d5929d73450.yaml
 - builds/coding-run-dbf5581950ad.yaml
+- builds/voles-ee-f99273e6c30e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
