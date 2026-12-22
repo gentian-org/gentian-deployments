@@ -94,12 +94,6 @@ resources:
 - builds/gridcraft-ce-cd0be633df5e.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
 - builds/wordcraft-ce-051dd2212114.yaml
-- builds/operations-console-ee-073e8f950aaf.yaml
-- builds/backup-scheduler-ee-6568bedd197a.yaml
-- builds/operations-sync-ee-d2436867a74a.yaml
-- builds/alert-router-ee-c6e0d81db247.yaml
-- builds/app-store-pe-8b160b349fa2.yaml
-- builds/aluvian-center-pe-96a351d5c517.yaml
 - nextcloud-base-ce.yaml
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
@@ -123,7 +117,6 @@ resources:
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
 - builds/open-webui-ce-8d5929d73450.yaml
-- builds/voles-ee-84f64907359a.yaml
 - builds/chaperone-ee-23c9d727655c.yaml
 - builds/deckcraft-agent-bridge-ee-d1ed2f5084c9.yaml
 - builds/gridcraft-agent-bridge-ee-0814c923e915.yaml
@@ -147,6 +140,7 @@ resources:
 - builds/alert-router-ee-bd3c3277702b.yaml
 - builds/app-store-pe-c7cb538997dc.yaml
 - builds/aluvian-center-pe-903807be28f5.yaml
+- builds/coding-run-fc1a99a3ee4b.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
