@@ -120,7 +120,6 @@ resources:
 - builds/nextcloud-richdocuments-ce-5165ced0a491.yaml
 - builds/rehearsal-8a64dae21689.yaml
 - builds/nextcloud-base-ce-a1c1656bf5fb.yaml
-- builds/nextcloud-agent-bridge-ee-c567b25eba4d.yaml
 - builds/notary-ee-9d618814ab42.yaml
 - builds/notify-me-3bcaf100b37e.yaml
 - builds/notify-people-aee818b14beb.yaml
@@ -141,6 +140,7 @@ resources:
 - builds/mail-agent-bridge-ee-58c756625054.yaml
 - builds/mcp-gateway-ee-c8b76bf33b5b.yaml
 - builds/nextcloud-agent-bridge-ee-7b6f5f757f0a.yaml
+- builds/notary-ee-704069c256ae.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
