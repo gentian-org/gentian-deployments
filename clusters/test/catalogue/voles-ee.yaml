@@ -111,6 +111,10 @@ spec:
       # app, whose address the chart takes from the editor's host.
       store:
         url: https://store-service.aluvian.io
+      # The App Store app's sub-domain: the Tools page links there, where a
+      # person installs a tool the chat wrote (voles docs/tools.md).
+      tools:
+        appStoreSubDomain: store
       # The Gentian Gym, whose public keys a verdict it signed is checked
       # with before a run of the graph it judged (voles docs/verdicts.md).
       gym:
