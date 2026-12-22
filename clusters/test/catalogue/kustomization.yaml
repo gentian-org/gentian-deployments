@@ -104,7 +104,6 @@ resources:
 - nextcloud-base-ce.yaml
 - coding-run.yaml
 - builds/open-webui-ce-6a449270b1c7.yaml
-- builds/docmost-ce-e45df69a18c2.yaml
 - gridcraft-agent-bridge-ee.yaml
 - builds/nextcloud-calendar-ce-a3be6bcf3c86.yaml
 - builds/nextcloud-collectives-ce-508cf9152f2f.yaml
@@ -140,6 +139,7 @@ resources:
 - builds/coding-run-0af49fbb37e0.yaml
 - builds/voles-ee-876d47ba2c10.yaml
 - builds/docmost-ce-e3c52dac6c14.yaml
+- builds/paperless-ngx-ce-c458f89262ab.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
