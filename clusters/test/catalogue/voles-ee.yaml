@@ -302,6 +302,23 @@ spec:
           - key: token
             format: token
             valuePath: repository.token
+      # Optional: the chat has a tool written only where the workspace's
+      # build server has a catalog to list it in (voles docs/tools.md).
+      - name: tools
+        displayName: Voles tools catalog
+        optional: true
+        description: >-
+          The catalog the workspace's build server lists the tools in that
+          the chat wrote, by the name it was added to this workspace under.
+          A person installs a built tool from it in the App Store. Until
+          this is set, and the Voles repository above, the chat has no tool
+          written.
+        fields:
+          - key: catalogue
+            format: string
+            public: true
+            valuePath: tools.catalogue
+            example: workspace-tools
   expose:
     # The API, behind sign-in. Each request reaches it with a token for this
     # app alone, which it verifies; no identity header is taken on trust.
