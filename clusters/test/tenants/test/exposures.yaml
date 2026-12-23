@@ -82,6 +82,14 @@ spec:
       lastReviewedBy: a9beb3d3-a909-46da-9841-6eb210a7ca01
       lastReviewedAt: 2026-11-17T14:11:39Z
     - install: search-bridge-ce
+      exposureName: agents
+      kind: bridgeWay
+      owner: a9beb3d3-a909-46da-9841-6eb210a7ca01
+      reviewAt: 2027-12-23T13:51:30Z
+      publishedAt: 2026-12-23T13:51:30Z
+      lastReviewedBy: a9beb3d3-a909-46da-9841-6eb210a7ca01
+      lastReviewedAt: 2026-12-23T13:51:30Z
+    - install: search-bridge-ce
       exposureName: apps
       kind: bridgeWay
       owner: a9beb3d3-a909-46da-9841-6eb210a7ca01
