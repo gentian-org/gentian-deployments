@@ -77,6 +77,12 @@ spec:
         # with the run's pass.
         tool-calls:
           endpointKey: chaperone.url
+        # Where Voles reads the graph an app of the workspace collected of
+        # its code, and the credential it reads it with. Both are empty where
+        # no app offers one, and the Architecture page then shows drafts alone.
+        code-graph:
+          endpointKey: codeGraph.url
+          passwordKey: codeGraph.key
     extraValues:
       # The Services the entries below route to: voles-api, -web, -share.
       fullnameOverride: voles
@@ -211,6 +217,11 @@ spec:
     - contract: tool-calls
       provider: chaperone-ee
       capabilities: [actions]
+    # The graph of all the code an app of the workspace collected, shown on
+    # the Architecture page. No provider is named: it is whichever app of
+    # the workspace offers the contract, and none has to.
+    - contract: code-graph
+      capabilities: [read]
   # A graph that takes calls, for a service of the same tenant: the API's
   # port, reached in the tenant's namespace once the tenant's administrator
   # grants that service the contract. The address alone: every call is
