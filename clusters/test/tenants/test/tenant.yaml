@@ -169,10 +169,10 @@ spec:
     defaultGrant: true
   - profile: mcp-gateway-ee
     cameWith: voles-ee
-    digest: sha256:d9bda78865a40619ae1ea8d44c88d228b94bf8225cb94d643ae8cbc96da9e76c
+    digest: sha256:20f4d700e3db74f20cafc7a64c52da5c2d37254c02ccd66caeba4227c6b9929a
     catalogue: aluvian
-    movedAt: 2026-12-23T14:45:09Z
-    movedBy: admin@gentian-os.org
+    movedAt: 2026-12-23T17:00:19Z
+    movedBy: policy:latest
     defaultGrant: true
   - profile: notary-ee
     cameWith: voles-ee
