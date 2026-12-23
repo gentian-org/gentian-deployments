@@ -115,7 +115,6 @@ resources:
 - builds/nextcloud-base-ce-a1c1656bf5fb.yaml
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
-- builds/open-webui-ce-8d5929d73450.yaml
 - builds/operations-console-ee-4b3a4f5eac92.yaml
 - builds/backup-scheduler-ee-cb4a232c7aba.yaml
 - builds/operations-sync-ee-726c00d5ffb8.yaml
@@ -143,6 +142,7 @@ resources:
 - search-bridge-ce.yaml
 - builds/search-bridge-ce-e69d0894bb14.yaml
 - builds/open-webui-ce-6ff0dcb1af92.yaml
+- builds/chaperone-ee-36cae67a042d.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
