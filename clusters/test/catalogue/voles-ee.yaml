@@ -178,7 +178,9 @@ spec:
             fetches the ones they take from it, as that person, at
             store-service.aluvian.io. Reads the public keys of the Gentian Gym at
             gym-service.aluvian.io, to check the verdict it signed on a graph
-            before that graph runs; nothing is sent there.
+            before that graph runs. Sends it the code of the workspace's
+            repository when a person asks for a review of its architecture;
+            the Gym keeps none of it.
         - name: usage-reports
           reason: >-
             Sends what was run, signed, to Aluvian's commerce service, which
