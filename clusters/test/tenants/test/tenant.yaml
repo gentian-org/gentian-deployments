@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: gridcraft-agent-bridge-ee
-    digest: sha256:0814c923e91524b71cad43369095effb5765c29a27e650a8f43588e546aa9d69
+    digest: sha256:c802158d5762e734dfce0807daa8db63394443dd82724fa55626364029977901
     catalogue: aluvian
-    movedAt: 2026-12-22T18:40:24Z
+    movedAt: 2026-12-23T00:11:50Z
     movedBy: policy:latest
   - profile: coding-run
     cameWith: voles-ee
