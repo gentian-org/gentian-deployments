@@ -117,7 +117,6 @@ resources:
 - builds/docmost-ce-e3c52dac6c14.yaml
 - builds/paperless-ngx-ce-c458f89262ab.yaml
 - builds/open-webui-ce-8d5929d73450.yaml
-- builds/deckcraft-agent-bridge-ee-d1ed2f5084c9.yaml
 - builds/gridcraft-agent-bridge-ee-0814c923e915.yaml
 - builds/gym-agent-bridge-ee-da4eb923cb44.yaml
 - builds/mail-agent-bridge-ee-58c756625054.yaml
@@ -141,6 +140,7 @@ resources:
 - builds/voles-ee-311e33501a3e.yaml
 - builds/chaperone-ee-50bd1b8a39b0.yaml
 - builds/deckcraft-agent-bridge-ee-b0fa31de8638.yaml
+- builds/gridcraft-agent-bridge-ee-c802158d5762.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
