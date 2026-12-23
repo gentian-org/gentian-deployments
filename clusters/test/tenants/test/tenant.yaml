@@ -36,6 +36,10 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: search-bridge-ce
+    digest: sha256:e69d0894bb14cedaf1565395d543221421b943e60f457b3aebd1f4c13eacb41b
+    catalogue: gentian
+    positions: [core-team]
   - profile: gridcraft-agent-bridge-ee
     digest: sha256:1e475cf9b0bd08e8fa65a351f136ee45926b5077ca2204ac2b662d1110fc10b2
     catalogue: aluvian
