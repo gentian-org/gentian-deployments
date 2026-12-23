@@ -26,12 +26,12 @@ spec:
   # Nobody opens it in a browser: programs call it.
   launch: none
   trustTier: platform
-  version: "0.1.0-main.425b5ab"
+  version: "0.1.0-main.a684adf"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: mcp-gateway
-      version: "0.1.0-main.425b5ab"
+      version: "0.1.0-main.a684adf"
     valueMapping:
       integrations:
         # The chaperone's address, once the tenant's administrator has
@@ -70,4 +70,7 @@ spec:
         - http://127.0.0.1/callback
         # Claude, as a connector.
         - https://claude.ai/api/mcp/auth_callback
+        # The tenant's own Open WebUI, where the gateway is connected under
+        # the ID agent-bridges: Open WebUI puts the ID into its address.
+        - https://ai-chat.${TENANT_DOMAIN}/oauth/clients/mcp:agent-bridges/callback
       exchangedBy: [chaperone-ee]
