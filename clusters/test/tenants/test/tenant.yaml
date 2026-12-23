@@ -138,10 +138,10 @@ spec:
     movedBy: policy:latest
     defaultGrant: true
   - profile: voles-ee
-    digest: sha256:a78f0dbbf7a31a82d1c77b05d70babbeb4430087b3601bb05d8431a9250d7d01
+    digest: sha256:ad750c11b2a75d04a94a75d172db445f27c08b4453fa2b45e5ef6f2aff6109d3
     catalogue: aluvian
-    movedAt: 2026-12-23T15:18:09Z
-    movedBy: admin@test.gentian-os.org
+    movedAt: 2026-12-23T18:34:25Z
+    movedBy: policy:latest
     defaultGrant: true
   - profile: rehearsal
     digest: sha256:71639778af94a3e0f6562a8c2560cd69c0dde1d365bde6b2216f06d5c0907d5f
