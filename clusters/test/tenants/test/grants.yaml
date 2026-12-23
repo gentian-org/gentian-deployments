@@ -75,6 +75,14 @@ spec:
       - dialog:pick
     grantedAt: "2026-11-21T10:30:11Z"
     grantedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
+  - app: open-webui-ce
+    consume:
+    - contract: web-search
+      granted:
+      - search
+    grantedAt: "2026-12-23T13:44:46Z"
+    grantedBy: a9beb3d3-a909-46da-9841-6eb210a7ca01
+    reason: granted with the install of the app
   - app: openproject-ce
     consume:
     - contract: file-store
