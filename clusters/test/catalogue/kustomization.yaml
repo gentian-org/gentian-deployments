@@ -142,6 +142,7 @@ resources:
 - builds/coding-run-274c39dca05a.yaml
 - search-bridge-ce.yaml
 - builds/search-bridge-ce-e69d0894bb14.yaml
+- builds/open-webui-ce-6ff0dcb1af92.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
