@@ -171,8 +171,8 @@ spec:
     cameWith: voles-ee
     digest: sha256:d9bda78865a40619ae1ea8d44c88d228b94bf8225cb94d643ae8cbc96da9e76c
     catalogue: aluvian
-    movedAt: 2026-12-23T12:18:34Z
-    movedBy: policy:latest
+    movedAt: 2026-12-23T14:45:09Z
+    movedBy: admin@gentian-os.org
     defaultGrant: true
   - profile: notary-ee
     cameWith: voles-ee
