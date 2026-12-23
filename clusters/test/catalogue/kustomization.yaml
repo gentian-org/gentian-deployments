@@ -139,8 +139,8 @@ resources:
 - builds/wordcraft-agent-bridge-ee-749926ced12f.yaml
 - builds/rehearsal-71639778af94.yaml
 - builds/coding-run-0814cac7fde0.yaml
-- builds/voles-ee-b6b7222c71d5.yaml
 - builds/voles-ee-a78f0dbbf7a3.yaml
+- builds/coding-run-274c39dca05a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
