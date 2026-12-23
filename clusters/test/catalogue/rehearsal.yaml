@@ -13,7 +13,7 @@
 # The image is built by cluster-provisioning, a private package of
 # ghcr.io/aluvian-hq, pulled through registry.aluvian.io by a tenant that
 # holds this action. Its digest is written here by hand: this one is the
-# build of cluster-provisioning 830bc2b.
+# build of cluster-provisioning c36725b.
 apiVersion: gentianos.io/v1alpha1
 kind: ComponentProfile
 metadata:
@@ -24,17 +24,17 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/830bc2bdd4bb4fce2d62886611e31793040ca9c0
+    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/c36725b8e8687de8c3027bc339ae29a669b9fa86
 spec:
   classes: [action]
   # Nobody opens it: a process's step runs it.
   launch: none
   trustTier: certified
-  version: "0.1.11"
+  version: "0.1.12"
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/rehearsal
-        digest: sha256:50ce3dbbab6c9fbad529e4af508246b78f5b70d4c6fdcea165b39d917992b5fb
+        digest: sha256:3766cfc9277e7aa22a02351fdf7f900a87606aa84d9e047d5faf0d217e2fd78a
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output. Without an argument: the phase the input `stage` names, or
@@ -68,7 +68,10 @@ spec:
         # To go on with one: what the step before answered.
         run: {type: string}
         state: {type: string}
-        # The phase to run, as a step of a process says it for itself.
+        # The phase to run, as a step of a process says it for itself. `down`
+        # without `run` and `state` removes the cluster a rehearsal made by
+        # its name: REHEARSAL_PROVIDER, REHEARSAL_CLUSTER, public_cloud_id,
+        # public_cloud_project_id and region say which.
         stage: {type: string}
         # A credential given per run in place of the matching supplied secret
         # below, such as the zone's token when a run targets a zone other than
@@ -104,6 +107,9 @@ spec:
           The cloud account the throwaway cluster is made in: an API token
           with the Public Cloud scope, and an OpenStack application
           credential of the project, which reserves the cluster's address.
+          The application credential's ID and secret are shown when it is
+          made, in Horizon under Identity, Application Credentials; the
+          project user's name (PCU-…) is not the ID.
           The cloud ID and the project ID say where clusters are made; a
           process offers them when a run is started.
         fields:
