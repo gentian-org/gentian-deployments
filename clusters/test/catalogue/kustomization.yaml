@@ -123,7 +123,6 @@ resources:
 - builds/alert-router-ee-bd3c3277702b.yaml
 - builds/app-store-pe-c7cb538997dc.yaml
 - builds/aluvian-center-pe-903807be28f5.yaml
-- builds/wordcraft-agent-bridge-ee-92783e5479fa.yaml
 - builds/coding-run-1956067f8564.yaml
 - builds/voles-ee-e0cc51181b8d.yaml
 - builds/chaperone-ee-56927afedc74.yaml
@@ -141,6 +140,7 @@ resources:
 - builds/test-echo-377de78e38cd.yaml
 - builds/voles-agent-bridge-ee-cc93a30d4551.yaml
 - builds/wordcraft-agent-bridge-ee-749926ced12f.yaml
+- builds/rehearsal-71639778af94.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

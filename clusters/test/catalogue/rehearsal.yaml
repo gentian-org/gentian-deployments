@@ -13,7 +13,7 @@
 # The image is built by cluster-provisioning, a private package of
 # ghcr.io/aluvian-hq, pulled through registry.aluvian.io by a tenant that
 # holds this action. Its digest is written here by hand: this one is the
-# build of cluster-provisioning 69d7f4a.
+# build of cluster-provisioning 830bc2b.
 apiVersion: gentianos.io/v1alpha1
 kind: ComponentProfile
 metadata:
@@ -24,17 +24,17 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/69d7f4a1db621d8ffac9be8932560b272fc098c1
+    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/830bc2bdd4bb4fce2d62886611e31793040ca9c0
 spec:
   classes: [action]
   # Nobody opens it: a process's step runs it.
   launch: none
   trustTier: certified
-  version: "0.1.10"
+  version: "0.1.11"
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/rehearsal
-        digest: sha256:55d92f4564a3e50ed3d3b4a8d51cb05fe452e0c5891a3ccf1a4a16682d797376
+        digest: sha256:50ce3dbbab6c9fbad529e4af508246b78f5b70d4c6fdcea165b39d917992b5fb
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output. Without an argument: the phase the input `stage` names, or
@@ -48,12 +48,23 @@ spec:
       properties:
         # To begin a run: the run's settings (the names of
         # rehearsal.env.example), fresh or upgrade, the gentian-os refs and
-        # the text of the cluster's inputs file.
+        # the text of the cluster's inputs file. Without `settings` each
+        # setting is an input under its own name; without `tfvars` so is each
+        # of the cluster's inputs, listed below it.
         settings: {type: object, additionalProperties: {type: string}}
         scenario: {type: string, enum: [fresh, upgrade]}
         from: {type: string}
         to: {type: string}
         tfvars: {type: string}
+        public_cloud_id: {type: string}
+        public_cloud_project_id: {type: string}
+        region: {type: string}
+        kubernetes_version: {type: string}
+        tier: {type: string}
+        node_cpu: {type: string}
+        node_memory_gb: {type: string}
+        nodes: {type: string}
+        ingress_ip: {type: string}
         # To go on with one: what the step before answered.
         run: {type: string}
         state: {type: string}
@@ -93,8 +104,12 @@ spec:
           The cloud account the throwaway cluster is made in: an API token
           with the Public Cloud scope, and an OpenStack application
           credential of the project, which reserves the cluster's address.
+          The cloud ID and the project ID say where clusters are made; a
+          process offers them when a run is started.
         fields:
           - {key: token, valuePath: INFOMANIAK_TOKEN, format: token}
+          - {key: cloud_id, valuePath: INFOMANIAK_PUBLIC_CLOUD_ID, format: string, public: true}
+          - {key: project_id, valuePath: INFOMANIAK_PUBLIC_CLOUD_PROJECT_ID, format: string, public: true}
           - {key: application_credential_id, valuePath: OS_APPLICATION_CREDENTIAL_ID, format: string, public: true}
           - {key: application_credential_secret, valuePath: OS_APPLICATION_CREDENTIAL_SECRET, format: password}
       - name: cloudflare
