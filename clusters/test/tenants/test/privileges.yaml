@@ -84,6 +84,15 @@ spec:
       approvedAt: 2026-11-15T21:59:31Z
       reason: "Needed for the app"
       digest: sha256:70bc38a6883372b1990de82ade7b30dafd7fc4c685ac2fa44008eb94046fb2bd
+    - install: search-bridge-ce
+      privilege: egress/search-engines
+      approver: a9beb3d3-a909-46da-9841-6eb210a7ca01
+      approvedAt: 2026-12-23T13:44:35Z
+      reason: "approved with the install of the app"
+      hosts:
+        - "html.duckduckgo.com"
+        - "search.brave.com"
+        - "www.mojeek.com"
     - install: voles-ee
       privilege: egress/store
       approver: a9beb3d3-a909-46da-9841-6eb210a7ca01
