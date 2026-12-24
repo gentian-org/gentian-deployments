@@ -123,7 +123,6 @@ resources:
 - builds/aluvian-center-pe-903807be28f5.yaml
 - search-bridge-ce.yaml
 - builds/search-bridge-ce-e69d0894bb14.yaml
-- builds/odoo-agent-bridge-ee-37854d479970.yaml
 - builds/paperless-ngx-agent-bridge-ee-a2b945ad914d.yaml
 - builds/test-echo-f17ae4351f0e.yaml
 - builds/voles-agent-bridge-ee-91551a31b24c.yaml
@@ -143,6 +142,7 @@ resources:
 - builds/notify-me-1267ddbafaa7.yaml
 - builds/notify-people-b4a9b21b30b9.yaml
 - builds/odoo-agent-bridge-ee-9ddad5dfa558.yaml
+- builds/paperless-ngx-agent-bridge-ee-d6a1229d12f1.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
