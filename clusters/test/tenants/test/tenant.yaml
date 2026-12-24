@@ -41,9 +41,9 @@ spec:
     catalogue: gentian
     positions: [core-team]
   - profile: gridcraft-agent-bridge-ee
-    digest: sha256:d1c86ecb9ac70a69dc7f7c1de632f1d0be8570b08f8d07e85fddd5000860215d
+    digest: sha256:42f7e52a476ec34cb6cee3a0649946050497bb990b314159c863ff6ed46ba8cf
     catalogue: aluvian
-    movedAt: 2026-12-23T16:59:54Z
+    movedAt: 2026-12-24T01:50:44Z
     movedBy: policy:latest
   - profile: coding-run
     cameWith: voles-ee
