@@ -26,12 +26,12 @@ spec:
   # Nobody opens it in a browser: programs call it.
   launch: none
   trustTier: platform
-  version: "0.1.0-main.b2169eb"
+  version: "0.1.0-main.d0ecc23"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: mcp-gateway
-      version: "0.1.0-main.b2169eb"
+      version: "0.1.0-main.d0ecc23"
     valueMapping:
       integrations:
         # The chaperone's address, once the tenant's administrator has
@@ -44,6 +44,18 @@ spec:
         repository: registry.aluvian.io/aluvian-hq/mcp-gateway
   requires:
     platform: ">=0.5"
+  # The tools, for an app of the tenant whose people use them from inside it
+  # (a chat app): answered at the token entry below, so the app is told the
+  # entry's public address and the realm client its people sign in through,
+  # while the entry is approved. The app is one more program: each person
+  # signs in to the entry for themselves, and the app has to be one of the
+  # addresses the entry sends a program back to.
+  provides:
+    - name: agent-tools
+      protocol: mcp
+      entry:
+        name: mcp
+        path: /mcp
   integrations:
     - contract: tool-calls
       provider: chaperone-ee
