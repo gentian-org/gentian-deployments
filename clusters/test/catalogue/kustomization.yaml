@@ -125,7 +125,6 @@ resources:
 - builds/search-bridge-ce-e69d0894bb14.yaml
 - builds/rehearsal-bc1a1a0b91df.yaml
 - builds/open-webui-ce-f32c7ea3cce0.yaml
-- builds/gridcraft-agent-bridge-ee-42f7e52a476e.yaml
 - builds/gym-agent-bridge-ee-8960923e7291.yaml
 - builds/mail-agent-bridge-ee-c82fd3b0bde3.yaml
 - builds/mcp-gateway-ee-ad957013c33f.yaml
@@ -143,6 +142,7 @@ resources:
 - builds/chaperone-ee-3a2311e4dc3a.yaml
 - builds/deckcraft-agent-bridge-ee-b26d5a442442.yaml
 - builds/gridcraft-agent-bridge-ee-35dd630bf1dd.yaml
+- builds/gym-agent-bridge-ee-294188169b46.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
