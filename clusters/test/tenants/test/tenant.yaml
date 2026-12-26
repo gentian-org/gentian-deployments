@@ -37,9 +37,9 @@ spec:
   # Apps are installed through the director, which appends to this list.
   apps:
   - profile: search-bridge-ce
-    digest: sha256:da9d2d1fa03b7e21fc34a5d3bb34a90289f9a67de8f8f5efff1a2cc0d3d7e1cb
+    digest: sha256:63173371f302181aa1f47c9b1ea4cbedbd2265a3cbabef9e3a8a31cb033c7635
     catalogue: gentian
-    movedAt: 2026-12-26T23:11:43Z
+    movedAt: 2026-12-26T23:53:43Z
     movedBy: policy:latest
     positions: [core-team]
   - profile: gridcraft-agent-bridge-ee
