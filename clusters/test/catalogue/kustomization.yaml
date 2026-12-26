@@ -125,7 +125,6 @@ resources:
 - builds/search-bridge-ce-e69d0894bb14.yaml
 - builds/rehearsal-bc1a1a0b91df.yaml
 - builds/open-webui-ce-f32c7ea3cce0.yaml
-- builds/notify-me-1267ddbafaa7.yaml
 - builds/notify-people-b4a9b21b30b9.yaml
 - builds/odoo-agent-bridge-ee-9ddad5dfa558.yaml
 - builds/paperless-ngx-agent-bridge-ee-d6a1229d12f1.yaml
@@ -143,6 +142,7 @@ resources:
 - builds/nextcloud-agent-bridge-ee-44c0c929e832.yaml
 - builds/notary-ee-0a7815da3801.yaml
 - builds/notify-me-b808f364b302.yaml
+- builds/notify-people-04b382452e7e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
