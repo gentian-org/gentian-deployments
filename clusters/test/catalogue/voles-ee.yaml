@@ -28,12 +28,12 @@ spec:
   trustTier: certified
   # The chart version Voles' CI published, pinned: provider-helm never
   # upgrades a release whose chart version string did not change.
-  version: "0.1.0-develop.95a004e"
+  version: "0.1.0-develop.3cbe037"
   package:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: voles
-      version: "0.1.0-develop.95a004e"
+      version: "0.1.0-develop.3cbe037"
     valueMapping:
       # The cluster's model gateway and Voles' own key there: the editor
       # offers the models the tenant may use, and the runner asks them.
@@ -144,7 +144,7 @@ spec:
         kind: group
         name: admin
       syncJob:
-        image: registry.aluvian.io/aluvian-hq/voles-api:95a004e
+        image: registry.aluvian.io/aluvian-hq/voles-api:3cbe037
         serviceAccountName: voles
         envFrom:
           - voles-app-admins
