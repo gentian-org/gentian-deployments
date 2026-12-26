@@ -71,6 +71,10 @@ spec:
         # agent has ended, with the agent's rights; one that fails does
         # not fail the step.
         check: {type: string, maxLength: 2000}
+        # Whether the check runs before the agent too. Where it succeeds,
+        # the run ends there: no agent is started and nothing changes.
+        # Where it fails, the agent is told how.
+        checkFirst: {type: boolean}
     outputs:
       type: object
       properties:
@@ -110,6 +114,7 @@ spec:
             seconds: {type: integer}
             log: {type: string}
         # How the agent ended, and why where it was stopped at a limit.
+        # "not needed" where the check succeeded first and none was started.
         outcome: {type: string}
         stopReason: {type: string}
         # The tokens the model calls took.
