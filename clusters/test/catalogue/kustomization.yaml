@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-c7cb538997dc.yaml
 - builds/aluvian-center-pe-903807be28f5.yaml
 - search-bridge-ce.yaml
-- builds/open-webui-ce-f32c7ea3cce0.yaml
 - builds/chaperone-ee-3a2311e4dc3a.yaml
 - builds/deckcraft-agent-bridge-ee-b26d5a442442.yaml
 - builds/gridcraft-agent-bridge-ee-35dd630bf1dd.yaml
@@ -146,6 +145,7 @@ resources:
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
 - builds/rehearsal-b20e2c71d3cf.yaml
 - builds/open-webui-ce-a7c7db8a893c.yaml
+- builds/coding-run-4fd4f475321a.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
