@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: page-bridge-ce
+    digest: sha256:a892088901592fceeabdfc5ee9051d59f60ac247ae1a5631703bfbafd3fd0b58
+    catalogue: gentian
   - profile: gridcraft-agent-bridge-ee
     digest: sha256:35dd630bf1dd16d62a0e9287f5cc460d4722f38f73b6b709b4e68702b66e20a6
     catalogue: aluvian
