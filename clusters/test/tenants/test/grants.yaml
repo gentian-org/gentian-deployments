@@ -83,9 +83,11 @@ spec:
     - contract: agent-tools
       granted:
       - call
-    grantedAt: "2026-12-23T13:44:46Z"
-    grantedBy: a9beb3d3-a909-46da-9841-6eb210a7ca01
-    reason: granted with the install of the app
+    - contract: web-pages
+      granted:
+      - read
+    grantedAt: "2026-12-27T23:47:57Z"
+    grantedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
   - app: openproject-ce
     consume:
     - contract: file-store
