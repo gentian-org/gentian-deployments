@@ -146,6 +146,7 @@ resources:
 - builds/page-bridge-ce-a89208890159.yaml
 - google-workspace-bridge-ce.yaml
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
+- builds/rehearsal-b20e2c71d3cf.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml

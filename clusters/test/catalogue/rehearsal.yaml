@@ -13,7 +13,7 @@
 # The image is built by cluster-provisioning, a private package of
 # ghcr.io/aluvian-hq, pulled through registry.aluvian.io by a tenant that
 # holds this action. Its digest is written here by hand: this one is the
-# build of cluster-provisioning 2cc67f4.
+# build of cluster-provisioning 69c3c07.
 apiVersion: gentianos.io/v1alpha1
 kind: ComponentProfile
 metadata:
@@ -24,17 +24,17 @@ metadata:
   annotations:
     # Where the build's source is: the repository at the commit the digest
     # below was built from.
-    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/2cc67f444e376f459c66108d57a4a915df4d5c70
+    gentianos.io/source: https://github.com/aluvian-hq/cluster-provisioning/tree/69c3c07fcd451c298105ed80c9eb603618091d44
 spec:
   classes: [action]
   # Nobody opens it: a process's step runs it.
   launch: none
   trustTier: certified
-  version: "0.1.13"
+  version: "0.1.14"
   package:
     images:
       - repository: registry.aluvian.io/aluvian-hq/rehearsal
-        digest: sha256:01b4350027765fcb8efad4f857e604cb8220ffc7cd76c548a53bd7452736c8ce
+        digest: sha256:12af14ed4322504f078170dd7fc743100f3f88ee71fb17e8f2ae9866b341ad01
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output. Without an argument: the phase the input `stage` names, or
