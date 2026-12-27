@@ -1,0 +1,236 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# ComponentProfile — Google Workspace Bridge (Google Drive, Calendar and Contacts into the tenant's home)
+#
+# Source: charts/home-bridge and images/home-bridge of this repository: one
+#   image with a driver per service, told here which one it is.
+#
+# A bridge to the home. Nobody opens it, and it has no route and no tile. It
+# copies what a person keeps at Google into the tenant's home, as that
+# person, while they are away:
+#
+#   files      the person's own files in Google Drive (Docs, Sheets and Slides as office files) → the tenant's files (file-store), in the folder
+#              "Google Drive" of the person's home
+#   calendars  the calendars the person may write to → the tenant's calendars (calendar-store)
+#   contacts   the person's Google contacts → the tenant's contacts (contacts-store)
+#
+# Each is a way of its own, and the tenant's perimeter approver switches each
+# on by itself. Approving a way is also what gives the bridge the home of
+# that kind; a way that is not approved copies nothing.
+#
+# One way unless the approver says otherwise: a way reads at Google and
+# changes nothing there. What a person changes in the copy here stays here;
+# a file changed on both sides is kept beside the new one.
+#
+# Both ways where the approver chooses it for a way (scopesBothWays): what a
+# person creates, changes or deletes in the home is then written back to
+# their account. A deletion moves the item to the trash there. Events that
+# have attendees and documents Google converts on the way are never
+# written back. People who connected before connect again to allow it.
+#
+# ── What a person does ──────────────────────────────────────────────────────
+# Each person connects their own account in the desktop, under Account →
+# Connections, and signs in at Google there. Nobody is connected by the
+# install or by an approval. Disconnecting there ends it; what was copied
+# stays in the home.
+#
+# ── What the tenant's administrator sets ────────────────────────────────────
+# A client registered at Google for this workspace (an OAuth client of type "Web application" in the Google Cloud console, with the Drive, Calendar and People APIs enabled), with
+# the redirect address https://liaison.<tenant's domain>/connections/callback
+# and the rights listed under the ways' scopes. Its id and secret are the
+# supplied credential below, set in the Admin Console under Credentials. The
+# bridge's pods are never handed them, nor a person's lasting credential:
+# both stay with the liaison, which hands the bridge a short one per round.
+#
+# In the Admin Console, on the install's Settings (spec.settings): the time
+# between rounds, the brake on many deletions, and per way whether one
+# approved to go both ways is held to one way.
+#
+# ── What leaves the cluster ─────────────────────────────────────────────────
+# Requests to Google for the people who connected, with their credential.
+# Nothing of the tenant's is sent there.
+#
+# Secret inventory:
+#   Supplied (1), secrets.supplied:
+#     google → client_id, client_secret: the client people sign in as
+#   Platform: the database's credentials, the bridge's client in the realm
+#     and its signing key (vouching), the key it asks the registrar and the
+#     liaison with (rights-check-<install>).
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: google-workspace-bridge-ce
+  labels:
+    gentianos.io/profile-name: google-workspace-bridge-ce
+    gentianos.io/profile-family: google-workspace-bridge
+    gentianos.io/profile-edition: ce
+  annotations:
+    gentianos.io/upstream-none: "The bridge is built in this repository (images/home-bridge); there is no upstream release to follow."
+spec:
+  classes:
+    - bridge
+  trustTier: certified
+  version: "0.3.0-dev"
+  launch: none
+
+  # The liaison keeps each person's sign-in at Google.
+  comesWith:
+    - liaison
+
+  package:
+    chart:
+      repository: "oci://ghcr.io/gentian-org/charts"
+      name: home-bridge
+      # On develop a -develop.<sha7> build of the chart (docs/releasing.md).
+      version: "0.1.0-develop.51d2804"
+
+    valueMapping:
+      database:
+        secretNameKey: database.existingSecret
+      platform:
+        tenantKey: tenantId
+
+    extraValues:
+      fullnameOverride: "google-workspace-bridge-ce"
+      driver: google
+      profile: google-workspace-bridge-ce
+      # The connection at the liaison is named as the install.
+      connection: google-workspace-bridge-ce
+      image:
+        repository: ghcr.io/gentian-org/home-bridge
+        tag: develop-51d2804
+      # The platform's Secrets for this profile and install.
+      vouching:
+        secretName: vouching-google-workspace-bridge-ce
+        keySecretName: vouching-key-google-workspace-bridge-ce
+      componentKey:
+        secretName: rights-check-google-workspace-bridge-ce
+
+  requires:
+    # The oldest platform version line this build runs on (docs/profile-bundles.md).
+    platform: ">=0.5"
+    services:
+      # What was copied and how far each person's account was read.
+      database:
+        engine: postgresql
+      # A person's token for the home, while the person is away: with keys
+      # alone, and only for people who connected. The liaison is where a
+      # person agrees.
+      vouching:
+        keys: {}
+        consent: liaison
+    privileges:
+      egress:
+        - name: google-apis
+          hosts:
+            - www.googleapis.com
+            - people.googleapis.com
+          reason: "Reads the files, calendars and contacts of the people who connected their Google account, as each of them, and writes their changes back for the ways approved to go both ways."
+
+  secrets:
+    supplied:
+      - name: google
+        displayName: "Google OAuth client"
+        description: "The OAuth client people sign in as at Google: its client ID and client secret. Create it in the Google Cloud console as a web application with the redirect address https://liaison.<your workspace's domain>/connections/callback, enable the Google Drive, Google Calendar and People APIs, and add the scopes drive.readonly, calendar.readonly and contacts.readonly to the consent screen. For a way that goes both ways, add drive, calendar or contacts."
+        fields:
+          - key: client_id
+            valuePath: id
+            public: true
+          - key: client_secret
+            valuePath: secret
+            format: password
+
+  bridge:
+    homes:
+      - {contract: file-store, endpointKey: homes.files.url, scopeKey: homes.files.scope}
+      - {contract: calendar-store, endpointKey: homes.calendars.url, scopeKey: homes.calendars.scope}
+      - {contract: contacts-store, endpointKey: homes.contacts.url, scopeKey: homes.contacts.scope}
+    ways:
+      - name: files
+        caller: outside
+        callee: home
+        protocol: webdav
+        speaksAs: person
+        signIn:
+          oauth:
+            issuer: https://accounts.google.com
+            scopes: [https://www.googleapis.com/auth/drive.readonly]
+            scopesBothWays: [https://www.googleapis.com/auth/drive]
+            client: google
+            endpointHosts: [oauth2.googleapis.com]
+            parameters:
+              - {name: access_type, value: offline}
+              - {name: prompt, value: consent}
+
+      - name: calendars
+        caller: outside
+        callee: home
+        protocol: caldav
+        speaksAs: person
+        signIn:
+          oauth:
+            issuer: https://accounts.google.com
+            scopes: [https://www.googleapis.com/auth/calendar.readonly]
+            scopesBothWays: [https://www.googleapis.com/auth/calendar]
+            client: google
+            endpointHosts: [oauth2.googleapis.com]
+            parameters:
+              - {name: access_type, value: offline}
+              - {name: prompt, value: consent}
+
+      - name: contacts
+        caller: outside
+        callee: home
+        protocol: carddav
+        speaksAs: person
+        signIn:
+          oauth:
+            issuer: https://accounts.google.com
+            scopes: [https://www.googleapis.com/auth/contacts.readonly]
+            scopesBothWays: [https://www.googleapis.com/auth/contacts]
+            client: google
+            endpointHosts: [oauth2.googleapis.com]
+            parameters:
+              - {name: access_type, value: offline}
+              - {name: prompt, value: consent}
+
+  # What the tenant's administrator sets on the install, in the Admin Console.
+  settings:
+    - name: interval
+      displayName: "Time between rounds"
+      description: "How often the bridge looks for changes. A change on either side is on the other after the next round at the latest. Shorter rounds mean more requests to Google Workspace for every connected person."
+      type: choice
+      default: "15m"
+      valuePath: interval
+      options:
+        - {value: "15m", displayName: "Every 15 minutes"}
+        - {value: "1h", displayName: "Every hour"}
+        - {value: "6h", displayName: "Every 6 hours"}
+        - {value: "24h", displayName: "Once a day"}
+    - name: deletion-brake
+      displayName: "Hold back many deletions (percent)"
+      description: "Applies where a kind goes both ways. A round that would move more than 10 items and more than this share of a person's files, events or contacts to the trash at Google Workspace sends none of them and asks the person under Connections, who confirms them or has the items brought back. 0 switches the brake off; deletions held at that time are then sent."
+      type: integer
+      default: "25"
+      minimum: 0
+      maximum: 90
+      valuePath: brake.percent
+    - name: files-direction
+      displayName: "Files: one way or both ways"
+      description: "Only where the approver approved this way to go both ways. Both ways: what a person creates, changes or deletes among their files here is written back to Google Workspace, and a deletion moves the item to the trash there. One way: nothing is changed at Google Workspace, and changes made here stay here."
+      type: wayDirection
+      way: files
+    - name: calendars-direction
+      displayName: "Calendars: one way or both ways"
+      description: "Only where the approver approved this way to go both ways. Both ways: what a person creates, changes or deletes among their calendars here is written back to Google Workspace, and a deletion moves the item to the trash there. One way: nothing is changed at Google Workspace, and changes made here stay here."
+      type: wayDirection
+      way: calendars
+    - name: contacts-direction
+      displayName: "Contacts: one way or both ways"
+      description: "Only where the approver approved this way to go both ways. Both ways: what a person creates, changes or deletes among their contacts here is written back to Google Workspace, and a deletion moves the item to the trash there. One way: nothing is changed at Google Workspace, and changes made here stay here."
+      type: wayDirection
+      way: contacts
+
+  # Not characterized against the customization ladder.
+  customization:
+    grade: unknown
+    supportedRungs: [L0, L4]
