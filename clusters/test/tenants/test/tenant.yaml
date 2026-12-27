@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: google-workspace-bridge-ce
+    digest: sha256:6ba4447c9a715394a3846c18a69c9820db300bbd29614dd094425887ce71073e
+    catalogue: gentian
   - profile: page-bridge-ce
     digest: sha256:a892088901592fceeabdfc5ee9051d59f60ac247ae1a5631703bfbafd3fd0b58
     catalogue: gentian
