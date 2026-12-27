@@ -57,6 +57,18 @@ spec:
       publishedAt: 2026-12-27T22:32:15Z
       lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
       lastReviewedAt: 2026-12-27T22:32:15Z
+    - install: google-workspace-bridge-ce
+      exposureName: files
+      kind: bridgeWay
+      # Which way a person's data goes on a way to the home: oneWay into
+      # the home, twoWay also back to the service outside. The approver's
+      # own word.
+      direction: oneWay
+      owner: 0ba53245-73b8-4649-a405-e09122ea84d1
+      reviewAt: 2027-12-27T22:35:01Z
+      publishedAt: 2026-12-27T22:35:02Z
+      lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
+      lastReviewedAt: 2026-12-27T22:35:02Z
     - install: mcp-gateway-ee
       exposureName: mcp
       kind: tokenEntry
