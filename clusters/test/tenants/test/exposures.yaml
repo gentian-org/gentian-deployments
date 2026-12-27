@@ -125,6 +125,14 @@ spec:
       publishedAt: 2026-12-27T22:35:14Z
       lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
       lastReviewedAt: 2026-12-27T22:35:14Z
+    - install: page-bridge-ce
+      exposureName: pages
+      kind: bridgeWay
+      owner: 0ba53245-73b8-4649-a405-e09122ea84d1
+      reviewAt: 2027-12-27T22:35:29Z
+      publishedAt: 2026-12-27T22:35:29Z
+      lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
+      lastReviewedAt: 2026-12-27T22:35:29Z
     - install: search-bridge-ce
       exposureName: agents
       kind: bridgeWay
