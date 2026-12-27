@@ -73,6 +73,12 @@ spec:
       hosts:
         - "github.com"
     - install: page-bridge-ce
+      privilege: egress/pages
+      approver: 0ba53245-73b8-4649-a405-e09122ea84d1
+      approvedAt: 2026-12-27T22:13:31Z
+      reason: "approved with the install of the app"
+      digest: sha256:5a84324c4791a538fca5a876656af03c8c0d7bcde91ff804080bea07d838391d
+    - install: page-bridge-ce
       privilege: egress/search-engines
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
       approvedAt: 2026-12-27T22:13:29Z
