@@ -75,6 +75,10 @@ spec:
         # the run ends there: no agent is started and nothing changes.
         # Where it fails, the agent is told how.
         checkFirst: {type: boolean}
+        # The code repository to work in, as owner/name, one of those the
+        # workspace lists in Voles. Without one the run works in the
+        # workspace's own.
+        repository: {type: string, format: repository}
     outputs:
       type: object
       properties:
