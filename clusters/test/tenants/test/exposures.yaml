@@ -133,6 +133,14 @@ spec:
       publishedAt: 2026-12-27T22:35:29Z
       lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
       lastReviewedAt: 2026-12-27T22:35:43Z
+    - install: page-bridge-ce
+      exposureName: search
+      kind: bridgeWay
+      owner: 0ba53245-73b8-4649-a405-e09122ea84d1
+      reviewAt: 2027-12-27T22:36:07Z
+      publishedAt: 2026-12-27T22:36:07Z
+      lastReviewedBy: 0ba53245-73b8-4649-a405-e09122ea84d1
+      lastReviewedAt: 2026-12-27T22:36:07Z
     - install: vikunja-ce
       exposureName: web
       kind: signInAppAuthorization
