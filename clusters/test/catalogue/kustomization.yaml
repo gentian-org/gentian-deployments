@@ -139,10 +139,10 @@ resources:
 - builds/voles-agent-bridge-ee-3534e673aebd.yaml
 - builds/wordcraft-agent-bridge-ee-34f66d9cb282.yaml
 - builds/rehearsal-8afbb0af3e96.yaml
-- builds/coding-run-7b8598803c09.yaml
 - builds/voles-ee-e1c8ba5e14e5.yaml
 - builds/search-bridge-ce-63173371f302.yaml
 - builds/coding-run-e04978d7fb72.yaml
+- builds/coding-run-cf44c9671040.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
