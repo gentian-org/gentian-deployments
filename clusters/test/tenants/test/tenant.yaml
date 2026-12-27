@@ -206,9 +206,9 @@ spec:
   - profile: admin-console
     placed: true
   - profile: open-webui-ce
-    digest: sha256:f32c7ea3cce082cefb852a33e0dc5d9706075c370211144b29e8759e9e004026
+    digest: sha256:a7c7db8a893c590bf32fa329e87d2a06c4579f013c32bfae0800313fd33ded28
     catalogue: gentian
-    movedAt: 2026-12-23T21:33:12Z
+    movedAt: 2026-12-27T23:47:18Z
     movedBy: admin@gentian-os.org
     defaultGrant: true
   - profile: odoo-base-ce
