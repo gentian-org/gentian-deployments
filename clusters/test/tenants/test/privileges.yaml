@@ -27,6 +27,14 @@ spec:
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
       approvedAt: 2026-10-29T11:56:37Z
       reason: "it is needed"
+    - install: google-workspace-bridge-ce
+      privilege: egress/google-apis
+      approver: 0ba53245-73b8-4649-a405-e09122ea84d1
+      approvedAt: 2026-12-27T22:26:52Z
+      reason: "approved with the install of the app"
+      hosts:
+        - "people.googleapis.com"
+        - "www.googleapis.com"
     - install: granola-agent-bridge-ee
       privilege: egress/granola
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
