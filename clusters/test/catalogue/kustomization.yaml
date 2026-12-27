@@ -141,8 +141,8 @@ resources:
 - builds/rehearsal-8afbb0af3e96.yaml
 - builds/voles-ee-e1c8ba5e14e5.yaml
 - builds/search-bridge-ce-63173371f302.yaml
-- builds/coding-run-e04978d7fb72.yaml
 - builds/coding-run-cf44c9671040.yaml
+- builds/voles-ee-67bbe27053fe.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
