@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: github-agent-bridge-ee
+    digest: sha256:adb6447ea9b5d87d0681789de9aed6b33c6e09f21691860384930e3a335b1f3a
+    catalogue: aluvian
   - profile: google-workspace-bridge-ce
     digest: sha256:6ba4447c9a715394a3846c18a69c9820db300bbd29614dd094425887ce71073e
     catalogue: gentian
