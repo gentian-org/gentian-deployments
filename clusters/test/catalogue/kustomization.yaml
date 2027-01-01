@@ -127,7 +127,6 @@ resources:
 - builds/wordcraft-agent-bridge-ee-34f66d9cb282.yaml
 - builds/search-bridge-ce-63173371f302.yaml
 - page-bridge-ce.yaml
-- builds/page-bridge-ce-a89208890159.yaml
 - google-workspace-bridge-ce.yaml
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
 - builds/rehearsal-b20e2c71d3cf.yaml
@@ -146,6 +145,7 @@ resources:
 - builds/notify-people-b4fa3062ab8b.yaml
 - builds/odoo-agent-bridge-ee-46f99a5ea268.yaml
 - builds/page-bridge-ce-88387ddafe4d.yaml
+- builds/paperless-ngx-agent-bridge-ee-b8154b9e5ba0.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
