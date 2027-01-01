@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-c7cb538997dc.yaml
 - builds/aluvian-center-pe-903807be28f5.yaml
 - search-bridge-ce.yaml
-- builds/wordcraft-agent-bridge-ee-34f66d9cb282.yaml
 - builds/search-bridge-ce-63173371f302.yaml
 - page-bridge-ce.yaml
 - google-workspace-bridge-ce.yaml
@@ -146,6 +145,8 @@ resources:
 - builds/test-echo-e234104dc381.yaml
 - builds/voles-agent-bridge-ee-1062a85e2787.yaml
 - builds/wordcraft-agent-bridge-ee-1eca2c42871c.yaml
+- github-agent-bridge-ee.yaml
+- builds/github-agent-bridge-ee-adb6447ea9b5.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
@@ -219,3 +220,4 @@ patches:
 - path: search-bridge-ce.bundle.yaml
 - path: page-bridge-ce.bundle.yaml
 - path: google-workspace-bridge-ce.bundle.yaml
+- path: github-agent-bridge-ee.bundle.yaml

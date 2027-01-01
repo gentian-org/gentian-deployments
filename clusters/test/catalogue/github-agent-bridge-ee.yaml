@@ -1,0 +1,207 @@
+# GitHub, for the tenant's agents: issues read, and a change written to a
+# branch of its own with a pull request and a comment, as the person a call
+# is made for. Nothing runs in the tenant: the tool server is GitHub's own,
+# outside the cluster, and each person signs in there on the connections
+# page. The tools below are the ones that may be called, as reviewed.
+#
+# People sign in by device code through one GitHub App, Voles Git Connector,
+# that every workspace shares: its client ID below is public, and no secret
+# belongs to it (docs/guides/github-app.md). What a call may do is what the
+# App was given, on the repositories an organization's owner installed it
+# on, and never more than the person themselves may do there.
+apiVersion: gentianos.io/v1alpha1
+kind: ComponentProfile
+metadata:
+  name: github-agent-bridge-ee
+  labels:
+    gentianos.io/profile-name: github-agent-bridge-ee
+    gentianos.io/profile-edition: ee
+spec:
+  classes: [bridge]
+  launch: none
+  trustTier: certified
+  version: "0.1.0"
+  requires:
+    platform: ">=0.5"
+    privileges:
+      egress:
+        - name: github
+          hosts: [api.githubcopilot.com]
+          reason: >-
+            Calls GitHub's tool server, api.githubcopilot.com, over https,
+            as the person a call is made for.
+  package:
+    api:
+      baseUrl: https://api.githubcopilot.com/mcp/
+      tenantBinding: none
+  # Of use only while the tenant has a chaperone to call it: without one
+  # the director uninstalls the bridge.
+  needs:
+    - contract: tool-calls
+  bridge:
+    ways:
+      - name: tools
+        caller: agents
+        callee: outside
+        protocol: mcp
+        speaksAs: person
+        outside:
+          signIn:
+            oauth:
+              issuer: https://github.com/login/oauth
+              deviceClient: Iv23liEey22YBtINabfd
+          tools:
+            - name: search-issues
+              tool: search_issues
+              version: 1
+              class: read
+              description: >-
+                Finds issues of a repository. The query takes GitHub's
+                qualifiers, such as is:open label:chore
+                label:"priority:high" -linked:pr, which must all hold.
+                Answers total_count and items, each with number, title,
+                body and labels.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [query]
+                properties:
+                  query: {type: string, minLength: 1, description: "What to look for: words, and GitHub's qualifiers."}
+                  owner: {type: string, description: "With repo: only this repository's issues."}
+                  repo: {type: string, description: "With owner: only this repository's issues."}
+                  sort: {type: string, enum: [comments, created, updated], description: "Best match where absent."}
+                  order: {type: string, enum: [asc, desc]}
+                  page: {type: integer, minimum: 1}
+                  perPage: {type: integer, minimum: 1, maximum: 100}
+                  fields:
+                    type: array
+                    items: {type: string, enum: [number, title, body, state, html_url, user, labels, assignees, milestone, comments, created_at, updated_at, closed_at, type]}
+                    description: "What to answer of each issue; all of it where absent."
+            - name: read-issue
+              tool: issue_read
+              version: 1
+              class: read
+              description: >-
+                Reads one issue. Method get answers its number, title, body,
+                state, labels and address; get_comments answers its
+                comments, a page at a time.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [method, owner, repo, issue_number]
+                properties:
+                  method: {type: string, enum: [get, get_comments]}
+                  owner: {type: string}
+                  repo: {type: string}
+                  issue_number: {type: integer, minimum: 1}
+                  page: {type: integer, minimum: 1}
+                  perPage: {type: integer, minimum: 1, maximum: 100}
+            - name: create-branch
+              tool: create_branch
+              version: 1
+              class: change
+              description: >-
+                Makes a new branch in a repository, from the newest commit
+                of another. Fails where the branch exists.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, branch]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  branch: {type: string, description: "The new branch's name."}
+                  from_branch: {type: string, description: "The branch it begins at; the repository's default branch where absent."}
+            - name: push-files
+              tool: push_files
+              version: 1
+              class: change
+              description: >-
+                Writes whole files to a branch in one commit. A file that
+                is there is replaced, and none is written as executable.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, branch, files, message]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  branch: {type: string}
+                  message: {type: string, description: "The commit's message."}
+                  files:
+                    type: array
+                    minItems: 1
+                    items:
+                      type: object
+                      additionalProperties: false
+                      required: [path, content]
+                      properties:
+                        path: {type: string}
+                        content: {type: string, description: "The whole file, as text."}
+            - name: write-file
+              tool: create_or_update_file
+              version: 1
+              class: change
+              description: >-
+                Writes one whole file to a branch, as a commit of its own. A
+                file that is there is replaced only with its sha.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, branch, path, content, message]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  branch: {type: string}
+                  path: {type: string}
+                  content: {type: string, description: "The whole file, as text; not base64."}
+                  message: {type: string, description: "The commit's message."}
+                  sha: {type: string, description: "The blob it replaces; needed where the file is there."}
+            - name: delete-file
+              tool: delete_file
+              version: 1
+              class: change
+              description: Deletes one file from a branch, as a commit of its own.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, branch, path, message]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  branch: {type: string}
+                  path: {type: string}
+                  message: {type: string, description: "The commit's message."}
+            - name: create-pull-request
+              tool: create_pull_request
+              version: 1
+              class: change
+              description: >-
+                Opens a pull request from one branch to another. It merges
+                nothing. Answers its address.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, title, head, base]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  title: {type: string}
+                  body: {type: string}
+                  head: {type: string, description: "The branch that holds the change."}
+                  base: {type: string, description: "The branch it is for."}
+                  draft: {type: boolean}
+            - name: comment-on-issue
+              tool: add_issue_comment
+              version: 1
+              class: change
+              description: Writes a comment on an issue or a pull request.
+              inputSchema:
+                type: object
+                additionalProperties: false
+                required: [owner, repo, issue_number, body]
+                properties:
+                  owner: {type: string}
+                  repo: {type: string}
+                  issue_number: {type: integer, minimum: 1, description: "The issue's or the pull request's number."}
+                  body: {type: string, minLength: 1}
