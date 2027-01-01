@@ -121,7 +121,6 @@ resources:
 - builds/app-store-pe-c7cb538997dc.yaml
 - builds/aluvian-center-pe-903807be28f5.yaml
 - search-bridge-ce.yaml
-- builds/mail-agent-bridge-ee-497a3fd19ca3.yaml
 - builds/mcp-gateway-ee-e5966b387ba5.yaml
 - builds/nextcloud-agent-bridge-ee-44c0c929e832.yaml
 - builds/notary-ee-0a7815da3801.yaml
@@ -146,6 +145,7 @@ resources:
 - builds/gridcraft-agent-bridge-ee-a1319eec7c68.yaml
 - builds/gym-agent-bridge-ee-9b76cc15b20d.yaml
 - builds/mail-agent-bridge-ee-f982cf2bebee.yaml
+- builds/mcp-gateway-ee-e2fc7c378f89.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
