@@ -26,7 +26,7 @@ spec:
   # Nobody opens it: agents call it.
   launch: none
   trustTier: certified
-  version: "0.1.0-main.ce98377"
+  version: "0.1.0-main.8a5c245"
   requires:
     platform: ">=0.5"
   # Of use only while the tenant has a chaperone to call it: without one
@@ -68,10 +68,10 @@ spec:
           - {name: create-project-tag, version: 1, class: change}
           - {name: create-quotation, version: 1, class: change}
           - {name: create-task, version: 1, class: change}
-          - {name: get-contact, version: 2, class: read}
+          - {name: get-contact, version: 3, class: read}
           - {name: get-invoice, version: 1, class: read}
           - {name: get-meeting, version: 1, class: read}
-          - {name: get-opportunity, version: 2, class: read}
+          - {name: get-opportunity, version: 3, class: read}
           - {name: get-project, version: 1, class: read}
           - {name: get-sales-order, version: 1, class: read}
           - {name: get-task, version: 1, class: read}
@@ -95,6 +95,7 @@ spec:
           - {name: mark-lost, version: 1, class: change}
           - {name: mark-won, version: 1, class: change}
           - {name: restore-opportunity, version: 1, class: change}
+          - {name: search-activities, version: 1, class: read}
           - {name: search-contacts, version: 2, class: read}
           - {name: search-countries, version: 1, class: read}
           - {name: search-invoices, version: 1, class: read}
@@ -121,7 +122,7 @@ spec:
     chart:
       repository: "oci://registry.aluvian.io/aluvian-hq/charts"
       name: odoo-agent-bridge
-      version: "0.1.0-main.ce98377"
+      version: "0.1.0-main.8a5c245"
     extraValues:
       # The Service callers reach the agent bridge at.
       fullnameOverride: odoo-agent-bridge
