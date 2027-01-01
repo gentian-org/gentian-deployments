@@ -27,6 +27,13 @@ spec:
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
       approvedAt: 2026-10-29T11:56:37Z
       reason: "it is needed"
+    - install: github-agent-bridge-ee
+      privilege: egress/github
+      approver: 0ba53245-73b8-4649-a405-e09122ea84d1
+      approvedAt: 2027-01-01T23:17:07Z
+      reason: "approved with the install of the app"
+      hosts:
+        - "api.githubcopilot.com"
     - install: google-workspace-bridge-ce
       privilege: egress/google-apis
       approver: 0ba53245-73b8-4649-a405-e09122ea84d1
