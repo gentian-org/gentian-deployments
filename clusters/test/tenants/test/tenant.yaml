@@ -43,9 +43,9 @@ spec:
     digest: sha256:a892088901592fceeabdfc5ee9051d59f60ac247ae1a5631703bfbafd3fd0b58
     catalogue: gentian
   - profile: gridcraft-agent-bridge-ee
-    digest: sha256:35dd630bf1dd16d62a0e9287f5cc460d4722f38f73b6b709b4e68702b66e20a6
+    digest: sha256:a1319eec7c6889a085dc305068ec2b685ac66c365d246421ef884ed239ef30d1
     catalogue: aluvian
-    movedAt: 2026-12-26T10:01:42Z
+    movedAt: 2027-01-01T23:12:40Z
     movedBy: policy:latest
   - profile: coding-run
     cameWith: voles-ee
