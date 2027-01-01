@@ -40,8 +40,10 @@ spec:
     digest: sha256:6ba4447c9a715394a3846c18a69c9820db300bbd29614dd094425887ce71073e
     catalogue: gentian
   - profile: page-bridge-ce
-    digest: sha256:a892088901592fceeabdfc5ee9051d59f60ac247ae1a5631703bfbafd3fd0b58
+    digest: sha256:88387ddafe4dda305877a784616dbc40aeb42ea037ea8a5568570b1701eb2526
     catalogue: gentian
+    movedAt: 2027-01-01T23:13:47Z
+    movedBy: policy:latest
   - profile: gridcraft-agent-bridge-ee
     digest: sha256:a1319eec7c6889a085dc305068ec2b685ac66c365d246421ef884ed239ef30d1
     catalogue: aluvian
