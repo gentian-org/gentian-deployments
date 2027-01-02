@@ -126,7 +126,6 @@ resources:
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
 - builds/rehearsal-b20e2c71d3cf.yaml
 - builds/open-webui-ce-a7c7db8a893c.yaml
-- builds/odoo-agent-bridge-ee-46f99a5ea268.yaml
 - builds/page-bridge-ce-88387ddafe4d.yaml
 - builds/paperless-ngx-agent-bridge-ee-b8154b9e5ba0.yaml
 - builds/test-echo-e234104dc381.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/notify-me-1852e3190dc3.yaml
 - builds/notify-people-0d87f40ae414.yaml
 - builds/odoo-agent-bridge-ee-d38391d3e43b.yaml
+- builds/paperless-ngx-agent-bridge-ee-99111e474724.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
