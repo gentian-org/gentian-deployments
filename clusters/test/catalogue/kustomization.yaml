@@ -126,7 +126,6 @@ resources:
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
 - builds/rehearsal-b20e2c71d3cf.yaml
 - builds/open-webui-ce-a7c7db8a893c.yaml
-- builds/deckcraft-agent-bridge-ee-266a65ba217a.yaml
 - builds/gridcraft-agent-bridge-ee-a1319eec7c68.yaml
 - builds/gym-agent-bridge-ee-9b76cc15b20d.yaml
 - builds/mail-agent-bridge-ee-f982cf2bebee.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/openproject-ce-131fd0483d1e.yaml
 - builds/chaperone-ee-a84bece690b2.yaml
 - builds/deckcraft-agent-bridge-ee-e87391d97154.yaml
+- builds/gridcraft-agent-bridge-ee-3b6c412d89f9.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
