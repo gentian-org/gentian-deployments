@@ -92,7 +92,6 @@ resources:
 - builds/flowable-ce-61454b6d637d.yaml
 - builds/gridcraft-ce-cd0be633df5e.yaml
 - builds/vikunja-ce-0de40fd62786.yaml
-- builds/wordcraft-ce-051dd2212114.yaml
 - nextcloud-base-ce.yaml
 - coding-run.yaml
 - gridcraft-agent-bridge-ee.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/nextcloud-base-ce-f2d87e268227.yaml
 - builds/paperless-ngx-ce-1663fd40f87c.yaml
 - builds/wordcraft-ce-4df4b2718f3c.yaml
+- builds/openproject-ce-202cba8645bc.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
