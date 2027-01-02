@@ -147,6 +147,7 @@ resources:
 - builds/coding-run-6900feb8283c.yaml
 - builds/voles-ee-b0eef30d2d2d.yaml
 - builds/openproject-ce-131fd0483d1e.yaml
+- builds/chaperone-ee-a84bece690b2.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
