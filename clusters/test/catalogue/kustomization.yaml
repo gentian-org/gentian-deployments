@@ -126,7 +126,6 @@ resources:
 - builds/google-workspace-bridge-ce-6ba4447c9a71.yaml
 - builds/rehearsal-b20e2c71d3cf.yaml
 - builds/open-webui-ce-a7c7db8a893c.yaml
-- builds/mcp-gateway-ee-e2fc7c378f89.yaml
 - builds/nextcloud-agent-bridge-ee-8c37f4909b06.yaml
 - builds/notary-ee-01532ef9a109.yaml
 - builds/notify-me-6eefd13f351a.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/gym-agent-bridge-ee-26890066a71e.yaml
 - builds/mail-agent-bridge-ee-f12fe6c406a7.yaml
 - builds/mcp-gateway-ee-0226241f3fda.yaml
+- builds/nextcloud-agent-bridge-ee-517c0cc2a671.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
