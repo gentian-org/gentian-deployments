@@ -87,9 +87,9 @@ spec:
     movedAt: 2027-01-01T23:13:09Z
     movedBy: policy:latest
   - profile: mail-agent-bridge-ee
-    digest: sha256:f982cf2bebee5e96f3b42c9a79335b95628f34afa22015ae7a3be2d32416de58
+    digest: sha256:f12fe6c406a763470a278fc26903a29354cadacffa62f1bcd8a956cc0903d1dc
     catalogue: aluvian
-    movedAt: 2027-01-01T23:12:55Z
+    movedAt: 2027-01-02T13:00:33Z
     movedBy: policy:latest
   - profile: gym-agent-bridge-ee
     digest: sha256:26890066a71e7a93f74ca03b07f0ba937e65ae77c4a0a77b8c3aeed9cdb60f50
