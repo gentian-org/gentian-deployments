@@ -74,7 +74,6 @@ resources:
 - gym-agent-bridge-ee.yaml
 - alert-router-ee.yaml
 - voles-ee.yaml
-- builds/openproject-ce-b098677f3fb5.yaml
 - mail-agent-bridge-ee.yaml
 - nextcloud-agent-bridge-ee.yaml
 - granola-agent-bridge-ee.yaml
@@ -145,9 +144,9 @@ resources:
 - builds/wordcraft-agent-bridge-ee-1eca2c42871c.yaml
 - github-agent-bridge-ee.yaml
 - builds/github-agent-bridge-ee-adb6447ea9b5.yaml
-- builds/voles-ee-77ef60af645e.yaml
 - builds/coding-run-6900feb8283c.yaml
 - builds/voles-ee-b0eef30d2d2d.yaml
+- builds/openproject-ce-131fd0483d1e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
