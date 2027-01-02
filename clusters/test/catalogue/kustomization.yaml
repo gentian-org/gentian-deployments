@@ -127,7 +127,6 @@ resources:
 - builds/rehearsal-b20e2c71d3cf.yaml
 - builds/open-webui-ce-a7c7db8a893c.yaml
 - builds/page-bridge-ce-88387ddafe4d.yaml
-- builds/wordcraft-agent-bridge-ee-1eca2c42871c.yaml
 - github-agent-bridge-ee.yaml
 - builds/github-agent-bridge-ee-adb6447ea9b5.yaml
 - builds/coding-run-6900feb8283c.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/test-echo-2ec8774b19da.yaml
 - builds/voles-agent-bridge-ee-ad8aac773ba6.yaml
 - builds/wordcraft-agent-bridge-ee-0df3018740dc.yaml
+- builds/nextcloud-base-ce-f2d87e268227.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
