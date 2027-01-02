@@ -51,9 +51,9 @@ spec:
     movedAt: 2027-01-01T23:13:47Z
     movedBy: policy:latest
   - profile: gridcraft-agent-bridge-ee
-    digest: sha256:a1319eec7c6889a085dc305068ec2b685ac66c365d246421ef884ed239ef30d1
+    digest: sha256:3b6c412d89f9a9fae756338caa19660809385a38378b042c8a001b0f7546c585
     catalogue: aluvian
-    movedAt: 2027-01-01T23:12:40Z
+    movedAt: 2027-01-02T13:00:18Z
     movedBy: policy:latest
   - profile: coding-run
     cameWith: voles-ee
