@@ -145,9 +145,9 @@ resources:
 - builds/wordcraft-agent-bridge-ee-1eca2c42871c.yaml
 - github-agent-bridge-ee.yaml
 - builds/github-agent-bridge-ee-adb6447ea9b5.yaml
-- builds/coding-run-ef39f3b6a326.yaml
 - builds/voles-ee-d3eb5720ea51.yaml
 - builds/coding-run-756d18379cbd.yaml
+- builds/voles-ee-77ef60af645e.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
