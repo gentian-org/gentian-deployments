@@ -25,7 +25,7 @@ spec:
     # of the image built with this commit.
     images:
       - repository: registry.aluvian.io/aluvian-hq/notify
-        digest: sha256:a1d320261adf9a348aa5b103dc7f34f462555d01b52ddf67715bd9a36b159377
+        digest: sha256:5a3288f2a3f6ab6aaf255c0820e78109c4046f98a234681c7267576bcf291a8e
   action:
     # Reads the inputs on standard input, writes the outputs to standard
     # output.
