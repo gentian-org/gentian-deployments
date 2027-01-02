@@ -36,6 +36,9 @@ spec:
     storage: 50Gi
   # Apps are installed through the director, which appends to this list.
   apps:
+  - profile: openproject-ce
+    digest: sha256:131fd0483d1e5abba4dc6c4ab1df2723c08af7f438212ab9e878f29d55ded0e6
+    catalogue: gentian
   - profile: github-agent-bridge-ee
     digest: sha256:adb6447ea9b5d87d0681789de9aed6b33c6e09f21691860384930e3a335b1f3a
     catalogue: aluvian
