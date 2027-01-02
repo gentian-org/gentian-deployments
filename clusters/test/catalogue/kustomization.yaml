@@ -111,7 +111,6 @@ resources:
 - builds/odoo-sales-ce-f02202f7291e.yaml
 - builds/nextcloud-richdocuments-ce-5165ced0a491.yaml
 - builds/docmost-ce-e3c52dac6c14.yaml
-- builds/paperless-ngx-ce-c458f89262ab.yaml
 - builds/operations-console-ee-4b3a4f5eac92.yaml
 - builds/backup-scheduler-ee-cb4a232c7aba.yaml
 - builds/operations-sync-ee-726c00d5ffb8.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/wordcraft-agent-bridge-ee-0df3018740dc.yaml
 - builds/nextcloud-base-ce-f2d87e268227.yaml
 - builds/paperless-ngx-ce-1663fd40f87c.yaml
+- builds/wordcraft-ce-4df4b2718f3c.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
