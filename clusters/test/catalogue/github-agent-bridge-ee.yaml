@@ -26,10 +26,11 @@ spec:
     privileges:
       egress:
         - name: github
-          hosts: [api.githubcopilot.com]
+          hosts: [api.githubcopilot.com, github.com]
           reason: >-
-            Calls GitHub's tool server, api.githubcopilot.com, over https,
-            as the person a call is made for.
+            Calls GitHub's tool server, api.githubcopilot.com, and pushes a
+            commit to github.com, over https, as the person a call is made
+            for.
   package:
     api:
       baseUrl: https://api.githubcopilot.com/mcp/
@@ -205,3 +206,13 @@ spec:
                   repo: {type: string}
                   issue_number: {type: integer, minimum: 1, description: "The issue's or the pull request's number."}
                   body: {type: string, minLength: 1}
+            # No tool of GitHub's server: the chaperone pushes the commit
+            # to github.com itself, and says what a call takes.
+            - name: push-commit
+              gitPush: https://github.com
+              version: 1
+              class: change
+              description: >-
+                Pushes one commit to a new branch of a repository, with
+                every file as the commit has it, executable ones included.
+                A branch that is there is not moved.

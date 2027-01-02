@@ -128,7 +128,6 @@ resources:
 - builds/github-agent-bridge-ee-adb6447ea9b5.yaml
 - builds/coding-run-6900feb8283c.yaml
 - builds/voles-ee-b0eef30d2d2d.yaml
-- builds/openproject-ce-131fd0483d1e.yaml
 - builds/chaperone-ee-a84bece690b2.yaml
 - builds/deckcraft-agent-bridge-ee-e87391d97154.yaml
 - builds/gridcraft-agent-bridge-ee-3b6c412d89f9.yaml
@@ -148,6 +147,7 @@ resources:
 - builds/paperless-ngx-ce-1663fd40f87c.yaml
 - builds/wordcraft-ce-4df4b2718f3c.yaml
 - builds/openproject-ce-202cba8645bc.yaml
+- builds/github-agent-bridge-ee-9d19650729c3.yaml
 patches:
 - path: fellwort-ee.bundle.yaml
 - path: docmost-ce.bundle.yaml
